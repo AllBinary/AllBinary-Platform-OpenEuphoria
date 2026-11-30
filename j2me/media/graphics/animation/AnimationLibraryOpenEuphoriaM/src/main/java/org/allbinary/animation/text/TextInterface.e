@@ -1,0 +1,15 @@
+-- jpackage org.allbinary.animation.text
+-- jinterface TextInterface
+-- jabstract TextInterface setTextWithOnMeasure_2
+-- jabstract TextInterface getText_0
+-- jabstract TextInterface setText_1
+-- jabstract TextInterface getFontHeight_0
+-- jabstract TextInterface getWidth_0
+-- jglobal TextInterface__sinit 0
+function TextInterface__clinit()
+  if (TextInterface__sinit != 0) then return 0 end if
+  TextInterface__sinit = 1
+  return 0
+  return 0
+end function
+

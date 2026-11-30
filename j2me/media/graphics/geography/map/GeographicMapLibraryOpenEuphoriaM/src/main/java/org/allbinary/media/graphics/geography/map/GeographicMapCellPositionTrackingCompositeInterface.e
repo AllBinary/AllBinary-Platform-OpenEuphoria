@@ -1,0 +1,11 @@
+-- jpackage org.allbinary.media.graphics.geography.map
+-- jinterface GeographicMapCellPositionTrackingCompositeInterface
+-- jabstract GeographicMapCellPositionTrackingCompositeInterface getGeographicMapCellPositionTracking_0
+-- jglobal GeographicMapCellPositionTrackingCompositeInterface__sinit 0
+function GeographicMapCellPositionTrackingCompositeInterface__clinit()
+  if (GeographicMapCellPositionTrackingCompositeInterface__sinit != 0) then return 0 end if
+  GeographicMapCellPositionTrackingCompositeInterface__sinit = 1
+  return 0
+  return 0
+end function
+

@@ -1,0 +1,11 @@
+-- jpackage org.allbinary.game.tick
+-- jinterface TickableInterface extends NamedInterface
+-- jabstract TickableInterface processTick_1
+-- jglobal TickableInterface__sinit 0
+function TickableInterface__clinit()
+  if (TickableInterface__sinit != 0) then return 0 end if
+  TickableInterface__sinit = 1
+  return 0
+  return 0
+end function
+

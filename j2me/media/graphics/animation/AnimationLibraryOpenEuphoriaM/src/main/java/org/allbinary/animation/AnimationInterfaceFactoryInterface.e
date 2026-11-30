@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.animation
+-- jinterface AnimationInterfaceFactoryInterface extends BasicAnimationInterfaceFactoryInterface
+-- jabstract AnimationInterfaceFactoryInterface getInstance_1
+-- jabstract AnimationInterfaceFactoryInterface setInitialScale_1
+-- jglobal AnimationInterfaceFactoryInterface__sinit 0
+function AnimationInterfaceFactoryInterface__clinit()
+  if (AnimationInterfaceFactoryInterface__sinit != 0) then return 0 end if
+  AnimationInterfaceFactoryInterface__sinit = 1
+  return 0
+  return 0
+end function
+

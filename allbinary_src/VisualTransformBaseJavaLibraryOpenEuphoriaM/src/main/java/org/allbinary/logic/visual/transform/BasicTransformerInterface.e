@@ -1,0 +1,16 @@
+-- jpackage org.allbinary.logic.visual.transform
+-- jinterface BasicTransformerInterface extends CompositeTransformInfoInterface
+-- jabstract BasicTransformerInterface setInputStream_1
+-- jabstract BasicTransformerInterface setURIResolver_1
+-- jabstract BasicTransformerInterface getStreamSource_0
+-- jabstract BasicTransformerInterface getInputStream_0
+-- jabstract BasicTransformerInterface getURIResolver_0
+-- jabstract BasicTransformerInterface translate_1
+-- jglobal BasicTransformerInterface__sinit 0
+function BasicTransformerInterface__clinit()
+  if (BasicTransformerInterface__sinit != 0) then return 0 end if
+  BasicTransformerInterface__sinit = 1
+  return 0
+  return 0
+end function
+

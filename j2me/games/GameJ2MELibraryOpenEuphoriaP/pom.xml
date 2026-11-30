@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMOpenEuphoria</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMOpenEuphoria</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryOpenEuphoriaM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryOpenEuphoriaM</module>
+        <!--
+        <module>../../../../working_thirdpartyopeneuphoria/security/BouncyCastleDESJavaLibraryOpenEuphoriaM</module>
+        <module>../../../../working_thirdpartyopeneuphoria/communication/XmlRpc/XmlRpcJavaLibraryOpenEuphoriaM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryOpenEuphoriaM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryOpenEuphoriaM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryOpenEuphoriaM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryOpenEuphoriaM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryOpenEuphoriaM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryOpenEuphoriaM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../DebugJavaLibraryOpenEuphoriaM</module>             
+        <module>../../ResourceLibraryOpenEuphoriaM</module>
+        <module>../../ResourceJ2MEJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../AndroidResourceLibraryOpenEuphoriaM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryOpenEuphoriaM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/GameInputLibraryOpenEuphoriaM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryOpenEuphoriaM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryOpenEuphoriaM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryOpenEuphoriaM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryOpenEuphoriaM</module>   
+        <module>../../games/GameConfigurationJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/GameIntermissionLibraryOpenEuphoriaM</module>
+
+        <module>../../GroupLibraryOpenEuphoriaM</module>
+
+        <module>../../input/NoSensorJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/MotionGestureJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/GameInputPersistanceLibraryOpenEuphoriaM</module>
+        <module>../../games/GameInputNoPersistanceLibraryOpenEuphoriaM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryOpenEuphoriaM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/NoGyroSensorJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryOpenEuphoriaM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryOpenEuphoriaM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/sound/SoundJ2MELibraryOpenEuphoriaM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryOpenEuphoriaM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryOpenEuphoriaM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryOpenEuphoriaM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryOpenEuphoriaM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/GameResourceJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/GameSoundsJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../input/TouchInputLibraryOpenEuphoriaP</module>
+
+        <module>../../media/MediaDataOpenEuphoriaM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryOpenEuphoriaM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryOpenEuphoriaM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../FullScreenNoneJavaLibraryOpenEuphoriaM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryOpenEuphoriaM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../lib/TrigJ2MELibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryOpenEuphoriaM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryOpenEuphoriaM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryOpenEuphoriaM</module>
+
+        <module>../GameNotificationJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryOpenEuphoriaM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryOpenEuphoriaM</module>
+        <module>../SWTJavaLibraryOpenEuphoriaM</module>
+        <module>../GameJ2MELibraryOpenEuphoriaM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOOpenEuphoriaM</module>
+        -->
+    
+    </modules>
+
+</project>
+

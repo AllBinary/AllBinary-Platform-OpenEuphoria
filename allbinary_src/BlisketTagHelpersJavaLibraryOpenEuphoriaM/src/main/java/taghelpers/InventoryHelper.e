@@ -1,0 +1,147 @@
+-- jpackage taghelpers
+-- jclass InventoryHelper extends TagHelper
+-- jfield InventoryHelper logUtil basicItemData weblisketSession response request streetAddress id searchRequest
+-- jglobal InventoryHelper__sinit 0
+function InventoryHelper__clinit()
+  if (InventoryHelper__sinit != 0) then return 0 end if
+  InventoryHelper__sinit = 1
+  jv = TagHelper__clinit()
+  return 0
+  return 0
+end function
+function InventoryHelper__initFields(atom this)
+  jv = InventoryHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+  if (jexc != 0) then return 0 end if
+  jv = InventoryHelper__uset_basicItemData(this, BasicItemData__s_getInstance_0())
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function InventoryHelper__init_2(atom this, atom p_propertiesHashMap, atom p_pageContext)
+  atom l_propertiesHashMap = 0, l_pageContext = 0, l_storeName = 0, l_xslFile = 0, l_storeFrontInterface = 0, l_contentType = 0, l_searchParams = 0
+  l_propertiesHashMap = p_propertiesHashMap
+  l_pageContext = p_pageContext
+  jv = TagHelper__init_0(this)
+  if (jexc != 0) then return 0 end if
+  jv = InventoryHelper__initFields(this)
+  jv = InventoryHelper__uset_response(this, jm_getResponse_0(l_pageContext))
+  if (jexc != 0) then return 0 end if
+  jv = InventoryHelper__uset_request(this, jm_getRequest_0(l_pageContext))
+  if (jexc != 0) then return 0 end if
+  l_storeName = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+  if (jexc != 0) then return 0 end if
+  l_xslFile = jm_get_1__hS(l_propertiesHashMap, jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()))
+  if (jexc != 0) then return 0 end if
+  if ((l_storeName != 0) != 0) then
+    l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(l_storeName)
+    if (jexc != 0) then return 0 end if
+    l_contentType = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), InventoryHelper__uget_request(this))
+    if (jexc != 0) then return 0 end if
+    l_searchParams = SearchParams__new_1(InventoryHelper__uget_request(this))
+    if (jexc != 0) then return 0 end if
+    jv = InventoryHelper__uset_searchRequest(this, SearchRequest__new_6(l_storeFrontInterface, l_searchParams, l_xslFile, l_contentType, l_propertiesHashMap, l_pageContext))
+    if (jexc != 0) then return 0 end if
+  end if
+  jv = jm_getFormData_0(this)
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function InventoryHelper__new_2(atom p_propertiesHashMap, atom p_pageContext)
+  atom this = 0
+  jv = InventoryHelper__clinit()
+  this = jnew(jcid_InventoryHelper, jsize_InventoryHelper)
+  jv = InventoryHelper__init_2(this, p_propertiesHashMap, p_pageContext)
+  if (jexc != 0) then return 0 end if
+  return this
+  return 0
+end function
+function InventoryHelper__m_getFormData_0(atom this)
+  jv = InventoryHelper__uset_id(this, jm_getParameter_1__hS(InventoryHelper__uget_request(this), jgetf_ID(InventoryHelper__uget_basicItemData(this))))
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function InventoryHelper__m_viewSummary_0(atom this)
+  atom l_inventoryViewSearchInterface = 0, l_result = 0, jt_0 = 0, l_e = 0, l_error = 0
+  while 1 do
+    l_inventoryViewSearchInterface = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this))
+    if (jexc != 0) then exit end if
+    l_result = jm_getProduct_1__hS(l_inventoryViewSearchInterface, InventoryHelper__uget_id(this))
+    if (jexc != 0) then exit end if
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+      jv = jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_str(jls_9e2d67c577399447), this, jr_str(jls_4b3242688f9e024e))
+      if (jexc != 0) then exit end if
+    end if
+    return l_result
+    exit
+  end while
+  jt_0 = (jexc != 0)
+  if jt_0 then
+    jt_0 = jr_catch(jcid_Exception)
+  end if
+  if jt_0 then
+    l_e = jexc
+    jexc = 0
+    l_error = jr_str(jls_e58d045df8684584)
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+      jv = jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str(jls_4b3242688f9e024e), l_e)
+      if (jexc != 0) then return 0 end if
+    end if
+    return jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_str(jls_8b0f0ea73162b755)), jr_str(jls_0351423b6e08d795)), jr_strOf(l_e)), jr_str(jls_8b0f0ea73162b755))
+  end if
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function InventoryHelper__m_search_0(atom this)
+  atom l_stringUtil = 0, l_keywords = 0, jt_0 = 0, l_inventoryViewSearchInterface = 0, l_result = 0, jt_1 = 0, l_e = 0, l_error = 0
+  while 1 do
+    l_stringUtil = StringUtil__s_getInstance_0()
+    if (jexc != 0) then exit end if
+    l_keywords = jm_get_1__hS(jm_get_0(jm_getParams_0(InventoryHelper__uget_searchRequest(this))), jgetf_KEYWORDS(InventoryHelper__uget_basicItemData(this)))
+    if (jexc != 0) then exit end if
+    jt_0 = ((l_keywords = 0) != 0)
+    if not jt_0 then
+      jt_0 = ((jm_compareTo_1__hS(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) = 0) != 0)
+    end if
+    if (jt_0 != 0) then return jr_str(jls_cde5cbb7db5687f6) end if
+    l_inventoryViewSearchInterface = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this))
+    if (jexc != 0) then exit end if
+    l_result = jm_searchSingleDynamicPage_0(l_inventoryViewSearchInterface)
+    if (jexc != 0) then exit end if
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+      jv = jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_str(jls_914010a9541807d0), this, jr_str(jls_36a4e99b8a16fd88))
+      if (jexc != 0) then exit end if
+    end if
+    return l_result
+    exit
+  end while
+  jt_1 = (jexc != 0)
+  if jt_1 then
+    jt_1 = jr_catch(jcid_Exception)
+  end if
+  if jt_1 then
+    l_e = jexc
+    jexc = 0
+    l_error = jr_str(jls_7417dbe860bdcaa7)
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+      jv = jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str(jls_36a4e99b8a16fd88), l_e)
+      if (jexc != 0) then return 0 end if
+    end if
+    return jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_str(jls_8b0f0ea73162b755)), jr_str(jls_0351423b6e08d795)), jr_strOf(l_e)), jr_str(jls_8b0f0ea73162b755))
+  end if
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+-- jstr jls_0351423b6e08d795 69,120,99,101,112,116,105,111,110,58,32
+-- jstr jls_36a4e99b8a16fd88 115,101,97,114,99,104,83,105,110,103,108,101,68,121,110,97,109,105,99,80,97,103,101,40,41
+-- jstr jls_4b3242688f9e024e 118,105,101,119,83,117,109,109,97,114,121,40,41
+-- jstr jls_7417dbe860bdcaa7 70,97,105,108,101,100,32,116,111,32,115,101,97,114,99,104,32,73,110,118,101,110,116,111,114,121,32,98,121,32,107,101,121,119,111,114,100
+-- jstr jls_8b0f0ea73162b755 60,98,114,62
+-- jstr jls_914010a9541807d0 83,117,99,99,101,115,115,102,117,108,32,73,110,118,101,110,116,111,114,121,32,68,121,110,97,109,105,99,32,83,101,97,114,99,104
+-- jstr jls_9e2d67c577399447 83,117,99,99,101,115,115,102,117,108,108,32,73,110,118,101,110,116,111,114,121,32,86,105,101,119,32,83,117,109,109,97,114,121
+-- jstr jls_cde5cbb7db5687f6 80,108,101,97,115,101,32,101,110,116,101,114,32,97,32,107,101,121,119,111,114,100,32,105,110,32,116,104,101,32,115,101,97,114,99,104,32,102,105,101,108,100,32,97,98,111,118,101,32,116,104,101,32,83,101,97,114,99,104,32,98,117,116,116,111,110,46
+-- jstr jls_e58d045df8684584 70,97,105,108,101,100,32,116,111,32,86,105,101,119,32,83,117,109,109,97,114,121
+

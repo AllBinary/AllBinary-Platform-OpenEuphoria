@@ -1,0 +1,17 @@
+-- jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+-- jinterface PaymentTransactionInterfaceFactoryInterface
+-- jabstract PaymentTransactionInterfaceFactoryInterface getInstance_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getSaleTransaction_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getCreditTransaction_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getAuthorizationTransaction_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getCaptureDelayedTransaction_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getVoidTransaction_1
+-- jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
+-- jglobal PaymentTransactionInterfaceFactoryInterface__sinit 0
+function PaymentTransactionInterfaceFactoryInterface__clinit()
+  if (PaymentTransactionInterfaceFactoryInterface__sinit != 0) then return 0 end if
+  PaymentTransactionInterfaceFactoryInterface__sinit = 1
+  return 0
+  return 0
+end function
+

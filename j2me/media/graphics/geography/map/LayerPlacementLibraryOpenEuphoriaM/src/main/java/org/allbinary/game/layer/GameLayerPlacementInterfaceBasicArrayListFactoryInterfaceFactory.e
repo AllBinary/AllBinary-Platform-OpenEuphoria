@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.game.layer
+-- jinterface GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory
+-- jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory getInstance_1
+-- jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory size_0
+-- jglobal GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit 0
+function GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__clinit()
+  if (GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit != 0) then return 0 end if
+  GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit = 1
+  return 0
+  return 0
+end function
+

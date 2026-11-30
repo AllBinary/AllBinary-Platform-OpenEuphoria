@@ -1,0 +1,77 @@
+-- jpackage org.allbinary.logic.system
+-- jclass SoftwareInformation extends Object
+-- jfield SoftwareInformation name shortName version
+-- jglobal SoftwareInformation__sinit 0
+function SoftwareInformation__clinit()
+  if (SoftwareInformation__sinit != 0) then return 0 end if
+  SoftwareInformation__sinit = 1
+  jv = Object__clinit()
+  return 0
+  return 0
+end function
+function SoftwareInformation__initFields(atom this)
+  return 0
+  return 0
+end function
+function SoftwareInformation__init_3(atom this, atom p_name, atom p_version, atom p_shortName)
+  atom l_name = 0, l_version = 0, l_shortName = 0
+  l_name = p_name
+  l_version = p_version
+  l_shortName = p_shortName
+  jv = Object__init_0(this)
+  if (jexc != 0) then return 0 end if
+  jv = SoftwareInformation__initFields(this)
+  jv = SoftwareInformation__uset_name(this, l_name)
+  jv = SoftwareInformation__uset_version(this, l_version)
+  jv = SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())))
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function SoftwareInformation__new_3(atom p_name, atom p_version, atom p_shortName)
+  atom this = 0
+  jv = SoftwareInformation__clinit()
+  this = jnew(jcid_SoftwareInformation, jsize_SoftwareInformation)
+  jv = SoftwareInformation__init_3(this, p_name, p_version, p_shortName)
+  if (jexc != 0) then return 0 end if
+  return this
+  return 0
+end function
+function SoftwareInformation__m_getName_0(atom this)
+  return SoftwareInformation__uget_name(this)
+  return 0
+  return 0
+end function
+function SoftwareInformation__m_getVersion_0(atom this)
+  return SoftwareInformation__uget_version(this)
+  return 0
+  return 0
+end function
+function SoftwareInformation__m_toShortString_0(atom this)
+  return SoftwareInformation__uget_shortName(this)
+  return 0
+  return 0
+end function
+function SoftwareInformation__m_toString_0(atom this)
+  atom l_NAME = 0, l_VERSION = 0, l_stringBuffer = 0
+  l_NAME = jr_str(jls_ade219425cdcce27)
+  l_VERSION = jr_str(jls_299b9fdc3e11d546)
+  l_stringBuffer = StringMaker__new_0()
+  if (jexc != 0) then return 0 end if
+  jv = jm_append_1__hS(l_stringBuffer, l_NAME)
+  if (jexc != 0) then return 0 end if
+  jv = jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
+  if (jexc != 0) then return 0 end if
+  jv = jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+  if (jexc != 0) then return 0 end if
+  jv = jm_append_1__hS(l_stringBuffer, l_VERSION)
+  if (jexc != 0) then return 0 end if
+  jv = jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)))
+  if (jexc != 0) then return 0 end if
+  return jm_toString_0(l_stringBuffer)
+  return 0
+  return 0
+end function
+-- jstr jls_299b9fdc3e11d546 86,101,114,115,105,111,110,58,32
+-- jstr jls_ade219425cdcce27 78,97,109,101,58,32
+

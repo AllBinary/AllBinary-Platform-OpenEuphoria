@@ -1,0 +1,114 @@
+-- jpackage org.allbinary.game.paint.help
+-- jclass HelpPaintable extends Paintable implements UpdateMyFontInterface
+-- jfield HelpPaintable displayInfo updateMyFontProcessor myFontProcessor anchor title inputInfo basicColor titleBeginWidth beginWidthArray charHeight
+-- jglobal HelpPaintable__sinit 0
+function HelpPaintable__clinit()
+  if (HelpPaintable__sinit != 0) then return 0 end if
+  HelpPaintable__sinit = 1
+  jv = Paintable__clinit()
+  return 0
+  return 0
+end function
+function HelpPaintable__initFields(atom this)
+  jv = HelpPaintable__uset_displayInfo(this, DisplayInfoSingleton__s_getInstance_0())
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this))
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this))
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT())
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_inputInfo(this, jm_getArrayInstance_0(StringUtil__s_getInstance_0()))
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_beginWidthArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()))
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function HelpPaintable__init_3(atom this, atom p_title, atom p_backgroundBasicColor, atom p_basicColor)
+  atom l_title = 0, l_backgroundBasicColor = 0, l_basicColor = 0
+  l_title = p_title
+  l_backgroundBasicColor = p_backgroundBasicColor
+  l_basicColor = p_basicColor
+  jv = Paintable__init_0(this)
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__initFields(this)
+  jv = HelpPaintable__uset_title(this, l_title)
+  jv = HelpPaintable__uset_basicColor(this, l_basicColor)
+  return 0
+  return 0
+end function
+function HelpPaintable__new_3(atom p_title, atom p_backgroundBasicColor, atom p_basicColor)
+  atom this = 0
+  jv = HelpPaintable__clinit()
+  this = jnew(jcid_HelpPaintable, jsize_HelpPaintable)
+  jv = HelpPaintable__init_3(this, p_title, p_backgroundBasicColor, p_basicColor)
+  if (jexc != 0) then return 0 end if
+  return this
+  return 0
+end function
+function HelpPaintable__m_updateMeasurement_1__pO(atom this, atom p_graphics)
+  atom l_graphics = 0, l_font = 0, l_size = 0, l_index = 0, jfirst_N70491 = 0
+  l_graphics = p_graphics
+  l_font = jm_getFont_0(l_graphics)
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_titleBeginWidth(this, jishr(jm_stringWidth_1__hS(l_font, HelpPaintable__uget_title(this)), 1))
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_charHeight(this, jm_getHeight_0(l_font))
+  if (jexc != 0) then return 0 end if
+  l_size = jr_alen(HelpPaintable__uget_inputInfo(this))
+  l_index = 0
+  jfirst_N70491 = 1
+  while 1 do
+    if (not jfirst_N70491) then
+      l_index = ji((l_index + 1))
+    end if
+    jfirst_N70491 = 0
+    if (not ((l_index < l_size) != 0)) then exit end if
+    jv = jr_aset(HelpPaintable__uget_beginWidthArray(this), l_index, jishr(jm_stringWidth_1__hS(l_font, jr_aget(HelpPaintable__uget_inputInfo(this), l_index)), 1))
+    if (jexc != 0) then exit end if
+  end while
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function HelpPaintable__m_setInputInfoP_1__pA(atom this, atom p_inputInfo)
+  atom l_inputInfo = 0
+  l_inputInfo = p_inputInfo
+  jv = HelpPaintable__uset_inputInfo(this, l_inputInfo)
+  jv = HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))))
+  if (jexc != 0) then return 0 end if
+  jv = HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this))
+  return 0
+  return 0
+end function
+function HelpPaintable__m_paint_1__pO(atom this, atom p_graphics)
+  atom l_graphics = 0, l_halfWidth = 0, l_size = 0, l_index = 0, jfirst_N71179 = 0
+  l_graphics = p_graphics
+  jv = jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+  if (jexc != 0) then return 0 end if
+  l_halfWidth = jm_getLastHalfWidth_0(HelpPaintable__uget_displayInfo(this))
+  if (jexc != 0) then return 0 end if
+  jv = jm_setColor_1__hI(l_graphics, jm_intValue_0(HelpPaintable__uget_basicColor(this)))
+  if (jexc != 0) then return 0 end if
+  jv = jm_drawString_4__hSIII(l_graphics, HelpPaintable__uget_title(this), ji((l_halfWidth - HelpPaintable__uget_titleBeginWidth(this))), HelpPaintable__uget_charHeight(this), HelpPaintable__uget_anchor(this))
+  if (jexc != 0) then return 0 end if
+  l_size = jr_alen(HelpPaintable__uget_inputInfo(this))
+  l_index = 0
+  jfirst_N71179 = 1
+  while 1 do
+    if (not jfirst_N71179) then
+      l_index = ji((l_index + 1))
+    end if
+    jfirst_N71179 = 0
+    if (not ((l_index < l_size) != 0)) then exit end if
+    jv = jm_drawString_4__hSIII(l_graphics, jr_aget(HelpPaintable__uget_inputInfo(this), l_index), ji((l_halfWidth - jr_aget(HelpPaintable__uget_beginWidthArray(this), l_index))), ji((ji((l_index + 3)) * HelpPaintable__uget_charHeight(this))), HelpPaintable__uget_anchor(this))
+    if (jexc != 0) then exit end if
+  end while
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+

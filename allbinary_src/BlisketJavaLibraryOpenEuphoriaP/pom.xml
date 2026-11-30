@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPOpenEuphoria</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPOpenEuphoria</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryOpenEuphoriaP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryOpenEuphoriaM</module>        
+
+        <module>../data/DataTableInterfacesOpenEuphoriaM</module>
+        
+        <module>../QueueJavaLibraryOpenEuphoriaM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryOpenEuphoriaM</module>
+
+        <module>../JavaUtilLibraryOpenEuphoriaM</module>
+        <module>../NullInitInfoJavaLibraryOpenEuphoriaM</module>        
+        <module>../InitInfoJavaLibraryOpenEuphoriaM</module>
+        <module>../PreLoaderHttpJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../TagsBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../CustomLoaderJavaLibraryOpenEuphoriaM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryOpenEuphoriaM</module>
+        <module>../logic/data/file/FileJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryOpenEuphoriaM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryOpenEuphoriaM</module>
+
+        <module>../VisualStyleJavaLibraryOpenEuphoriaM</module>
+
+        <module>../ConfigurationJavaLibraryOpenEuphoriaM</module>
+
+        <module>../VisualTransformBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../CategoryBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../CategoryJavaLibraryOpenEuphoriaM</module>
+
+        <module>../UserJavaLibraryOpenEuphoriaM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryOpenEuphoriaM</module>
+        <module>../PaymentGatewayJavaLibraryOpenEuphoriaM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryOpenEuphoriaM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryOpenEuphoriaM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryOpenEuphoriaM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntityVisualTransformJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntityUserJavaLibraryOpenEuphoriaM</module>
+        <module>../data/EntityWorkflowJavaLibraryOpenEuphoriaM</module>
+
+        <module>../SMTPConfigurationJavaLibraryOpenEuphoriaM</module>
+        <module>../SMTPBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../VisualTransformJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryOpenEuphoriaM</module>
+        <module>../GatewayJavaLibraryOpenEuphoriaM</module>
+        
+        <module>../WorkflowBaseJavaLibraryOpenEuphoriaM</module>
+        <module>../WorkflowJavaLibraryOpenEuphoriaM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryOpenEuphoriaM</module>
+        <module>../BlisketPreVOJavaLibraryOpenEuphoriaM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryOpenEuphoriaM</module>
+
+        <module>../UserCommerceJavaLibraryOpenEuphoriaM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryOpenEuphoriaM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryOpenEuphoriaM</module>
+        <module>../BlisketBaseJavaLibraryOpenEuphoriaM</module>
+
+        <module>../logging/LoggingGAEAllOpenEuphoriaM</module>
+        <module>../BlisketJavaLibraryOpenEuphoriaM</module>
+        
+    </modules>
+
+</project>
+

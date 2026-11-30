@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMOpenEuphoria</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMOpenEuphoria</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryOpenEuphoriaM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryOpenEuphoriaM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryOpenEuphoriaM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryOpenEuphoriaM</module>
+                <module>../../games/GameScoresLocalLibraryOpenEuphoriaM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryOpenEuphoriaM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryOpenEuphoriaM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryOpenEuphoriaM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryOpenEuphoriaM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryOpenEuphoriaM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryOpenEuphoriaM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryOpenEuphoriaM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryOpenEuphoriaM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryOpenEuphoriaM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workopeneuphoria/j2me/media/graphics/FormJMEJavaLibraryOpenEuphoriaM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workopeneuphoria/j2me/media/graphics/FormJSEJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryOpenEuphoriaM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryOpenEuphoriaM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryOpenEuphoriaM</module>-->
+
+        <!--
+                <module>../../../../workopeneuphoria/j2me/ScreenCaptureAndroidJavaLibraryOpenEuphoriaM</module>
+        -->
+    </modules>
+
+</project>
+

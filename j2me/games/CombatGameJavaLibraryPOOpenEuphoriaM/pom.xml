@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMOpenEuphoria</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMOpenEuphoria</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryOpenEuphoriaM</module>
+
+        <module>../../../physics/MovementJavaLibraryOpenEuphoriaM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/PickupGameJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryOpenEuphoriaM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryOpenEuphoriaM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryOpenEuphoriaM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryOpenEuphoriaM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryOpenEuphoriaM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryOpenEuphoriaM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryOpenEuphoriaM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryOpenEuphoriaM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryOpenEuphoriaM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryOpenEuphoriaM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryOpenEuphoriaM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/CollisionLibraryOpenEuphoriaM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/PickupLayerJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/DamageGameJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/DropJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/WeaponLayerJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/CombatGameJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/LifeJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryOpenEuphoriaM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryOpenEuphoriaM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryOpenEuphoriaM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryOpenEuphoriaM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryOpenEuphoriaM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackOpenEuphoriaP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workopeneuphoria/j2me/games/strategy/rts/RTSGameJavaLibraryOpenEuphoriaP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryOpenEuphoriaP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryOpenEuphoriaM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryOpenEuphoriaM</module>
+
+        <module>../../input/TrackingEventJavaLibraryOpenEuphoriaM</module>
+        <module>../../../game/behavior/BehaviorLibraryOpenEuphoriaP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryOpenEuphoriaP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryOpenEuphoriaM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryOpenEuphoriaM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryOpenEuphoriaM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryOpenEuphoriaM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

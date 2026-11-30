@@ -1,0 +1,75 @@
+-- jpackage org.allbinary.logic.communication.log
+-- jclass LogFactory extends Object
+-- jglobal LogFactory__sinit 0
+-- jglobal LogFactory__sv_LOG 0
+function LogFactory__sget_LOG()
+  jv = LogFactory__clinit()
+  return LogFactory__sv_LOG
+  return 0
+end function
+function LogFactory__sset_LOG(atom v)
+  jv = LogFactory__clinit()
+  LogFactory__sv_LOG = v
+  return v
+  return 0
+end function
+function LogFactory__clinit()
+  if (LogFactory__sinit != 0) then return 0 end if
+  LogFactory__sinit = 1
+  jv = Object__clinit()
+  LogFactory__sv_LOG = Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+  return 0
+  return 0
+end function
+function LogFactory__initFields(atom this)
+  return 0
+  return 0
+end function
+function LogFactory__init_0(atom this)
+  jv = Object__init_0(this)
+  if (jexc != 0) then return 0 end if
+  return LogFactory__initFields(this)
+  return 0
+end function
+function LogFactory__new_0()
+  atom this = 0
+  jv = LogFactory__clinit()
+  this = jnew(jcid_LogFactory, jsize_LogFactory)
+  jv = LogFactory__init_0(this)
+  if (jexc != 0) then return 0 end if
+  return this
+  return 0
+end function
+function LogFactory__s_getInstanceD_0()
+  atom l_stringUtil = 0, l_nullUtil = 0
+  jv = LogFactory__clinit()
+  l_stringUtil = StringUtil__s_getInstance_0()
+  if (jexc != 0) then return 0 end if
+  l_nullUtil = NullUtil__s_getInstance_0()
+  if (jexc != 0) then return 0 end if
+  return Log__new_4(jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil), jgetf_EMPTY_STRING(l_stringUtil), jgetf_NULL_OBJECT(l_nullUtil))
+  return 0
+  return 0
+end function
+function LogFactory__s_getInstance_4__pSOSO(atom p_specialMessage, atom p_anyType, atom p_functionName, atom p_exception)
+  atom l_specialMessage = 0, l_anyType = 0, l_functionName = 0, l_exception = 0
+  jv = LogFactory__clinit()
+  l_specialMessage = p_specialMessage
+  l_anyType = p_anyType
+  l_functionName = p_functionName
+  l_exception = p_exception
+  return LogFactory__sget_LOG()
+  return 0
+  return 0
+end function
+function LogFactory__s_getInstanceF_3__pSOS(atom p_specialMessage, atom p_anyType, atom p_functionName)
+  atom l_specialMessage = 0, l_anyType = 0, l_functionName = 0
+  jv = LogFactory__clinit()
+  l_specialMessage = p_specialMessage
+  l_anyType = p_anyType
+  l_functionName = p_functionName
+  return LogFactory__sget_LOG()
+  return 0
+  return 0
+end function
+
