@@ -60,7 +60,7 @@ function PrintLicenseInitInfo__m_getLicenseInitInfo_0(atom this)
   return 0
 end function
 function PrintLicenseInitInfo__m_printInitInfo_0(atom this)
-  atom l_licenseInitInfo = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N68511 = 0, jt_0 = 0, l_e = 0
+  atom l_licenseInitInfo = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N68497 = 0, jt_0 = 0, l_e = 0
   while 1 do
     l_licenseInitInfo = jm_getLicenseInitInfo_0(this)
     if (jexc != 0) then exit end if
@@ -71,12 +71,12 @@ function PrintLicenseInitInfo__m_printInitInfo_0(atom this)
     l_size = jm_size_0(l_list)
     if (jexc != 0) then exit end if
     l_index = 0
-    jfirst_N68511 = 1
+    jfirst_N68497 = 1
     while 1 do
-      if (not jfirst_N68511) then
+      if (not jfirst_N68497) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N68511 = 0
+      jfirst_N68497 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jr_println(jr_concat(jr_str(jls_b641cae53355e30d), jr_strOf(jm_get_1__hI(l_list, l_index))))
       if (jexc != 0) then exit end if

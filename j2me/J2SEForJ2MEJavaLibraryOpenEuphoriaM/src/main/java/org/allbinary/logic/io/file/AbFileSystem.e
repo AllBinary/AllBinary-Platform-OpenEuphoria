@@ -94,7 +94,7 @@ function AbFileSystem__m_readAsString_1__pS(atom this, atom p_fileName)
   return 0
 end function
 function AbFileSystem__m_readAsString_2__pSA(atom this, atom p_fileName, atom p_bytes)
-  atom l_fileName = 0, l_bytes = 0, l_closeable = 0, l_idFile = 0, l_size = 0, jt_0 = 0, l_e = 0, jsave_N70595 = 0
+  atom l_fileName = 0, l_bytes = 0, l_closeable = 0, l_idFile = 0, l_size = 0, jt_0 = 0, l_e = 0, jsave_N70581 = 0
   l_fileName = p_fileName
   l_bytes = p_bytes
   l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -118,12 +118,12 @@ function AbFileSystem__m_readAsString_2__pSA(atom this, atom p_fileName, atom p_
     jv = jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jls_e5095b54aadbb8ed), l_e)
     if (jexc != 0) then return 0 end if
   end if
-  jsave_N70595 = jexc
+  jsave_N70581 = jexc
   jexc = 0
   jv = jm_close_1__hO(this, l_closeable)
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N70595
+    jexc = jsave_N70581
   end if
   if (jexc != 0) then return 0 end if
   return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())

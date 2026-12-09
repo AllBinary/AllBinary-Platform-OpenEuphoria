@@ -98,7 +98,7 @@ end function
 function BasicWeblisketSession__m_setStoreName_1__pS(atom this, atom p_value)
   atom l_value = 0
   l_value = p_value
-  jv = jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+  jv = jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -139,7 +139,7 @@ function BasicWeblisketSession__m_getTimeout_0(atom this)
   return 0
 end function
 function BasicWeblisketSession__m_getStoreName_0(atom this)
-  return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+  return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
   return 0
   return 0
 end function

@@ -29,7 +29,7 @@ function SetLicenseInitInfo__initFields(atom this)
   return 0
 end function
 function SetLicenseInitInfo__init_1(atom this, atom p_options)
-  atom l_options = 0, l_index = 0, jfirst_N68804 = 0
+  atom l_options = 0, l_index = 0, jfirst_N68790 = 0
   l_options = p_options
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
@@ -37,12 +37,12 @@ function SetLicenseInitInfo__init_1(atom this, atom p_options)
   jv = jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
   if (jexc != 0) then return 0 end if
   l_index = 1
-  jfirst_N68804 = 1
+  jfirst_N68790 = 1
   while 1 do
-    if (not jfirst_N68804) then
+    if (not jfirst_N68790) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N68804 = 0
+    jfirst_N68790 = 0
     if (not ((l_index < jr_alen(l_options)) != 0)) then exit end if
     jv = jm_add_1__hS(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index))
     if (jexc != 0) then exit end if

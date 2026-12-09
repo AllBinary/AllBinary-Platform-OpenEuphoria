@@ -291,8 +291,8 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
   return 0
 end function
 function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalImage, atom p_canvasScale, atom p_resize)
-  atom l_originalImage = 0, l_canvasScale = 0, l_resize = 0, l_newWidth = 0, l_newHeight = 0, l_image = 0, l_originalImageData = 0, l_mutableImage2 = 0, l_halfWidthDelta = 0, l_halfHeightDelta = 0, l_originalPixelArray = 0, l_newPixelArray = 0, l_width = 0, l_height = 0, l_i = 0, jfirst_N91542 = 0
-  atom l_index = 0, jfirst_N91692 = 0, l_index2 = 0, jfirst_N91700 = 0, l_originalImmutableImage = 0, jfirst_N90388 = 0, jfirst_N90538 = 0, jfirst_N90546 = 0
+  atom l_originalImage = 0, l_canvasScale = 0, l_resize = 0, l_newWidth = 0, l_newHeight = 0, l_image = 0, l_originalImageData = 0, l_mutableImage2 = 0, l_halfWidthDelta = 0, l_halfHeightDelta = 0, l_originalPixelArray = 0, l_newPixelArray = 0, l_width = 0, l_height = 0, l_i = 0, jfirst_N91548 = 0
+  atom l_index = 0, jfirst_N91698 = 0, l_index2 = 0, jfirst_N91706 = 0, l_originalImmutableImage = 0, jfirst_N90394 = 0, jfirst_N90544 = 0, jfirst_N90552 = 0
   l_originalImage = p_originalImage
   l_canvasScale = p_canvasScale
   l_resize = p_resize
@@ -332,32 +332,32 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
     l_height = jm_getHeight_0(l_originalImage)
     if (jexc != 0) then return 0 end if
     l_i = 0
-    jfirst_N91542 = 1
+    jfirst_N91548 = 1
     while 1 do
-      if (not jfirst_N91542) then
+      if (not jfirst_N91548) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N91542 = 0
+      jfirst_N91548 = 0
       if (not ((l_i < l_height) != 0)) then exit end if
       jv = jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji((l_i * l_width)))
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
     l_index = l_halfWidthDelta
-    jfirst_N91692 = 1
+    jfirst_N91698 = 1
     while 1 do
-      if (not jfirst_N91692) then
+      if (not jfirst_N91698) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N91692 = 0
+      jfirst_N91698 = 0
       if (not ((l_index < l_width) != 0)) then exit end if
       l_index2 = l_halfHeightDelta
-      jfirst_N91700 = 1
+      jfirst_N91706 = 1
       while 1 do
-        if (not jfirst_N91700) then
+        if (not jfirst_N91706) then
           l_index2 = ji((l_index2 + 1))
         end if
-        jfirst_N91700 = 0
+        jfirst_N91706 = 0
         if (not ((l_index2 < l_height) != 0)) then exit end if
         jv = jr_aset(l_newPixelArray, ji((l_index + ji((l_index2 * l_width)))), jr_aget(l_originalPixelArray, ji((ji((l_index - l_halfWidthDelta)) + ji((ji((l_index2 - l_halfHeightDelta)) * l_width))))))
         if (jexc != 0) then exit end if
@@ -385,32 +385,32 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
     l_height = jm_getHeight_0(l_originalImage)
     if (jexc != 0) then return 0 end if
     l_i = 0
-    jfirst_N90388 = 1
+    jfirst_N90394 = 1
     while 1 do
-      if (not jfirst_N90388) then
+      if (not jfirst_N90394) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N90388 = 0
+      jfirst_N90394 = 0
       if (not ((l_i < l_height) != 0)) then exit end if
       jv = jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji((l_i * l_width)))
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
     l_index = l_halfWidthDelta
-    jfirst_N90538 = 1
+    jfirst_N90544 = 1
     while 1 do
-      if (not jfirst_N90538) then
+      if (not jfirst_N90544) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N90538 = 0
+      jfirst_N90544 = 0
       if (not ((l_index < l_width) != 0)) then exit end if
       l_index2 = l_halfHeightDelta
-      jfirst_N90546 = 1
+      jfirst_N90552 = 1
       while 1 do
-        if (not jfirst_N90546) then
+        if (not jfirst_N90552) then
           l_index2 = ji((l_index2 + 1))
         end if
-        jfirst_N90546 = 0
+        jfirst_N90552 = 0
         if (not ((l_index2 < l_height) != 0)) then exit end if
         jv = jr_aset(l_newPixelArray, ji((l_index + ji((l_index2 * l_width)))), jr_aget(l_originalPixelArray, ji((ji((l_index - l_halfWidthDelta)) + ji((ji((l_index2 - l_halfHeightDelta)) * l_width))))))
         if (jexc != 0) then exit end if

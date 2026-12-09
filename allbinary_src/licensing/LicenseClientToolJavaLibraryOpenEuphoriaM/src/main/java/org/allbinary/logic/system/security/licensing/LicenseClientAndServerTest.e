@@ -18,7 +18,7 @@ function LicenseClientAndServerTest__initFields(atom this)
   return 0
 end function
 function LicenseClientAndServerTest__init_1(atom this, atom p_options)
-  atom l_options = 0, l_index = 0, jfirst_N69582 = 0, l_file = 0, l_reader = 0, l_lineNumberReader = 0
+  atom l_options = 0, l_index = 0, jfirst_N69568 = 0, l_file = 0, l_reader = 0, l_lineNumberReader = 0
   l_options = p_options
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
@@ -26,12 +26,12 @@ function LicenseClientAndServerTest__init_1(atom this, atom p_options)
   jv = jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
   if (jexc != 0) then return 0 end if
   l_index = 1
-  jfirst_N69582 = 1
+  jfirst_N69568 = 1
   while 1 do
-    if (not jfirst_N69582) then
+    if (not jfirst_N69568) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69582 = 0
+    jfirst_N69568 = 0
     if (not ((l_index < jr_alen(l_options)) != 0)) then exit end if
     jv = jm_add_1__hS(LicenseClientAndServerTest__uget_vector(this), jr_aget(l_options, l_index))
     if (jexc != 0) then exit end if
@@ -63,7 +63,7 @@ function LicenseClientAndServerTest__new_1(atom p_options)
   return 0
 end function
 function LicenseClientAndServerTest__m_test_0(atom this)
-  atom l_stringBuffer = 0, l_list = 0, l_TESTING = 0, l_PROCESSING = 0, l_END = 0, l_RESULT = 0, l_size = 0, l_index = 0, jfirst_N70331 = 0, l_serverName = 0, l_licenseInitInfo = 0, l_abeClientInformation = 0, l_xmlRpcAbeLicenseClient = 0, l_abeLicenseInterface = 0, jt_0 = 0, l_e = 0
+  atom l_stringBuffer = 0, l_list = 0, l_TESTING = 0, l_PROCESSING = 0, l_END = 0, l_RESULT = 0, l_size = 0, l_index = 0, jfirst_N70317 = 0, l_serverName = 0, l_licenseInitInfo = 0, l_abeClientInformation = 0, l_xmlRpcAbeLicenseClient = 0, l_abeLicenseInterface = 0, jt_0 = 0, l_e = 0
   atom jt_1 = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
@@ -77,12 +77,12 @@ function LicenseClientAndServerTest__m_test_0(atom this)
     l_size = jm_size_0(LicenseClientAndServerTest__uget_vector(this))
     if (jexc != 0) then exit end if
     l_index = 0
-    jfirst_N70331 = 1
+    jfirst_N70317 = 1
     while 1 do
-      if (not jfirst_N70331) then
+      if (not jfirst_N70317) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N70331 = 0
+      jfirst_N70317 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_append_1__hS(l_stringBuffer, l_TESTING)
       if (jexc != 0) then exit end if

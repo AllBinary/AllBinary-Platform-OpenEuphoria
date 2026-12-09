@@ -691,18 +691,18 @@ function MyFrame__m_jMenuItem1ActionPerformed_1__pO(atom this, atom p_evt)
   return 0
 end function
 function MyFrame__m_onFiles_1__pA(atom this, atom p_files)
-  atom l_files = 0, l_index = 0, jfirst_N92153 = 0, l_document = 0, l_workAreaJPanel = 0, jt_0 = 0, l_e = 0
+  atom l_files = 0, l_index = 0, jfirst_N92139 = 0, l_document = 0, l_workAreaJPanel = 0, jt_0 = 0, l_e = 0
   l_files = p_files
   while 1 do
     jv = jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jls_484690e97d96c0b3), jr_strOf(l_files)), this, jr_str(jls_e48a6e75a07eae4a))
     if (jexc != 0) then exit end if
     l_index = 0
-    jfirst_N92153 = 1
+    jfirst_N92139 = 1
     while 1 do
-      if (not jfirst_N92153) then
+      if (not jfirst_N92139) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N92153 = 0
+      jfirst_N92139 = 0
       if (not ((l_index < jr_alen(l_files)) != 0)) then exit end if
       l_document = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index))
       if (jexc != 0) then exit end if
@@ -857,16 +857,16 @@ function MyFrame__m_getSelectedWorkArea_0(atom this)
   return 0
 end function
 function MyFrame__m_updateSelectedWorkArea_0(atom this)
-  atom l_numberOfTabs = 0, l_index = 0, jfirst_N94496 = 0, l_workAreaJPanel = 0
+  atom l_numberOfTabs = 0, l_index = 0, jfirst_N94482 = 0, l_workAreaJPanel = 0
   l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N94496 = 1
+  jfirst_N94482 = 1
   while 1 do
-    if (not jfirst_N94496) then
+    if (not jfirst_N94482) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N94496 = 0
+    jfirst_N94482 = 0
     if (not ((l_index < l_numberOfTabs) != 0)) then exit end if
     l_workAreaJPanel = jm_getComponentAt_1__hI(MyFrame__uget_jTabbedPane(this), l_index)
     if (jexc != 0) then exit end if

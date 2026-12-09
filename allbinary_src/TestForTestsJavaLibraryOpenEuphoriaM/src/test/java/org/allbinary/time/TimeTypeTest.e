@@ -46,18 +46,18 @@ function TimeTypeTest__s_millisForHourLocal_1__pI(atom p_hour)
   return 0
 end function
 function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(atom this)
-  atom jt_0 = 0, jiterable_N67060 = 0, jiterator_N67060 = 0, jt_1 = 0, l_h = 0, l_util = 0
+  atom jt_0 = 0, jiterable_N67050 = 0, jiterator_N67050 = 0, jt_1 = 0, l_h = 0, l_util = 0
   jt_0 = jr_newArray(6)
   jv = jr_afill(jt_0, 0, {0,1,2,3,4,5})
-  jiterable_N67060 = jt_0
-  jiterator_N67060 = jm_iterator_0(jiterable_N67060)
+  jiterable_N67050 = jt_0
+  jiterator_N67050 = jm_iterator_0(jiterable_N67050)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N67060) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N67050) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N67060)
+    l_h = jm_next_0(jiterator_N67050)
     l_util = TestableTimeTypeUtil__new_1(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str(jls_340280aabf376cb4), jr_strOfLong(l_h)))
@@ -68,18 +68,18 @@ function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(atom this)
   return 0
 end function
 function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(atom this)
-  atom jt_0 = 0, jiterable_N67282 = 0, jiterator_N67282 = 0, jt_1 = 0, l_h = 0, l_util = 0
+  atom jt_0 = 0, jiterable_N67272 = 0, jiterator_N67272 = 0, jt_1 = 0, l_h = 0, l_util = 0
   jt_0 = jr_newArray(5)
   jv = jr_afill(jt_0, 0, {19,20,21,22,23})
-  jiterable_N67282 = jt_0
-  jiterator_N67282 = jm_iterator_0(jiterable_N67282)
+  jiterable_N67272 = jt_0
+  jiterator_N67272 = jm_iterator_0(jiterable_N67272)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N67282) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N67272) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N67282)
+    l_h = jm_next_0(jiterator_N67272)
     l_util = TestableTimeTypeUtil__new_1(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str(jls_340280aabf376cb4), jr_strOfLong(l_h)))
@@ -90,18 +90,18 @@ function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(atom th
   return 0
 end function
 function TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(atom this)
-  atom jt_0 = 0, jiterable_N67500 = 0, jiterator_N67500 = 0, jt_1 = 0, l_h = 0, l_util = 0
+  atom jt_0 = 0, jiterable_N67490 = 0, jiterator_N67490 = 0, jt_1 = 0, l_h = 0, l_util = 0
   jt_0 = jr_newArray(2)
   jv = jr_afill(jt_0, 0, {6,18})
-  jiterable_N67500 = jt_0
-  jiterator_N67500 = jm_iterator_0(jiterable_N67500)
+  jiterable_N67490 = jt_0
+  jiterator_N67490 = jm_iterator_0(jiterable_N67490)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N67500) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N67490) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N67500)
+    l_h = jm_next_0(jiterator_N67490)
     l_util = TestableTimeTypeUtil__new_1(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertFalse_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str(jls_0019cdd69a036afe), jr_strOfLong(l_h)))
@@ -125,20 +125,20 @@ function TimeTypeTest__m_getNightOrDay_returns_expected_label_0(atom this)
   return 0
 end function
 function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(atom this)
-  atom l_util = 0, jt_0 = 0, jiterable_N67988 = 0, jiterator_N67988 = 0, jt_1 = 0, l_h = 0, l_millis = 0
+  atom l_util = 0, jt_0 = 0, jiterable_N67978 = 0, jiterator_N67978 = 0, jt_1 = 0, l_h = 0, l_millis = 0
   l_util = TimeTypeUtil__new_0()
   if (jexc != 0) then return 0 end if
   jt_0 = jr_newArray(5)
   jv = jr_afill(jt_0, 0, {0,6,12,18,23})
-  jiterable_N67988 = jt_0
-  jiterator_N67988 = jm_iterator_0(jiterable_N67988)
+  jiterable_N67978 = jt_0
+  jiterator_N67978 = jm_iterator_0(jiterable_N67978)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N67988) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N67978) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N67988)
+    l_h = jm_next_0(jiterator_N67978)
     l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertEquals_3__hIUS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jls_6e6c74696dbbdd6a), jr_strOfLong(l_h)))
@@ -149,20 +149,20 @@ function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(atom t
   return 0
 end function
 function TimeTypeTest__m_isNight_long_expected_ranges_0(atom this)
-  atom l_util = 0, jt_0 = 0, jiterable_N68264 = 0, jiterator_N68264 = 0, jt_1 = 0, l_h = 0, l_millis = 0, jt_2 = 0, jiterable_N68480 = 0, jiterator_N68480 = 0, jt_3 = 0
+  atom l_util = 0, jt_0 = 0, jiterable_N68254 = 0, jiterator_N68254 = 0, jt_1 = 0, l_h = 0, l_millis = 0, jt_2 = 0, jiterable_N68470 = 0, jiterator_N68470 = 0, jt_3 = 0
   l_util = TimeTypeUtil__new_0()
   if (jexc != 0) then return 0 end if
   jt_0 = jr_newArray(11)
   jv = jr_afill(jt_0, 0, {0,1,2,3,4,5,19,20,21,22,23})
-  jiterable_N68264 = jt_0
-  jiterator_N68264 = jm_iterator_0(jiterable_N68264)
+  jiterable_N68254 = jt_0
+  jiterator_N68254 = jm_iterator_0(jiterable_N68254)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N68264) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N68254) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N68264)
+    l_h = jm_next_0(jiterator_N68254)
     l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str(jls_340280aabf376cb4), jr_strOfLong(l_h)))
@@ -171,15 +171,15 @@ function TimeTypeTest__m_isNight_long_expected_ranges_0(atom this)
   if (jexc != 0) then return 0 end if
   jt_2 = jr_newArray(4)
   jv = jr_afill(jt_2, 0, {6,7,12,18})
-  jiterable_N68480 = jt_2
-  jiterator_N68480 = jm_iterator_0(jiterable_N68480)
+  jiterable_N68470 = jt_2
+  jiterator_N68470 = jm_iterator_0(jiterable_N68470)
   while 1 do
     jt_3 = (jexc = 0)
     if jt_3 then
-      jt_3 = (jm_hasNext_0(jiterator_N68480) != 0)
+      jt_3 = (jm_hasNext_0(jiterator_N68470) != 0)
     end if
     if not jt_3 then exit end if
-    l_h = jm_next_0(jiterator_N68480)
+    l_h = jm_next_0(jiterator_N68470)
     l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str(jls_bad70623580f1837), jr_strOfLong(l_h)))
@@ -205,20 +205,20 @@ function TimeTypeTest__m_getNightOrDay_long_consistency_0(atom this)
   return 0
 end function
 function TimeTypeTest__m_boundaries_day_for_long_based_api_0(atom this)
-  atom l_util = 0, jt_0 = 0, jiterable_N69052 = 0, jiterator_N69052 = 0, jt_1 = 0, l_h = 0, l_millis = 0
+  atom l_util = 0, jt_0 = 0, jiterable_N69042 = 0, jiterator_N69042 = 0, jt_1 = 0, l_h = 0, l_millis = 0
   l_util = TimeTypeUtil__new_0()
   if (jexc != 0) then return 0 end if
   jt_0 = jr_newArray(2)
   jv = jr_afill(jt_0, 0, {6,18})
-  jiterable_N69052 = jt_0
-  jiterator_N69052 = jm_iterator_0(jiterable_N69052)
+  jiterable_N69042 = jt_0
+  jiterator_N69042 = jm_iterator_0(jiterable_N69042)
   while 1 do
     jt_1 = (jexc = 0)
     if jt_1 then
-      jt_1 = (jm_hasNext_0(jiterator_N69052) != 0)
+      jt_1 = (jm_hasNext_0(jiterator_N69042) != 0)
     end if
     if not jt_1 then exit end if
-    l_h = jm_next_0(jiterator_N69052)
+    l_h = jm_next_0(jiterator_N69042)
     l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
     if (jexc != 0) then exit end if
     jv = Assertions__s_assertFalse_1__hZ(jm_isNight_1__hL(l_util, l_millis))

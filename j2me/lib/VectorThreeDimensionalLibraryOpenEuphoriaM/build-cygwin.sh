@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the OpenEuphoria files the OpenEuphoria converter generated. The Euphoria files are the Goose converter's output
+# Own converter and runtime (2026-12): the OpenEuphoria files now come from the OpenEuphoria converter's own XSL (converter/openeuphoria),
+# not from the Goose output translated as said below, and the runtime class files in workopeneuphoria J2SEForOpenEuphoriaLibraryOpenEuphoriaM are
+# OpenEuphoria source (the Goose route that first made them is retired: planned_language_build/openeuphoria/retired_goose_route).
+# Checks the OpenEuphoria files the OpenEuphoria converter generated. The Euphoria files were once the Goose converter's output
 # translated to OpenEuphoria 4.1, so a project is one program like Goose: the hand written runtime, the Euphoria sources
 # of the dependencies (META-INF/openeuphoria/src of their jars) and this project are copied to one tree and
 # OpenEuphoriaProgramGenerator writes jprogram.ex (class ids, globals, the runtime, every file, method dispatchers, field
@@ -12,6 +15,10 @@
 # error stops it with exit 1; the program must print "OpenEuphoria program initialized" and exit 0). stdin of eui is
 # /dev/null (Euphoria waits for a key after an error on a console) and the run has a timeout (the flags: seconds).
 # Nothing is removed: the program tree is a new folder of the object folder.
+# Tier 3 (2026-12-09, BBC BASIC/Io/CLIPS precedent): the generator runs with -clinits, so the program runs the static
+# initializer of every declared class and prints a reset line for each one that leaves a Java exception, then
+# "OpenEuphoria static initializers run: N (K left an exception)" and "OpenEuphoria program initialized". The run output
+# is kept in <object>/run.out; the module passes only with eui exit 0 and both lines.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -106,7 +113,7 @@ cp -R "$source_dir/." "$tree/"
 echo "OpenEuphoria files: $(find "$source_dir" -type f -name '*.e' | wc -l)"
 
 cd "$tree" || exit 1
-generated="$(java "$generator" . jprogram.ex)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.ex -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^-- j(class|interface) [A-Za-z0-9_]+" -r --include='*.e' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -120,8 +127,11 @@ errors=$((errors + findings))
 # static initializer
 output="$(timeout "$run_seconds" "$compiler" jprogram.ex < /dev/null 2>&1)"
 status=$?
-echo "$output" | tr -d '\r' | head -50
-if [ "$status" != "0" ] || ! echo "$output" | grep -q "OpenEuphoria program initialized"; then
+echo "$output" | tr -d '\r' > "$object_dir/run.out"
+grep -E '^OpenEuphoria static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -2000
+grep -v -E '^OpenEuphoria static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -50
+if [ "$status" != "0" ] || ! grep -q '^OpenEuphoria static initializers run: ' "$object_dir/run.out" || ! grep -q '^OpenEuphoria program initialized$' "$object_dir/run.out"; then
+    echo "OpenEuphoria static initializer run failed: $artifact (exit $status, $(wc -l < "$object_dir/run.out") output lines; last: $(tail -1 "$object_dir/run.out"))"
     errors=$((errors + 1))
     if [ -f ex.err ]; then
         echo "OpenEuphoria ex.err:"

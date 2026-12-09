@@ -50,7 +50,7 @@ function CssProperty__init_b_1(atom this, atom p_node)
     jv = jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str(jls_ade219425cdcce27), jm_getName_0(this)), this, jr_str(jls_244f5f0b93c50f42))
     if (jexc != 0) then return 0 end if
   end if
-  l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+  l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
   if (jexc != 0) then return 0 end if
   jv = CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_1(l_propertyValuesNode))
   if (jexc != 0) then return 0 end if

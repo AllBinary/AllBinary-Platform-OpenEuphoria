@@ -26,7 +26,7 @@ function BasicWorkFlow__init_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_0())
   if (jexc != 0) then return 0 end if
-  l_workFlowNode = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+  l_workFlowNode = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   jv = jm_appendChild_1__hO(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode)
   if (jexc != 0) then return 0 end if
@@ -160,7 +160,7 @@ function BasicWorkFlow__m_toXmlNode_1__pO(atom this, atom p_document)
     if (jexc != 0) then exit end if
     l_keySet = jm_keySet_0(l_hashMap)
     if (jexc != 0) then exit end if
-    l_node = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+    l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
     if (jexc != 0) then exit end if
     l_nameArray = jm_toArray_0(l_keySet)
     if (jexc != 0) then exit end if

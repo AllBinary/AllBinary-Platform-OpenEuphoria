@@ -135,7 +135,7 @@ function CategoryTag__m_doStartTag_0(atom this)
       if ((jm_getCommand_0(this) != 0) != 0) then
         jv = jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), CategoryTag__uget_xsl(this))
         if (jexc != 0) then exit end if
-        if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) != 0) then
+        if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) != 0) then
           l_output = jm_viewCategory_0(this)
           if (jexc != 0) then exit end if
           if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
@@ -143,7 +143,7 @@ function CategoryTag__m_doStartTag_0(atom this)
             if (jexc != 0) then exit end if
           end if
         else
-          if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) != 0) then
+          if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0) != 0) then
             l_output = jm_viewCategories_0(this)
             if (jexc != 0) then exit end if
             if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then

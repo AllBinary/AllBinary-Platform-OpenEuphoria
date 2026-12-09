@@ -36,7 +36,7 @@ function StoreFileGenerator__init_1(atom this, atom p_transformInfoInterface)
   if (jexc != 0) then return 0 end if
   l_abPath = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  l_fileName = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
+  l_fileName = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if

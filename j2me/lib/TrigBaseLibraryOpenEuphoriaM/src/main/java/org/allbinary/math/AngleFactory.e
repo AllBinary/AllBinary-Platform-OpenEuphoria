@@ -47,7 +47,7 @@ function AngleFactory__s_getInstance_0()
   return 0
 end function
 function AngleFactory__init_0(atom this)
-  atom l_commonPhoneStrings = 0, l_total = 0, l_index = 0, jfirst_N68543 = 0, jfirst_N68778 = 0, jfirst_N69013 = 0, jfirst_N69248 = 0
+  atom l_commonPhoneStrings = 0, l_total = 0, l_index = 0, jfirst_N68529 = 0, jfirst_N68764 = 0, jfirst_N68999 = 0, jfirst_N69234 = 0
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = AngleFactory__initFields(this)
@@ -59,12 +59,12 @@ function AngleFactory__init_0(atom this)
   jv = jr_aset(AngleFactory__uget_angleArray(this), 0, AngleFactory__uget_UP(this))
   if (jexc != 0) then return 0 end if
   l_index = 1
-  jfirst_N68543 = 1
+  jfirst_N68529 = 1
   while 1 do
-    if (not jfirst_N68543) then
+    if (not jfirst_N68529) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N68543 = 0
+    jfirst_N68529 = 0
     if (not ((l_index < 90) != 0)) then exit end if
     jv = jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
     if (jexc != 0) then exit end if
@@ -75,12 +75,12 @@ function AngleFactory__init_0(atom this)
   jv = jr_aset(AngleFactory__uget_angleArray(this), 90, AngleFactory__uget_RIGHT(this))
   if (jexc != 0) then return 0 end if
   l_index = 91
-  jfirst_N68778 = 1
+  jfirst_N68764 = 1
   while 1 do
-    if (not jfirst_N68778) then
+    if (not jfirst_N68764) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N68778 = 0
+    jfirst_N68764 = 0
     if (not ((l_index < 180) != 0)) then exit end if
     jv = jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
     if (jexc != 0) then exit end if
@@ -91,12 +91,12 @@ function AngleFactory__init_0(atom this)
   jv = jr_aset(AngleFactory__uget_angleArray(this), 180, AngleFactory__uget_DOWN(this))
   if (jexc != 0) then return 0 end if
   l_index = 181
-  jfirst_N69013 = 1
+  jfirst_N68999 = 1
   while 1 do
-    if (not jfirst_N69013) then
+    if (not jfirst_N68999) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69013 = 0
+    jfirst_N68999 = 0
     if (not ((l_index < 270) != 0)) then exit end if
     jv = jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
     if (jexc != 0) then exit end if
@@ -107,12 +107,12 @@ function AngleFactory__init_0(atom this)
   jv = jr_aset(AngleFactory__uget_angleArray(this), 270, AngleFactory__uget_LEFT(this))
   if (jexc != 0) then return 0 end if
   l_index = 271
-  jfirst_N69248 = 1
+  jfirst_N69234 = 1
   while 1 do
-    if (not jfirst_N69248) then
+    if (not jfirst_N69234) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69248 = 0
+    jfirst_N69234 = 0
     if (not ((l_index < l_total) != 0)) then exit end if
     jv = jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
     if (jexc != 0) then exit end if
@@ -166,7 +166,7 @@ function AngleFactory__m_getGeneralDirection_0(atom this)
   return 0
 end function
 function AngleFactory__s_main_1__pA(atom p_args)
-  atom l_args = 0, l_stringMaker = 0, l_angleFactory = 0, l_index = 0, jfirst_N70164 = 0
+  atom l_args = 0, l_stringMaker = 0, l_angleFactory = 0, l_index = 0, jfirst_N70150 = 0
   jv = AngleFactory__clinit()
   l_args = p_args
   l_stringMaker = StringMaker__new_0()
@@ -174,12 +174,12 @@ function AngleFactory__s_main_1__pA(atom p_args)
   l_angleFactory = AngleFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N70164 = 1
+  jfirst_N70150 = 1
   while 1 do
-    if (not jfirst_N70164) then
+    if (not jfirst_N70150) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70164 = 0
+    jfirst_N70150 = 0
     if (not ((l_index < 360) != 0)) then exit end if
     jv = jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
     if (jexc != 0) then exit end if

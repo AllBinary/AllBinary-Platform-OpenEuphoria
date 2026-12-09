@@ -90,7 +90,7 @@ function SVGAsJSONSimpleLoader__s_getInstance_0()
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
-  atom l_svgAsJson = 0, l_root = 0, l_svgValue = 0, jt_0 = 0, l_svg = 0, l_pointVector = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N70533 = 0, l_key = 0, l_value = 0, jt_1 = 0, jt_2 = 0, l_e = 0
+  atom l_svgAsJson = 0, l_root = 0, l_svgValue = 0, jt_0 = 0, l_svg = 0, l_pointVector = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N70519 = 0, l_key = 0, l_value = 0, jt_1 = 0, jt_2 = 0, l_e = 0
   l_svgAsJson = p_svgAsJson
   if ((l_svgAsJson = 0) != 0) then return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end if
   while 1 do
@@ -111,12 +111,12 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
     if (jexc != 0) then exit end if
     l_size = jr_alen(l_objectArray)
     l_index = 0
-    jfirst_N70533 = 1
+    jfirst_N70519 = 1
     while 1 do
-      if (not jfirst_N70533) then
+      if (not jfirst_N70519) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N70533 = 0
+      jfirst_N70519 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_key = jr_aget(l_objectArray, l_index)
       if (jexc != 0) then exit end if
@@ -160,7 +160,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(atom this, atom p_pointVector, atom p_value, atom p_shapeType)
-  atom l_pointVector = 0, l_value = 0, l_shapeType = 0, l_array = 0, l_size = 0, l_index = 0, jfirst_N71428 = 0
+  atom l_pointVector = 0, l_value = 0, l_shapeType = 0, l_array = 0, l_size = 0, l_index = 0, jfirst_N71414 = 0
   l_pointVector = p_pointVector
   l_value = p_value
   l_shapeType = p_shapeType
@@ -169,12 +169,12 @@ function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(atom this, atom p_pointVecto
     l_size = jm_length_0(l_array)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N71428 = 1
+    jfirst_N71414 = 1
     while 1 do
-      if (not jfirst_N71428) then
+      if (not jfirst_N71414) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71428 = 0
+      jfirst_N71414 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_addShape_3__hOUO(this, l_pointVector, jm_opt_1__hI(l_array, l_index), l_shapeType)
       if (jexc != 0) then exit end if
@@ -223,7 +223,7 @@ function SVGAsJSONSimpleLoader__m_addLine_2__pOO(atom this, atom p_pointVector, 
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(atom this, atom p_pointVector, atom p_circle)
-  atom l_pointVector = 0, l_circle = 0, l_cx = 0, l_cy = 0, l_radius = 0, l_index = 0, jfirst_N72520 = 0, l_angle = 0, l_x = 0, l_y = 0
+  atom l_pointVector = 0, l_circle = 0, l_cx = 0, l_cy = 0, l_radius = 0, l_index = 0, jfirst_N72506 = 0, l_angle = 0, l_x = 0, l_y = 0
   l_pointVector = p_pointVector
   l_circle = p_circle
   l_cx = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this))
@@ -233,12 +233,12 @@ function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(atom this, atom p_pointVector
   l_radius = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N72520 = 1
+  jfirst_N72506 = 1
   while 1 do
-    if (not jfirst_N72520) then
+    if (not jfirst_N72506) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N72520 = 0
+    jfirst_N72506 = 0
     if (not ((l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)) != 0)) then exit end if
     l_angle = jd(jr_ddiv(jf(jd((jf(jd((jf(Math__sget_PI()) * jf(4611686018427387904)))) * jf(jl2d(l_index))))), jf(jl2d(SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)))))
     l_x = ji(Math__s_round_1(jd((jf(jl2d(l_cx)) + jf(jd((jf(Math__s_cos_1(l_angle)) * jf(jl2d(l_radius)))))))))
@@ -371,18 +371,18 @@ function SVGAsJSONSimpleLoader__m_asObject_2__pOS(atom this, atom p_value, atom 
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_toPoints_1__pO(atom this, atom p_pointVector)
-  atom l_pointVector = 0, l_points = 0, l_index = 0, jfirst_N75150 = 0, l_point = 0
+  atom l_pointVector = 0, l_points = 0, l_index = 0, jfirst_N75136 = 0, l_point = 0
   l_pointVector = p_pointVector
   if ((jm_size_0(l_pointVector) = 0) != 0) then return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end if
   l_points = jr_newArray2(jm_size_0(l_pointVector), 2)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N75150 = 1
+  jfirst_N75136 = 1
   while 1 do
-    if (not jfirst_N75150) then
+    if (not jfirst_N75136) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75150 = 0
+    jfirst_N75136 = 0
     if (not ((l_index < jm_size_0(l_pointVector)) != 0)) then exit end if
     l_point = jm_get_1__hI(l_pointVector, l_index)
     if (jexc != 0) then exit end if
@@ -395,7 +395,7 @@ function SVGAsJSONSimpleLoader__m_toPoints_1__pO(atom this, atom p_pointVector)
   return 0
 end function
 function SVGAsJSONSimpleLoader__s_main_1__pA(atom p_args)
-  atom l_args = 0, l_svgAsJson = 0, l_points = 0, l_stringBuilder = 0, l_size = 0, l_index = 0, jfirst_N75709 = 0, l_size2 = 0, l_index2 = 0, jfirst_N75775 = 0
+  atom l_args = 0, l_svgAsJson = 0, l_points = 0, l_stringBuilder = 0, l_size = 0, l_index = 0, jfirst_N75695 = 0, l_size2 = 0, l_index2 = 0, jfirst_N75761 = 0
   jv = SVGAsJSONSimpleLoader__clinit()
   l_args = p_args
   l_svgAsJson = jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_3cf43a2813aedc9b), jr_str(jls_fc34eddafc717a0b)), jr_str(jls_cfdec9663c68526f)), jr_str(jls_b2c4b9ace47af99f)), jr_str(jls_026a98dc5d9092a3)), jr_str(jls_96543a046db70112)), jr_str(jls_21f53a14ead3d8d1)), jr_str(jls_da3b239ad9a693ee)), jr_str(jls_8286bd7d3962b55b)), jr_str(jls_573b3a0bed59205d))
@@ -405,22 +405,22 @@ function SVGAsJSONSimpleLoader__s_main_1__pA(atom p_args)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_points)
   l_index = 0
-  jfirst_N75709 = 1
+  jfirst_N75695 = 1
   while 1 do
-    if (not jfirst_N75709) then
+    if (not jfirst_N75695) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75709 = 0
+    jfirst_N75695 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_size2 = jr_alen(jr_aget(l_points, l_index))
     if (jexc != 0) then exit end if
     l_index2 = 0
-    jfirst_N75775 = 1
+    jfirst_N75761 = 1
     while 1 do
-      if (not jfirst_N75775) then
+      if (not jfirst_N75761) then
         l_index2 = ji((l_index2 + 1))
       end if
-      jfirst_N75775 = 0
+      jfirst_N75761 = 0
       if (not ((l_index2 < l_size2) != 0)) then exit end if
       jv = jm_appendint_1__hU(l_stringBuilder, ji(jr_aget(jr_aget(l_points, l_index), l_index2)))
       if (jexc != 0) then exit end if

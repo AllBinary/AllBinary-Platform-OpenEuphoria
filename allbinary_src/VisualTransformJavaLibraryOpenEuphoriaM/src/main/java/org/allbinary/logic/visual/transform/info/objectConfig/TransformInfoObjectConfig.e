@@ -456,7 +456,7 @@ function TransformInfoObjectConfig__m_getInputOutputTypeName_0(atom this)
 end function
 function TransformInfoObjectConfig__m_getInputOutputTypeFile_0(atom this)
   atom l_node = 0
-  l_node = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
+  l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
   if (jexc != 0) then return 0 end if
   return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
   return 0

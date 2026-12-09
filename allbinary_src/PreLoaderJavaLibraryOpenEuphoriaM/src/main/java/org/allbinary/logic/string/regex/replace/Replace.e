@@ -102,7 +102,7 @@ function Replace__m_all_1__pS(atom this, atom p_replace)
   return 0
 end function
 function Replace__m_upTo_2__pSI(atom this, atom p_replace, atom p_total)
-  atom l_replace = 0, l_total = 0, l_newStringBuffer = 0, l_totalNumberOfReplaces = 0, l_keys = 0, l_values = 0, l_keyArray = 0, l_size = 0, l_index2 = 0, jfirst_N70836 = 0, l_foundTotal = 0, l_index = 0, l_nextKey = 0, l_end = 0, l_nextSecondKey = 0, l_begin2 = 0
+  atom l_replace = 0, l_total = 0, l_newStringBuffer = 0, l_totalNumberOfReplaces = 0, l_keys = 0, l_values = 0, l_keyArray = 0, l_size = 0, l_index2 = 0, jfirst_N70822 = 0, l_foundTotal = 0, l_index = 0, l_nextKey = 0, l_end = 0, l_nextSecondKey = 0, l_begin2 = 0
   atom l_begin = 0, l_end2 = 0
   l_replace = p_replace
   l_total = p_total
@@ -115,12 +115,12 @@ function Replace__m_upTo_2__pSI(atom this, atom p_replace, atom p_total)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_keyArray)
   l_index2 = 0
-  jfirst_N70836 = 1
+  jfirst_N70822 = 1
   while 1 do
-    if (not jfirst_N70836) then
+    if (not jfirst_N70822) then
       l_index2 = ji((l_index2 + 1))
     end if
-    jfirst_N70836 = 0
+    jfirst_N70822 = 0
     if (not ((l_index2 < l_size) != 0)) then exit end if
     l_keys = jr_aget(l_keyArray, l_index2)
     if (jexc != 0) then exit end if
@@ -199,7 +199,7 @@ function Replace__m_upTo_2__pSI(atom this, atom p_replace, atom p_total)
   return 0
 end function
 function Replace__m_line_1__pS(atom this, atom p_replace)
-  atom l_replace = 0, l_newStringBuffer = 0, l_totalNumberOfReplaces = 0, l_key = 0, l_value = 0, l_keyArray = 0, l_size = 0, l_index2 = 0, jfirst_N72844 = 0, l_index = 0, l_begin = 0, l_end = 0
+  atom l_replace = 0, l_newStringBuffer = 0, l_totalNumberOfReplaces = 0, l_key = 0, l_value = 0, l_keyArray = 0, l_size = 0, l_index2 = 0, jfirst_N72830 = 0, l_index = 0, l_begin = 0, l_end = 0
   l_replace = p_replace
   l_newStringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
@@ -210,12 +210,12 @@ function Replace__m_line_1__pS(atom this, atom p_replace)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_keyArray)
   l_index2 = 0
-  jfirst_N72844 = 1
+  jfirst_N72830 = 1
   while 1 do
-    if (not jfirst_N72844) then
+    if (not jfirst_N72830) then
       l_index2 = ji((l_index2 + 1))
     end if
-    jfirst_N72844 = 0
+    jfirst_N72830 = 0
     if (not ((l_index2 < l_size) != 0)) then exit end if
     l_key = jr_aget(l_keyArray, l_index2)
     if (jexc != 0) then exit end if

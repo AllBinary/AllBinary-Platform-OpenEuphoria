@@ -70,7 +70,7 @@ function BasicArrayListUtil__m_getRandomIndex_1__pO(atom this, atom p_list)
   return 0
 end function
 function BasicArrayListUtil__m_reverse_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_lastMinusOneIndex = 0, l_temp = 0, l_size = 0, l_secondSwapIndex = 0, l_index = 0, jfirst_N68128 = 0
+  atom l_list = 0, l_lastMinusOneIndex = 0, l_temp = 0, l_size = 0, l_secondSwapIndex = 0, l_index = 0, jfirst_N68114 = 0
   l_list = p_list
   l_lastMinusOneIndex = ji((jm_size_0(l_list) - 2))
   if (jexc != 0) then return 0 end if
@@ -78,12 +78,12 @@ function BasicArrayListUtil__m_reverse_1__pO(atom this, atom p_list)
   l_size = jidiv(l_lastMinusOneIndex, 2)
   l_secondSwapIndex = 0
   l_index = 0
-  jfirst_N68128 = 1
+  jfirst_N68114 = 1
   while 1 do
-    if (not jfirst_N68128) then
+    if (not jfirst_N68114) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N68128 = 0
+    jfirst_N68114 = 0
     if (not ((l_index <= l_size) != 0)) then exit end if
     l_secondSwapIndex = ji((l_lastMinusOneIndex - l_index))
     l_temp = jm_removeAt_1__hI(l_list, l_index)
@@ -98,7 +98,7 @@ function BasicArrayListUtil__m_reverse_1__pO(atom this, atom p_list)
   return 0
 end function
 function BasicArrayListUtil__m_log_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_S_LABEL = 0, l_size = 0, l_stringBuffer = 0, l_index = 0, jfirst_N68654 = 0, l_usedList = 0
+  atom l_list = 0, l_S_LABEL = 0, l_size = 0, l_stringBuffer = 0, l_index = 0, jfirst_N68640 = 0, l_usedList = 0
   l_list = p_list
   l_S_LABEL = jr_str(jls_4c456cc99bc5edac)
   l_size = jm_size_0(l_list)
@@ -110,12 +110,12 @@ function BasicArrayListUtil__m_log_1__pO(atom this, atom p_list)
   jv = jm_appendint_1__hI(l_stringBuffer, l_size)
   if (jexc != 0) then return 0 end if
   l_index = ji((l_size - 1))
-  jfirst_N68654 = 1
+  jfirst_N68640 = 1
   while 1 do
-    if (not jfirst_N68654) then
+    if (not jfirst_N68640) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N68654 = 0
+    jfirst_N68640 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_usedList = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if

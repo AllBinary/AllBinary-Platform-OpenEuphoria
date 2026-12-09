@@ -48,7 +48,7 @@ function GenericViewTag__m_setFile_1__pS(atom this, atom p_value)
   atom l_value = 0
   l_value = p_value
   jv = GenericViewTag__uset_file(this, l_value)
-  jv = jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
+  jv = jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

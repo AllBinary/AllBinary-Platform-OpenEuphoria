@@ -47,7 +47,7 @@ function PolygonRasterizer__s_getInstance_0()
   return 0
 end function
 function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(atom this, atom p_svgPath, atom p_pathX, atom p_pathY, atom p_pixelBuffer, atom p_width, atom p_height)
-  atom l_svgPath = 0, l_pathX = 0, l_pathY = 0, l_pixelBuffer = 0, l_width = 0, l_height = 0, l_pointCount = 0, l_i = 0, jfirst_N66171 = 0
+  atom l_svgPath = 0, l_pathX = 0, l_pathY = 0, l_pixelBuffer = 0, l_width = 0, l_height = 0, l_pointCount = 0, l_i = 0, jfirst_N66157 = 0
   l_svgPath = p_svgPath
   l_pathX = p_pathX
   l_pathY = p_pathY
@@ -57,12 +57,12 @@ function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(atom this, atom p_svgPat
   l_pointCount = PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
   if (jexc != 0) then return 0 end if
   l_i = 0
-  jfirst_N66171 = 1
+  jfirst_N66157 = 1
   while 1 do
-    if (not jfirst_N66171) then
+    if (not jfirst_N66157) then
       l_i = ji((l_i + 1))
     end if
-    jfirst_N66171 = 0
+    jfirst_N66157 = 0
     if (not ((l_i < jr_alen(l_pixelBuffer)) != 0)) then exit end if
     jv = jr_aset(l_pixelBuffer, l_i, (-1))
     if (jexc != 0) then exit end if
@@ -75,9 +75,9 @@ function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(atom this, atom p_svgPat
   return 0
 end function
 function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, atom p_polyY, atom p_numPoints, atom p_buffer, atom p_width, atom p_height, atom p_colorRGB)
-  atom l_polyX = 0, l_polyY = 0, l_numPoints = 0, l_buffer = 0, l_width = 0, l_height = 0, l_colorRGB = 0, l_fixedPoint = 0, l_x = 0, l_y = 0, l_minY = 0, l_maxY = 0, l_i = 0, jfirst_N66781 = 0, l_scanlineX = 0, l_scanY = 0
-  atom jfirst_N67299 = 0, l_intersectCount = 0, jfirst_N67334 = 0, l_next = 0, l_x1 = 0, l_y1 = 0, l_x2 = 0, l_y2 = 0, l_interX = 0, jt_0 = 0, jt_1 = 0, jfirst_N67936 = 0, l_j = 0, jfirst_N67944 = 0, l_temp = 0, jfirst_N68295 = 0
-  atom l_startX = 0, l_endX = 0, l_rowOffset = 0, l_pixelX = 0, jfirst_N68580 = 0
+  atom l_polyX = 0, l_polyY = 0, l_numPoints = 0, l_buffer = 0, l_width = 0, l_height = 0, l_colorRGB = 0, l_fixedPoint = 0, l_x = 0, l_y = 0, l_minY = 0, l_maxY = 0, l_i = 0, jfirst_N66767 = 0, l_scanlineX = 0, l_scanY = 0
+  atom jfirst_N67285 = 0, l_intersectCount = 0, jfirst_N67320 = 0, l_next = 0, l_x1 = 0, l_y1 = 0, l_x2 = 0, l_y2 = 0, l_interX = 0, jt_0 = 0, jt_1 = 0, jfirst_N67922 = 0, l_j = 0, jfirst_N67930 = 0, l_temp = 0, jfirst_N68281 = 0
+  atom l_startX = 0, l_endX = 0, l_rowOffset = 0, l_pixelX = 0, jfirst_N68566 = 0
   l_polyX = p_polyX
   l_polyY = p_polyY
   l_numPoints = p_numPoints
@@ -95,12 +95,12 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, a
   l_minY = l_height
   l_maxY = 0
   l_i = 0
-  jfirst_N66781 = 1
+  jfirst_N66767 = 1
   while 1 do
-    if (not jfirst_N66781) then
+    if (not jfirst_N66767) then
       l_i = ji((l_i + 1))
     end if
-    jfirst_N66781 = 0
+    jfirst_N66767 = 0
     if (not ((l_i < l_numPoints) != 0)) then exit end if
     jv = jr_aset(l_x, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyX, l_i)))
     if (jexc != 0) then exit end if
@@ -125,21 +125,21 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, a
   l_scanlineX = jr_newArray(l_numPoints)
   if (jexc != 0) then return 0 end if
   l_scanY = l_minY
-  jfirst_N67299 = 1
+  jfirst_N67285 = 1
   while 1 do
-    if (not jfirst_N67299) then
+    if (not jfirst_N67285) then
       l_scanY = ji((l_scanY + 1))
     end if
-    jfirst_N67299 = 0
+    jfirst_N67285 = 0
     if (not ((l_scanY <= l_maxY) != 0)) then exit end if
     l_intersectCount = 0
     l_i = 0
-    jfirst_N67334 = 1
+    jfirst_N67320 = 1
     while 1 do
-      if (not jfirst_N67334) then
+      if (not jfirst_N67320) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N67334 = 0
+      jfirst_N67320 = 0
       if (not ((l_i < l_numPoints) != 0)) then exit end if
       l_next = jirem(ji((l_i + 1)), l_numPoints)
       l_x1 = jr_aget(l_x, l_i)
@@ -161,20 +161,20 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, a
     end while
     if (jexc != 0) then exit end if
     l_i = 0
-    jfirst_N67936 = 1
+    jfirst_N67922 = 1
     while 1 do
-      if (not jfirst_N67936) then
+      if (not jfirst_N67922) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N67936 = 0
+      jfirst_N67922 = 0
       if (not ((l_i < ji((l_intersectCount - 1))) != 0)) then exit end if
       l_j = ji((l_i + 1))
-      jfirst_N67944 = 1
+      jfirst_N67930 = 1
       while 1 do
-        if (not jfirst_N67944) then
+        if (not jfirst_N67930) then
           l_j = ji((l_j + 1))
         end if
-        jfirst_N67944 = 0
+        jfirst_N67930 = 0
         if (not ((l_j < l_intersectCount) != 0)) then exit end if
         if ((jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j)) != 0) then
           l_temp = jr_aget(l_scanlineX, l_i)
@@ -189,12 +189,12 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, a
     end while
     if (jexc != 0) then exit end if
     l_i = 0
-    jfirst_N68295 = 1
+    jfirst_N68281 = 1
     while 1 do
-      if (not jfirst_N68295) then
+      if (not jfirst_N68281) then
         l_i = ji((l_i + 2))
       end if
-      jfirst_N68295 = 0
+      jfirst_N68281 = 0
       if (not ((l_i < l_intersectCount) != 0)) then exit end if
       if ((ji((l_i + 1)) >= l_intersectCount) != 0) then exit end if
       l_startX = jr_aget(l_scanlineX, l_i)
@@ -209,12 +209,12 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(atom this, atom p_polyX, a
       end if
       l_rowOffset = ji((l_scanY * l_width))
       l_pixelX = l_startX
-      jfirst_N68580 = 1
+      jfirst_N68566 = 1
       while 1 do
-        if (not jfirst_N68580) then
+        if (not jfirst_N68566) then
           l_pixelX = ji((l_pixelX + 1))
         end if
-        jfirst_N68580 = 0
+        jfirst_N68566 = 0
         if (not ((l_pixelX <= l_endX) != 0)) then exit end if
         jv = jr_aset(l_buffer, ji((l_rowOffset + l_pixelX)), l_colorRGB)
         if (jexc != 0) then exit end if

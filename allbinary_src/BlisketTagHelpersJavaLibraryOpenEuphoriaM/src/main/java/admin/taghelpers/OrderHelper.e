@@ -26,7 +26,7 @@ function OrderHelper__init_2(atom this, atom p_propertiesHashMap, atom p_pageCon
   jv = OrderHelper__uset_pageContext(this, l_pageContext)
   jv = OrderHelper__uset_request(this, jm_getRequest_0(l_pageContext))
   if (jexc != 0) then return 0 end if
-  l_storeName = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+  l_storeName = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   if (((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_storeName) != 0) = 0) != 0) then
     jv = OrderHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName))

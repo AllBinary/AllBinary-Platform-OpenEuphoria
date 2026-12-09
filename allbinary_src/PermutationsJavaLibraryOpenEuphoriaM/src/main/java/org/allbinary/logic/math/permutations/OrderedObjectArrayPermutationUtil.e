@@ -97,17 +97,17 @@ function OrderedObjectArrayPermutationUtil__m_swap_3__pAII(atom this, atom p_dat
   return 0
 end function
 function OrderedObjectArrayPermutationUtil__m_factorial_1__pI(atom this, atom p_dataLength)
-  atom l_dataLength = 0, l_temp = 0, l_i = 0, jfirst_N68042 = 0
+  atom l_dataLength = 0, l_temp = 0, l_i = 0, jfirst_N68028 = 0
   l_dataLength = p_dataLength
   l_temp = 1
   if ((l_dataLength > 1) != 0) then
     l_i = 1
-    jfirst_N68042 = 1
+    jfirst_N68028 = 1
     while 1 do
-      if (not jfirst_N68042) then
+      if (not jfirst_N68028) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N68042 = 0
+      jfirst_N68028 = 0
       if (not ((l_i <= l_dataLength) != 0)) then exit end if
       l_temp = jlmul(l_temp, l_i)
     end while
@@ -117,7 +117,7 @@ function OrderedObjectArrayPermutationUtil__m_factorial_1__pI(atom this, atom p_
   return 0
 end function
 function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(atom this, atom p_data, atom p_visitor)
-  atom l_data = 0, l_visitor = 0, l_iterations = 0, l_count = 0, jfirst_N68332 = 0
+  atom l_data = 0, l_visitor = 0, l_iterations = 0, l_count = 0, jfirst_N68318 = 0
   l_data = p_data
   l_visitor = p_visitor
   l_iterations = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -127,12 +127,12 @@ function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(atom this, atom p_
   jv = jr_println(jr_strOfLong(l_iterations))
   if (jexc != 0) then return 0 end if
   l_count = 0
-  jfirst_N68332 = 1
+  jfirst_N68318 = 1
   while 1 do
-    if (not jfirst_N68332) then
+    if (not jfirst_N68318) then
       l_count = jladd(l_count, 1)
     end if
-    jfirst_N68332 = 0
+    jfirst_N68318 = 0
     if (not ((l_count < jlsub(l_iterations, 1)) != 0)) then exit end if
     jv = jm_getNext_1__hA(this, l_data)
     if (jexc != 0) then exit end if
@@ -146,19 +146,19 @@ function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(atom this, atom p_
   return 0
 end function
 function OrderedObjectArrayPermutationUtil__s_main_1__pA(atom p_args)
-  atom l_args = 0, l_TOTAL = 0, l_data = 0, l_i = 0, jfirst_N68684 = 0, l_permutationVisitor = 0, l_ORIGINAL_DATA_LABEL = 0
+  atom l_args = 0, l_TOTAL = 0, l_data = 0, l_i = 0, jfirst_N68670 = 0, l_permutationVisitor = 0, l_ORIGINAL_DATA_LABEL = 0
   jv = OrderedObjectArrayPermutationUtil__clinit()
   l_args = p_args
   l_TOTAL = 7
   l_data = jr_newArray(l_TOTAL)
   if (jexc != 0) then return 0 end if
   l_i = 0
-  jfirst_N68684 = 1
+  jfirst_N68670 = 1
   while 1 do
-    if (not jfirst_N68684) then
+    if (not jfirst_N68670) then
       l_i = ji((l_i + 1))
     end if
-    jfirst_N68684 = 0
+    jfirst_N68670 = 0
     if (not ((l_i < l_TOTAL) != 0)) then exit end if
     jv = jr_aset(l_data, l_i, ComparableObject__new_0())
     if (jexc != 0) then exit end if
