@@ -188,7 +188,7 @@ function AllBinaryGameCanvas__init_5(atom this, atom p_commandListener, atom p_g
   jv = AllBinaryGameCanvas__uset_highScoresHelper(this, jm_createHighScoresHelper_0(l_highScoresFactoryInterface))
   if (jexc != 0) then return 0 end if
   jv = AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(this, l_gameInitializationInterfaceFactoryInterface)
-  jv = jm_init_2__hOZ(this, l_gameLayerManager, l_buffered)
+  jv = jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(this, l_gameLayerManager, l_buffered)
   if (jexc != 0) then return 0 end if
   jv = AllBinaryGameCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
   jt_0 = ((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) = jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this))) != 0)
@@ -232,22 +232,22 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(atom this, atom p_graphi
   while 1 do
     l_font = jm_getFont_0(l_graphics)
     if (jexc != 0) then exit end if
-    jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
+    jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
     if (jexc != 0) then exit end if
     jv = AllBinaryGameCanvas__uset_fontHeightP(this, jm_getHeight_0(l_font))
     if (jexc != 0) then exit end if
-    jv = jm_updateMeasurement_1__hO(AllBinaryGameCanvas__uget_myFormUtil(this), l_graphics)
+    jv = jm_updateMeasurement_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFormUtil(this), l_graphics)
     if (jexc != 0) then exit end if
     l_popupMenuRectangle = jm_getPopupMenuRectangle_0(AllBinaryGameCanvas__uget_myFormUtil(this))
     if (jexc != 0) then exit end if
     l_basicPopupMenuPaintable = jm_getOpenMenuPaintable_0(this)
     if (jexc != 0) then exit end if
-    jv = jm_init_1__hO(l_basicPopupMenuPaintable, l_popupMenuRectangle)
+    jv = jm_init_1__hO__xRectangle(l_basicPopupMenuPaintable, l_popupMenuRectangle)
     if (jexc != 0) then exit end if
     if ((jm_getPopupMenuInputProcessor_0(this) != NoMenuInputProcessor__s_getInstance_0()) != 0) then
       l_popupMenuInputProcessor = jm_getPopupMenuInputProcessor_0(this)
       if (jexc != 0) then exit end if
-      jv = jm_init_1__hO(l_popupMenuInputProcessor, l_popupMenuRectangle)
+      jv = jm_init_1__hO__xRectangle(l_popupMenuInputProcessor, l_popupMenuRectangle)
       if (jexc != 0) then exit end if
     end if
     jv = AllBinaryGameCanvas__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
@@ -324,7 +324,7 @@ function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(atom this, atom p_disp
   if (jexc != 0) then return 0 end if
   l_rectangle = jm_createFormRectangle_0(AllBinaryGameCanvas__uget_formUtil(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hOO(AllBinaryGameCanvas__uget_menuForm(this), l_rectangle, l_formType)
+  jv = jm_init_2__hOO__xRectangle_FormType(AllBinaryGameCanvas__uget_menuForm(this), l_rectangle, l_formType)
   if (jexc != 0) then return 0 end if
   if ((AllBinaryGameCanvas__uget_currentTouchInputFactory(this) != NoButtonsTouchInputFactory__s_getInstance_0()) != 0) then
     jv = jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
@@ -358,9 +358,9 @@ function AllBinaryGameCanvas__m_initPopupMenu_0(atom this)
     l_popupMenuRectangle = jm_getPopupMenuRectangle_0(AllBinaryGameCanvas__uget_myFormUtil(this))
     if (jexc != 0) then return 0 end if
     if (jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this))) != 0) then
-      jv = jm_setOpenMenuPaintable_1__hO(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+      jv = jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
       if (jexc != 0) then return 0 end if
-      jv = jm_setPopupMenuInputProcessor_1__hO(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_popupMenuRectangle))
+      jv = jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_popupMenuRectangle))
       if (jexc != 0) then return 0 end if
     end if
   else
@@ -417,7 +417,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(atom this)
   jv = jm_setMenuInputProcessor_1__hO(this, jm_getPopupMenuInputProcessor_0(this))
   if (jexc != 0) then return 0 end if
   if ((l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0) then
-    jv = jm_setFormPaintable_1__hO(this, FormPaintable__new_1(l_scrollSelectionForm))
+    jv = jm_setFormPaintable_1__hO__xFormPaintable(this, FormPaintable__new_1(l_scrollSelectionForm))
     if (jexc != 0) then return 0 end if
   else
   end if
@@ -448,7 +448,7 @@ function AllBinaryGameCanvas__m_updateMenu_0(atom this)
   return 0
 end function
 function AllBinaryGameCanvas__m_updateMenu2_0(atom this)
-  atom l_scrollSelectionForm = 0, l_gameLimitedCommandTextItemArrayFactory = 0, l_commandTextItemArrayFactory = 0, l_items = 0, l_size = 0, l_index = 0, jfirst_N112075 = 0, l_formType = 0, l_rectangle = 0
+  atom l_scrollSelectionForm = 0, l_gameLimitedCommandTextItemArrayFactory = 0, l_commandTextItemArrayFactory = 0, l_items = 0, l_size = 0, l_index = 0, jfirst_N112531 = 0, l_formType = 0, l_rectangle = 0
   l_scrollSelectionForm = jm_getMenuForm_0(this)
   if (jexc != 0) then return 0 end if
   jv = jm_deleteAll_0(l_scrollSelectionForm)
@@ -461,12 +461,12 @@ function AllBinaryGameCanvas__m_updateMenu2_0(atom this)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_items)
   l_index = 0
-  jfirst_N112075 = 1
+  jfirst_N112531 = 1
   while 1 do
-    if (not jfirst_N112075) then
+    if (not jfirst_N112531) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N112075 = 0
+    jfirst_N112531 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
     if (jexc != 0) then exit end if
@@ -476,7 +476,7 @@ function AllBinaryGameCanvas__m_updateMenu2_0(atom this)
   if (jexc != 0) then return 0 end if
   l_rectangle = jm_createFormRectangle_0(AllBinaryGameCanvas__uget_formUtil(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+  jv = jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -608,7 +608,7 @@ function AllBinaryGameCanvas__m_processorInit_0(atom this)
   return 0
 end function
 function AllBinaryGameCanvas__m_setProcessGameProcessorInit_0(atom this)
-  jv = jm_setProcessGameProcessor_1__hO(this, GameProcessor__new_1(this))
+  jv = jm_setProcessGameProcessor_1__hO__xGameProcessor(this, GameProcessor__new_1(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -627,7 +627,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(atom this, atom p_gameLayerManager, 
   if (jexc != 0) then return 0 end if
   jv = jm_setHighScoreSubmitted_1__hZ(this, 0)
   if (jexc != 0) then return 0 end if
-  jv = jm_setLayerManager_1__hO(this, l_gameLayerManager)
+  jv = jm_setLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_gameLayerManager)
   if (jexc != 0) then return 0 end if
   if (((l_buffered != 0) = 0) != 0) then
     l_BUFF_MESSAGE = jr_str(jls_c32096199f6ed288)
@@ -660,7 +660,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(atom this, atom p_gameLayerManager, 
   if (jexc != 0) then return 0 end if
   jv = AllBinaryGameCanvas__uset_startIntermissionProcessor(this, Processor__s_getInstance_0())
   if (jexc != 0) then return 0 end if
-  jv = jm_setEndGameStatePaintable_1__hO(this, EndGamePaintable__new_1(this))
+  jv = jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this, EndGamePaintable__new_1(this))
   if (jexc != 0) then return 0 end if
   jv = jm_setEndGamePaintable_1__hU(this, NullPaintable__s_getInstance_0())
   if (jexc != 0) then return 0 end if
@@ -747,7 +747,7 @@ end function
 function AllBinaryGameCanvas__m_initApp_1__pO(atom this, atom p_abeClientInformation)
   atom l_abeClientInformation = 0
   l_abeClientInformation = p_abeClientInformation
-  jv = jm_initConfigurable_1__hO(this, l_abeClientInformation)
+  jv = jm_initConfigurable_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
   if (jexc != 0) then return 0 end if
   jv = jm_processorInit_0(this)
   if (jexc != 0) then return 0 end if
@@ -768,7 +768,7 @@ function AllBinaryGameCanvas__m_initTouch_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_setResourceLoadingLevel_1__hU(l_gameInitializedEvent, jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))
   if (jexc != 0) then return 0 end if
-  jv = jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+  jv = jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
   if (jexc != 0) then return 0 end if
   jv = jm_defaultList_0(AllBinaryGameCanvas__uget_touchButtonFactory(this))
   if (jexc != 0) then return 0 end if
@@ -826,7 +826,7 @@ function AllBinaryGameCanvas__m_initCommands_1__pO(atom this, atom p_cmdListener
   if (jexc != 0) then return 0 end if
   jv = jm_addCommands_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -884,10 +884,10 @@ function AllBinaryGameCanvas__m_itemStateChanged_1__pO(atom this, atom p_item)
       l_gameFeatureUtil = GameFeatureUtil__s_getInstance_0()
       if (jexc != 0) then exit end if
       if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel) != 0) then
-        jv = jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+        jv = jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
         if (jexc != 0) then exit end if
       else
-        jv = jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+        jv = jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
         if (jexc != 0) then exit end if
       end if
     end if
@@ -1011,7 +1011,7 @@ end function
 function AllBinaryGameCanvas__m_setGameState_1__pO(atom this, atom p_gameState)
   atom l_gameState = 0
   l_gameState = p_gameState
-  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
+  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
   if (jexc != 0) then return 0 end if
   jv = AllBinaryGameCanvas__uset_gameState(this, l_gameState)
   jv = jm_setStartTimeTNT_0(AllBinaryGameCanvas__uget_gameStateTimeHelper(this))
@@ -1063,20 +1063,20 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(atom this)
   return 0
 end function
 function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(atom this)
-  atom l_index = 0, jfirst_N120916 = 0, l_playerGameInput = 0
+  atom l_index = 0, jfirst_N121372 = 0, l_playerGameInput = 0
   jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jls_e6b76201bd8c0902), this, jr_str(jls_cedfdef87eae5664))
   if (jexc != 0) then return 0 end if
   l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-  jfirst_N120916 = 1
+  jfirst_N121372 = 1
   while 1 do
-    if (not jfirst_N120916) then
+    if (not jfirst_N121372) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N120916 = 0
+    jfirst_N121372 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_removeKeyInputListener_1__hO(this, l_playerGameInput)
+    jv = jm_removeKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
     if (jexc != 0) then exit end if
     jv = jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput)
     if (jexc != 0) then exit end if
@@ -1088,7 +1088,7 @@ end function
 function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  jv = jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
+  jv = jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1143,9 +1143,9 @@ function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(atom this, atom p
   l_resourceLoadingLevel = p_resourceLoadingLevel
   l_gameInitializedEvent = jgetf_EVENT(GameInitializationUtil__s_getInstance_0())
   if (jexc != 0) then return 0 end if
-  jv = jm_setResourceLoadingLevel_1__hO(l_gameInitializedEvent, l_resourceLoadingLevel)
+  jv = jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(l_gameInitializedEvent, l_resourceLoadingLevel)
   if (jexc != 0) then return 0 end if
-  jv = jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+  jv = jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1157,7 +1157,7 @@ function AllBinaryGameCanvas__m_loadResources_1__pI(atom this, atom p_level)
   if (jexc != 0) then return 0 end if
   jv = jm_setLevel_1__hI(l_gameInitializedEvent, l_level)
   if (jexc != 0) then return 0 end if
-  jv = jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+  jv = jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1240,17 +1240,17 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(atom this, atom p_portion)
   return 0
 end function
 function AllBinaryGameCanvas__m_buildGame2_0(atom this)
-  atom l_playerGameInput = 0, l_index = 0, jfirst_N123512 = 0
+  atom l_playerGameInput = 0, l_index = 0, jfirst_N123968 = 0
   jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
   if (jexc != 0) then return 0 end if
   l_playerGameInput = 0
   l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-  jfirst_N123512 = 1
+  jfirst_N123968 = 1
   while 1 do
-    if (not jfirst_N123512) then
+    if (not jfirst_N123968) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N123512 = 0
+    jfirst_N123968 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
     if (jexc != 0) then exit end if
@@ -1258,7 +1258,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(atom this)
     if (jexc != 0) then exit end if
     jv = jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput)
     if (jexc != 0) then exit end if
-    jv = jm_addKeyInputListener_1__hO(this, l_playerGameInput)
+    jv = jm_addKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -1268,7 +1268,7 @@ end function
 function AllBinaryGameCanvas__m_addKeyInputListener_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  jv = jm_addListenerForPlayer_2__hOI(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
+  jv = jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1291,7 +1291,7 @@ function AllBinaryGameCanvas__m_loadState_0(atom this)
     jt_0 = ((jm_size_0(l_hashtable) > 0) != 0)
   end if
   if (jt_0 != 0) then
-    l_levelAsString = jm_get_1__hO(l_hashtable, GameInfo__sget_LEVEL_NAME())
+    l_levelAsString = jm_get_1__hO__xAny(l_hashtable, GameInfo__sget_LEVEL_NAME())
     if (jexc != 0) then return 0 end if
     l_level = jm_intValue_0(Integer__s_valueOfString_1(l_levelAsString))
     if (jexc != 0) then return 0 end if
@@ -1313,7 +1313,7 @@ end function
 function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(atom this, atom p_hashtable)
   atom l_hashtable = 0
   l_hashtable = p_hashtable
-  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jls_06a31f00305967e0))
+  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jls_06a31f00305967e0))
   if (jexc != 0) then return 0 end if
   jv = AllBinaryGameCanvas__uset_hashtable(this, l_hashtable)
   return 0
@@ -1327,7 +1327,7 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hSS(l_hashtable, jm_toString_0(GameInfo__sget_LEVEL_NAME()), jr_strOfLong(l_level))
   if (jexc != 0) then return 0 end if
-  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_aa3129515d500b83)), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jls_97fa66c46c50a88b))
+  jv = jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_aa3129515d500b83)), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jls_97fa66c46c50a88b))
   if (jexc != 0) then return 0 end if
   return l_hashtable
   return 0
@@ -1344,11 +1344,11 @@ end function
 function AllBinaryGameCanvas__m_draw_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOU(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_gameSpecificPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_gameSpecificPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1356,7 +1356,7 @@ end function
 function AllBinaryGameCanvas__m_clear_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1364,15 +1364,15 @@ end function
 function AllBinaryGameCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_nextRefresh_0(AllBinaryGameCanvas__uget_baseGameStatistics(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_draw_1__hO(this, l_graphics)
+  jv = jm_draw_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_menuPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_menuPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_progressPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_progressPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1390,13 +1390,13 @@ end function
 function AllBinaryGameCanvas__m_nonBotPaint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_intermissionPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_intermissionPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintIntermission_1__hO(this, l_graphics)
+  jv = jm_paintIntermission_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(AllBinaryGameCanvas__uget_touchPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_touchPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -1784,7 +1784,7 @@ function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(atom this, atom p_abeCli
     if (jexc != 0) then return 0 end if
   end if
   if (l_autoSubmit != 0) then
-    jv = jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
+    jv = jm_runTask_1__hO__xSaveHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -1888,19 +1888,19 @@ function AllBinaryGameCanvas__m_getRealHighScoresPaintable_0(atom this)
   return 0
 end function
 function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(atom this)
-  atom l_playerGameInput = 0, l_index = 0, jfirst_N132911 = 0
+  atom l_playerGameInput = 0, l_index = 0, jfirst_N133367 = 0
   l_playerGameInput = 0
   l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-  jfirst_N132911 = 1
+  jfirst_N133367 = 1
   while 1 do
-    if (not jfirst_N132911) then
+    if (not jfirst_N133367) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N132911 = 0
+    jfirst_N133367 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
+    jv = jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -1912,7 +1912,7 @@ end function
 function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  jv = jm_add_1__hO(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
+  jv = jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

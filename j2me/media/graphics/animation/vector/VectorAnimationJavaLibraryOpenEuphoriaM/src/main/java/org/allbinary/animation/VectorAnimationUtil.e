@@ -67,7 +67,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     if (not ((l_index < l_size) != 0)) then exit end if
     l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
     if (jexc != 0) then exit end if
-    l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+    l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
     if (jexc != 0) then exit end if
     l_pointIndex = 0
     jfirst_N66784 = 1
@@ -108,7 +108,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(atom t
     if (not ((l_index < l_size) != 0)) then exit end if
     l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
     if (jexc != 0) then exit end if
-    l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+    l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
     if (jexc != 0) then exit end if
     jv = jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2))
     if (jexc != 0) then exit end if

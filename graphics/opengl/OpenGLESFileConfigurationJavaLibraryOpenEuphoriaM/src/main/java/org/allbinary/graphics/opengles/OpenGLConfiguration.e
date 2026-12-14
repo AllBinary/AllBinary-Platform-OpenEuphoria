@@ -188,7 +188,7 @@ function OpenGLConfiguration__m_read_0(atom this)
   return 0
 end function
 function OpenGLConfiguration__m_write_0(atom this)
-  atom l_closeable = 0, l_fileInputStreamFactory = 0, l_fileOutputStream = 0, l_dataOutputStream = 0, jt_0 = 0, l_e = 0, jsave_N75077 = 0
+  atom l_closeable = 0, l_fileInputStreamFactory = 0, l_fileOutputStream = 0, l_dataOutputStream = 0, jt_0 = 0, l_e = 0, jsave_N75197 = 0
   l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
   while 1 do
     jv = PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jls_eb34348b7bac344a), jm_toString_0(this)), this, jr_str(jls_efb2a684e4afb7d5))
@@ -229,12 +229,12 @@ function OpenGLConfiguration__m_write_0(atom this)
     jv = jthrow(l_e)
     if (jexc != 0) then return 0 end if
   end if
-  jsave_N75077 = jexc
+  jsave_N75197 = jexc
   jexc = 0
-  jv = jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+  jv = jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N75077
+    jexc = jsave_N75197
   end if
   if (jexc != 0) then return 0 end if
   return 0
@@ -312,7 +312,7 @@ function OpenGLConfiguration__m_update_2__pOZ(atom this, atom p_gameFeature, ato
   if (jexc != 0) then return 0 end if
   l_modified = 0
   if ((l_gameFeature = jgetf_OPENGL(l_openGLFeatureFactory)) != 0) then
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if (((jm_isOpenGL_0(this) != 0) = 0) != 0) then
         jv = jm_setOpenGL_1__hZ(this, 1)
         if (jexc != 0) then return 0 end if
@@ -331,9 +331,9 @@ function OpenGLConfiguration__m_update_2__pOZ(atom this, atom p_gameFeature, ato
     jt_0 = ((l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0)
   end if
   if (jt_0 != 0) then
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if ((l_gameFeature != jm_getType_0(this)) != 0) then
-        jv = jm_setType_1__hO(this, l_gameFeature)
+        jv = jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature)
         if (jexc != 0) then return 0 end if
         l_modified = 1
       end if
@@ -348,9 +348,9 @@ function OpenGLConfiguration__m_update_2__pOZ(atom this, atom p_gameFeature, ato
     jt_2 = ((l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)) != 0)
   end if
   if (jt_2 != 0) then
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if ((jm_getImageColor_0(this) != l_gameFeature) != 0) then
-        jv = jm_setImageColor_1__hO(this, l_gameFeature)
+        jv = jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature)
         if (jexc != 0) then return 0 end if
         if (l_colorLocked != 0) then
           if ((l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) != 0) then
@@ -381,9 +381,9 @@ function OpenGLConfiguration__m_update_2__pOZ(atom this, atom p_gameFeature, ato
     jt_4 = ((l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory)) != 0)
   end if
   if (jt_4 != 0) then
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if ((jm_getColor_0(this) != l_gameFeature) != 0) then
-        jv = jm_setColor_1__hO(this, l_gameFeature)
+        jv = jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature)
         if (jexc != 0) then return 0 end if
         l_modified = 1
       end if
@@ -394,8 +394,8 @@ function OpenGLConfiguration__m_update_2__pOZ(atom this, atom p_gameFeature, ato
     jt_5 = ((l_gameFeature = jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)) != 0)
   end if
   if (jt_5 != 0) then
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
-      jv = jm_setVersionSelector_1__hO(this, l_gameFeature)
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
+      jv = jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature)
       if (jexc != 0) then return 0 end if
     end if
     l_modified = 1

@@ -31,7 +31,7 @@ function DemoCanvasProgressUtil__s_showProgress_1__pO(atom p_demoCanvas)
   atom l_demoCanvas = 0
   jv = DemoCanvasProgressUtil__clinit()
   l_demoCanvas = p_demoCanvas
-  jv = DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0)
+  jv = DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -51,7 +51,7 @@ function DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(
   if (jexc != 0) then return 0 end if
   jv = jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas))
   if (jexc != 0) then return 0 end if
-  jv = jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
+  jv = jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
   if (jexc != 0) then return 0 end if
   jv = jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas))
   if (jexc != 0) then return 0 end if

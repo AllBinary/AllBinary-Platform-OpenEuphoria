@@ -146,7 +146,7 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(atom this, atom p_
     if (not ((l_index < l_size) != 0)) then exit end if
     l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
     if (jexc != 0) then exit end if
-    l_keyMappings = jm_get_1__hO(this, l_list)
+    l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list)
     if (jexc != 0) then exit end if
     jv = jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
     if (jexc != 0) then exit end if
@@ -205,7 +205,7 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(atom this, atom p_
   end while
   if (jexc != 0) then return 0 end if
   jv = InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
-  jv = HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -217,7 +217,7 @@ function InputMappingHelpPaintable__m_update_2__pOO(atom this, atom p_selectedGa
   l_selectedInput = p_selectedInput
   l_stringMaker = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_6be4450bc8bc4cd2)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jls_41e4a282d4feb48d)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+  jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_6be4450bc8bc4cd2)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jls_41e4a282d4feb48d)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
   if (jexc != 0) then return 0 end if
   l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
   if (jexc != 0) then return 0 end if
@@ -245,7 +245,7 @@ function InputMappingHelpPaintable__m_update_2__pOO(atom this, atom p_selectedGa
     if (jexc != 0) then exit end if
     l_gameKey = jm_getGameKey_0(l_gameInputMapping)
     if (jexc != 0) then exit end if
-    l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+    l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
     if (jexc != 0) then exit end if
     l_size2 = jm_size_0(l_list)
     if (jexc != 0) then exit end if
@@ -266,16 +266,16 @@ function InputMappingHelpPaintable__m_update_2__pOO(atom this, atom p_selectedGa
     if ((l_gameKey = l_selectedGameKey) != 0) then
       jv = jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
       if (jexc != 0) then exit end if
-      jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_adafb5f6996dcc0b)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+      jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_adafb5f6996dcc0b)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
       if (jexc != 0) then exit end if
       jv = jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_selectedBasicColor(this))
       if (jexc != 0) then exit end if
-      l_indexOfSelectedInput = jm_indexOf_1__hO(l_list, l_selectedInput)
+      l_indexOfSelectedInput = jm_indexOf_1__hO__xInput(l_list, l_selectedInput)
       if (jexc != 0) then exit end if
       if ((l_indexOfSelectedInput >= 0) != 0) then
         jv = jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
         if (jexc != 0) then exit end if
-        jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_06bb675cdd7e8c8f)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+        jv = jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jls_06bb675cdd7e8c8f)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
         if (jexc != 0) then exit end if
         jv = jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_indexOfSelectedInput, InputMappingHelpPaintable__uget_selectedBasicColor(this))
         if (jexc != 0) then exit end if
@@ -342,7 +342,7 @@ end function
 function InputMappingHelpPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_halfWidth = 0, l_inputInfo = 0, l_size = 0, l_y = 0, l_deltaX = 0, l_size2 = 0, l_actionString = 0, l_input = 0, l_list = 0, l_sep = 0, l_beginWidth = 0, l_index = 0, jfirst_N78746 = 0, l_index2 = 0, jfirst_N79208 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_halfWidth = jm_getLastHalfWidth_0(InputMappingHelpPaintable__uget_displayInfo(this))
   if (jexc != 0) then return 0 end if

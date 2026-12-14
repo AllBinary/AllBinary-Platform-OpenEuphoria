@@ -75,10 +75,10 @@ end function
 function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(atom this, atom p_allBinaryGameLayerManager)
   atom l_allBinaryGameLayerManager = 0
   l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-  jv = jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager)
+  jv = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager)
   if (jexc != 0) then return 0 end if
   if ((RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0()) != 0) then
-    jv = jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager)
+    jv = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -151,21 +151,21 @@ function RTSPlayerGameInput__m_initInputProcessors_0(atom this)
   return 0
 end function
 function RTSPlayerGameInput__m_processInput_1__pO(atom this, atom p_layerManager)
-  atom l_layerManager = 0, l_size = 0, l_key = 0, l_index = 0, jfirst_N97708 = 0, l_gameKeyEvent = 0, jt_0 = 0, l_e = 0
+  atom l_layerManager = 0, l_size = 0, l_key = 0, l_index = 0, jfirst_N97809 = 0, l_gameKeyEvent = 0, jt_0 = 0, l_e = 0
   l_layerManager = p_layerManager
   while 1 do
-    jv = jm_processMotionInput_1__hO(this, l_layerManager)
+    jv = jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     if (jexc != 0) then exit end if
     l_size = jm_size_0(RTSPlayerGameInput__uget_inputList(this))
     if (jexc != 0) then exit end if
     l_key = 0
     l_index = 0
-    jfirst_N97708 = 1
+    jfirst_N97809 = 1
     while 1 do
-      if (not jfirst_N97708) then
+      if (not jfirst_N97809) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N97708 = 0
+      jfirst_N97809 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_gameKeyEvent = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index)
       if (jexc != 0) then exit end if
@@ -175,9 +175,9 @@ function RTSPlayerGameInput__m_processInput_1__pO(atom this, atom p_layerManager
       if (jexc != 0) then exit end if
       jv = jm_processInputKey_1__hI(jm_getSelectedBuildingPlayerGameInput_0(this), l_key)
       if (jexc != 0) then exit end if
-      jv = jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
+      jv = jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
       if (jexc != 0) then exit end if
-      jv = jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
+      jv = jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then exit end if
@@ -230,7 +230,7 @@ function RTSPlayerGameInput__m_select_1__pO(atom this, atom p_motionGestureEvent
   if ((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0) then
     jv = jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
     if (jexc != 0) then return 0 end if
-    l_layer = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition)
+    l_layer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition)
     if (jexc != 0) then return 0 end if
     if ((l_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) != 0) then
       l_layer = CollidableDestroyableDamageableLayer__s_getNullInstance_0()
@@ -240,7 +240,7 @@ function RTSPlayerGameInput__m_select_1__pO(atom this, atom p_motionGestureEvent
       if (jexc != 0) then return 0 end if
     end if
     l_foundRTSLayer = l_layer
-    jv = jm_setSelectedRTSLayer_2__hOO(this, l_foundRTSLayer, l_geographicMapCellPosition)
+    jv = jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this, l_foundRTSLayer, l_geographicMapCellPosition)
     if (jexc != 0) then return 0 end if
   else
     l_commonLabels = CommonLabels__s_getInstance_0()
@@ -255,13 +255,13 @@ function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(atom this, atom p_rtsL
   atom l_rtsLayer = 0, l_geographicMapCellPosition = 0
   l_rtsLayer = p_rtsLayer
   l_geographicMapCellPosition = p_geographicMapCellPosition
-  jv = jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
+  jv = jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function RTSPlayerGameInput__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_geographicMapCellPosition = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_allBinaryTiledLayer = 0, l_list = 0, l_width = 0, l_height = 0, l_index = 0, jfirst_N100237 = 0, l_rtsLayer = 0, l_point = 0
+  atom l_graphics = 0, l_geographicMapCellPosition = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_allBinaryTiledLayer = 0, l_list = 0, l_width = 0, l_height = 0, l_index = 0, jfirst_N100338 = 0, l_rtsLayer = 0, l_point = 0
   l_graphics = p_graphics
   l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this))
   if (jexc != 0) then return 0 end if
@@ -279,12 +279,12 @@ function RTSPlayerGameInput__m_paint_1__pO(atom this, atom p_graphics)
   l_height = 0
   if ((jm_size_0(l_list) > 0) != 0) then
     l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N100237 = 1
+    jfirst_N100338 = 1
     while 1 do
-      if (not jfirst_N100237) then
+      if (not jfirst_N100338) then
         l_index = ji((l_index - 1))
       end if
-      jfirst_N100237 = 0
+      jfirst_N100338 = 0
       if (not ((l_index >= 0) != 0)) then exit end if
       l_rtsLayer = jm_get_1__hI(l_list, l_index)
       if (jexc != 0) then exit end if
@@ -328,7 +328,7 @@ end function
 function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(atom this, atom p_selectedRtsFormInput)
   atom l_selectedRtsFormInput = 0
   l_selectedRtsFormInput = p_selectedRtsFormInput
-  jv = jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_e710b21303f40ba2)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
+  jv = jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_e710b21303f40ba2)), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str(jls_ae4ab42f0c3f40be))
   if (jexc != 0) then return 0 end if
   jv = RTSPlayerGameInput__uset_selectedRtsFormInput(this, l_selectedRtsFormInput)
   return 0

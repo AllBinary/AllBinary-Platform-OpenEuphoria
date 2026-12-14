@@ -35,7 +35,7 @@ function SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI(ato
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_gameKeyEvent = p_gameKeyEvent
   l_yAnalogValue = p_yAnalogValue
-  jv = jm_leftTrigger_3__hOOI(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+  jv = jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

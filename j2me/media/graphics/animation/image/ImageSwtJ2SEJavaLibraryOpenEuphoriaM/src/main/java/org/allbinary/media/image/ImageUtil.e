@@ -81,12 +81,12 @@ function ImageUtil__m_create_2__pII(atom this, atom p_width, atom p_height)
   l_height = p_height
   l_display = jm_getDisplay_0(BareMain__sget_shell())
   if (jexc != 0) then return 0 end if
-  return Image__new_3(l_display, l_width, l_height)
+  return SwtGraphicsImage__new_3(l_display, l_width, l_height)
   return 0
   return 0
 end function
 function ImageUtil__m_createBufferedImage_3__pAIZ(atom this, atom p_bufferedImageArray, atom p_percent, atom p_scale)
-  atom l_bufferedImageArray = 0, l_percent = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_bufferedImage = 0, l_imageData = 0, l_index = 0, jfirst_N91094 = 0, l_newWidth = 0, l_newHeight = 0
+  atom l_bufferedImageArray = 0, l_percent = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_bufferedImage = 0, l_imageData = 0, l_index = 0, jfirst_N96644 = 0, l_newWidth = 0, l_newHeight = 0
   l_bufferedImageArray = p_bufferedImageArray
   l_percent = p_percent
   l_scale = p_scale
@@ -96,12 +96,12 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(atom this, atom p_bufferedImag
   l_bufferedImage = 0
   l_imageData = 0
   l_index = 0
-  jfirst_N91094 = 1
+  jfirst_N96644 = 1
   while 1 do
-    if (not jfirst_N91094) then
+    if (not jfirst_N96644) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N91094 = 0
+    jfirst_N96644 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
     if (jexc != 0) then exit end if
@@ -109,7 +109,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(atom this, atom p_bufferedImag
     if (jexc != 0) then exit end if
     l_newWidth = jidiv(ji((jgetf_width(l_imageData) * l_percent)), 100)
     l_newHeight = jidiv(ji((jgetf_height(l_imageData) * l_percent)), 100)
-    jv = jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+    jv = jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -118,7 +118,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(atom this, atom p_bufferedImag
   return 0
 end function
 function ImageUtil__m_createBufferedImage2_3__pADZ(atom this, atom p_bufferedImageArray, atom p_percent, atom p_scale)
-  atom l_bufferedImageArray = 0, l_percent = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_bufferedImage = 0, l_imageData = 0, l_index = 0, jfirst_N91769 = 0, l_newWidth = 0, l_newHeight = 0
+  atom l_bufferedImageArray = 0, l_percent = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_bufferedImage = 0, l_imageData = 0, l_index = 0, jfirst_N97319 = 0, l_newWidth = 0, l_newHeight = 0
   l_bufferedImageArray = p_bufferedImageArray
   l_percent = p_percent
   l_scale = p_scale
@@ -128,12 +128,12 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(atom this, atom p_bufferedIma
   l_bufferedImage = 0
   l_imageData = 0
   l_index = 0
-  jfirst_N91769 = 1
+  jfirst_N97319 = 1
   while 1 do
-    if (not jfirst_N91769) then
+    if (not jfirst_N97319) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N91769 = 0
+    jfirst_N97319 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
     if (jexc != 0) then exit end if
@@ -141,7 +141,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(atom this, atom p_bufferedIma
     if (jexc != 0) then exit end if
     l_newWidth = jr_d2i(jd2f(jd((jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent)))))
     l_newHeight = jr_d2i(jd2f(jd((jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent)))))
-    jv = jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+    jv = jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -150,7 +150,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(atom this, atom p_bufferedIma
   return 0
 end function
 function ImageUtil__m_createBufferedImage3_4__pAIIZ(atom this, atom p_bufferedImageArray, atom p_width, atom p_height, atom p_scale)
-  atom l_bufferedImageArray = 0, l_width = 0, l_height = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_index = 0, jfirst_N92372 = 0
+  atom l_bufferedImageArray = 0, l_width = 0, l_height = 0, l_scale = 0, l_size = 0, l_scaledBufferedImageArray = 0, l_index = 0, jfirst_N97922 = 0
   l_bufferedImageArray = p_bufferedImageArray
   l_width = p_width
   l_height = p_height
@@ -159,12 +159,12 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(atom this, atom p_bufferedIm
   l_scaledBufferedImageArray = jr_newArray(l_size)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N92372 = 1
+  jfirst_N97922 = 1
   while 1 do
-    if (not jfirst_N92372) then
+    if (not jfirst_N97922) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N92372 = 0
+    jfirst_N97922 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
     if (jexc != 0) then exit end if
@@ -179,7 +179,7 @@ function ImageUtil__m_createBufferedImage4_3__pOII(atom this, atom p_bufferedIma
   l_bufferedImage = p_bufferedImage
   l_newWidth = p_newWidth
   l_newHeight = p_newHeight
-  return jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
+  return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
   return 0
   return 0
 end function
@@ -189,7 +189,7 @@ function ImageUtil__m_createBufferedImage5_4__pOIIZ(atom this, atom p_bufferedIm
   l_newWidth = p_newWidth
   l_newHeight = p_newHeight
   l_scale = p_scale
-  return jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+  return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
   return 0
   return 0
 end function
@@ -225,7 +225,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(atom this, atom p_bufferedI
     jv = jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5a594a76bd5cf341)), l_dx), jr_str(jls_269d629d502ef1e4)), l_dy)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
     if (jexc != 0) then return 0 end if
   end if
-  l_newBufferedImage = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+  l_newBufferedImage = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
   if (jexc != 0) then return 0 end if
   l_gc = GC__new_1(l_newBufferedImage)
   if (jexc != 0) then return 0 end if
@@ -235,13 +235,13 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(atom this, atom p_bufferedI
   if (jexc != 0) then return 0 end if
   jv = jm_translate_2__hDD(l_affineTransform, l_dx, l_dy)
   if (jexc != 0) then return 0 end if
-  jv = jm_setTransform_1__hO(l_gc, l_affineTransform)
+  jv = jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform)
   if (jexc != 0) then return 0 end if
   jv = jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
   if (jexc != 0) then return 0 end if
   jv = jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
   if (jexc != 0) then return 0 end if
-  jv = jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+  jv = jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
   if (jexc != 0) then return 0 end if
   jv = jm_dispose_0(l_gc)
   if (jexc != 0) then return 0 end if
@@ -257,9 +257,9 @@ function ImageUtil__m_drawTransformedImage_6__pOOIIII(atom this, atom p_image, a
   l_dy = p_dy
   l_width = p_width
   l_height = p_height
-  l_imageCanvas = Canvas__new_2(l_parent, SWT__sget_NONE())
+  l_imageCanvas = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
   if (jexc != 0) then return 0 end if
-  jv = jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
+  jv = jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
   if (jexc != 0) then return 0 end if
   return l_imageCanvas
   return 0
@@ -331,7 +331,7 @@ function ImageUtil_1__m_paintControl_1__pO(atom this, atom p_event)
   if (jexc != 0) then return 0 end if
   jv = jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
   if (jexc != 0) then return 0 end if
-  jv = jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+  jv = jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

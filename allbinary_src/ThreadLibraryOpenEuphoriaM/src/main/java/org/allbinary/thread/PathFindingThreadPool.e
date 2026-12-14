@@ -54,7 +54,7 @@ end function
 function PathFindingThreadPool__m_runTaskWithPriority_1__pO(atom this, atom p_task)
   atom l_task = 0
   l_task = p_task
-  jv = ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+  jv = ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -62,7 +62,7 @@ end function
 function PathFindingThreadPool__m_runTask_1__pO(atom this, atom p_task)
   atom l_task = 0
   l_task = p_task
-  jv = ThreadPool__m_runTask_1__hO(this, l_task)
+  jv = ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

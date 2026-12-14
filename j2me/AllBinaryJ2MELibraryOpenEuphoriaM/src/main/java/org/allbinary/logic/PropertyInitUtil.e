@@ -48,7 +48,7 @@ function PropertyInitUtil__s_getInstance_1__pI(atom p_value)
   if (jexc != 0) then return 0 end if
   l_logUtil = LogUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_d96060a7c3790aa1)), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
+  jv = jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_d96060a7c3790aa1)), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings))
   if (jexc != 0) then return 0 end if
   return PropertyInitUtil__sget_instance()
   return 0

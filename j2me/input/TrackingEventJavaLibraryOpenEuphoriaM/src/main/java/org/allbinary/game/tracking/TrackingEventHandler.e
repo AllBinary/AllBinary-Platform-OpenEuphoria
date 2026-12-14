@@ -52,7 +52,7 @@ function TrackingEventHandler__m_process_2__pOO(atom this, atom p_eventObject, a
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_trackingEventListenerInterface = l_eventListenerInterface
-  jv = jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
+  jv = jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

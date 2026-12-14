@@ -56,7 +56,7 @@ end function
 function BasicArrayListUtil__m_getRandom_1__pO(atom this, atom p_list)
   atom l_list = 0, l_i_random = 0
   l_list = p_list
-  l_i_random = jm_getRandomIndex_1__hO(this, l_list)
+  l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
   if (jexc != 0) then return 0 end if
   return jr_aget(jgetf_objectArray(l_list), l_i_random)
   return 0
@@ -90,7 +90,7 @@ function BasicArrayListUtil__m_reverse_1__pO(atom this, atom p_list)
     if (jexc != 0) then exit end if
     jv = jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
     if (jexc != 0) then exit end if
-    jv = jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp)
+    jv = jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -160,7 +160,7 @@ function BasicArrayListUtil__s_main_1__pA(atom p_args)
   if (jexc != 0) then return 0 end if
   jv = jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings))
   if (jexc != 0) then return 0 end if
-  jv = jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+  jv = jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
   if (jexc != 0) then return 0 end if
   jv = jr_println(jm_toString_0(l_list))
   if (jexc != 0) then return 0 end if

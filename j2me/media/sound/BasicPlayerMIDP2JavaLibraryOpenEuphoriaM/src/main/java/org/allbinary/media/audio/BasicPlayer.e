@@ -72,8 +72,8 @@ end function
 function BasicPlayer__m_addPlayerListener_1__pO(atom this, atom p_playerListener)
   atom l_playerListener = 0
   l_playerListener = p_playerListener
-  if (((jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+  if (((jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -82,7 +82,7 @@ end function
 function BasicPlayer__m_removePlayerListener_1__pO(atom this, atom p_playerListener)
   atom l_playerListener = 0
   l_playerListener = p_playerListener
-  jv = jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+  jv = jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

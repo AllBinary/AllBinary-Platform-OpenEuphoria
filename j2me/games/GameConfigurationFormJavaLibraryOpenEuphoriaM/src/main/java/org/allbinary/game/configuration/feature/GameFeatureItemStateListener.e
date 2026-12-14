@@ -69,8 +69,8 @@ function GameFeatureItemStateListener__s_add_1__pO(atom p_gameFeature)
   atom l_gameFeature = 0
   jv = GameFeatureItemStateListener__clinit()
   l_gameFeature = p_gameFeature
-  if (((jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
+  if (((jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -92,10 +92,10 @@ function GameFeatureItemStateListener__m_itemStateChanged_1__pO(atom this, atom 
         l_gameFeatureUtil = GameFeatureUtil__s_getInstance_0()
         if (jexc != 0) then exit end if
         if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel) != 0) then
-          jv = jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+          jv = jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
           if (jexc != 0) then exit end if
         else
-          jv = jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+          jv = jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
           if (jexc != 0) then exit end if
         end if
       end if

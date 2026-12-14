@@ -33,22 +33,22 @@ function ComboSequenceAI__new_3(atom p_artificialIntelligenceInterface, atom p_o
   return 0
 end function
 function ComboSequenceAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_artificialIntelligenceInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N70244 = 0
+  atom l_allBinaryLayerManager = 0, l_artificialIntelligenceInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N70259 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
   l_index = 0
-  jfirst_N70244 = 1
+  jfirst_N70259 = 1
   while 1 do
-    if (not jfirst_N70244) then
+    if (not jfirst_N70259) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70244 = 0
+    jfirst_N70259 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_setIndex_1__hI(this, l_index)
     if (jexc != 0) then exit end if
-    jv = SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    jv = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

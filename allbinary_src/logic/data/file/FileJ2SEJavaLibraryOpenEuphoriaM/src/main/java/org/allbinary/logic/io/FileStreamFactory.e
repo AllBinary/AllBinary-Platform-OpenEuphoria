@@ -57,9 +57,9 @@ function FileStreamFactory__m_getFileInputStreamInstance_2__pSS(atom this, atom 
   l_fileName = p_fileName
   l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
   if (jexc != 0) then return 0 end if
-  l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+  l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
   if (jexc != 0) then return 0 end if
-  return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+  return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
   return 0
   return 0
 end function
@@ -69,7 +69,7 @@ function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(atom this, atom
   l_fileName = p_fileName
   l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
   if (jexc != 0) then return 0 end if
-  l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+  l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
   if (jexc != 0) then return 0 end if
   if (jm_exists_0(l_file) != 0) then
     jv = jm_delete_0(l_file)
@@ -77,7 +77,7 @@ function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(atom this, atom
     jv = jm_createNewFile_0(l_file)
     if (jexc != 0) then return 0 end if
   end if
-  return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+  return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
   return 0
   return 0
 end function
@@ -87,7 +87,7 @@ function FileStreamFactory__m_delete_2__pSS(atom this, atom p_path, atom p_fileN
   l_fileName = p_fileName
   l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
   if (jexc != 0) then return 0 end if
-  l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+  l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
   if (jexc != 0) then return 0 end if
   jv = jm_delete_0(l_file)
   if (jexc != 0) then return 0 end if

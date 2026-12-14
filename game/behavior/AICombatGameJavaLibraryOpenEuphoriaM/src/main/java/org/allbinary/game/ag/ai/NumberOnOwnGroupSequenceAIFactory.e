@@ -31,7 +31,7 @@ function NumberOnOwnGroupSequenceAIFactory__new_0()
   return 0
 end function
 function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(atom this, atom p_hashtable, atom p_artificialIntelligenceInterface, atom p_ownerLayerInterface, atom p_gameInput)
-  atom l_hashtable = 0, l_artificialIntelligenceInterface = 0, l_ownerLayerInterface = 0, l_gameInput = 0, l_integerArray = 0, l_list = 0, l_index = 0, jfirst_N71220 = 0, l_integerCanBeNull = 0, l_stringBuffer = 0, l_commonStrings = 0, l_numberOnSameTeam = 0, jfirst_N71984 = 0
+  atom l_hashtable = 0, l_artificialIntelligenceInterface = 0, l_ownerLayerInterface = 0, l_gameInput = 0, l_integerArray = 0, l_list = 0, l_index = 0, jfirst_N71278 = 0, l_integerCanBeNull = 0, l_stringBuffer = 0, l_commonStrings = 0, l_numberOnSameTeam = 0, jfirst_N72042 = 0
   l_hashtable = p_hashtable
   l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
   l_ownerLayerInterface = p_ownerLayerInterface
@@ -41,17 +41,17 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(atom this, at
   l_list = BasicArrayListD__new_0()
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N71220 = 1
+  jfirst_N71278 = 1
   while 1 do
-    if (not jfirst_N71220) then
+    if (not jfirst_N71278) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71220 = 0
+    jfirst_N71278 = 0
     if (not ((l_index < jr_alen(l_integerArray)) != 0)) then exit end if
-    l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+    l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
     if (jexc != 0) then exit end if
     if ((l_integerCanBeNull = 0) != 0) then exit end if
-    jv = jm_add_1__hO(l_list, l_integerCanBeNull)
+    jv = jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -82,12 +82,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(atom this, at
   l_numberOnSameTeam = jr_newArray(jm_size_0(l_list))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N71984 = 1
+  jfirst_N72042 = 1
   while 1 do
-    if (not jfirst_N71984) then
+    if (not jfirst_N72042) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71984 = 0
+    jfirst_N72042 = 0
     if (not ((l_index < jr_alen(l_numberOnSameTeam)) != 0)) then exit end if
     jv = jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
     if (jexc != 0) then exit end if

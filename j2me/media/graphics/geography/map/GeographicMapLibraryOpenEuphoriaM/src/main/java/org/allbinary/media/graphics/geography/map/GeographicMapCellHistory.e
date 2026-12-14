@@ -111,7 +111,7 @@ function GeographicMapCellHistory__m_trackAll_1__pO(atom this, atom p_list)
     if (not ((l_index < l_size) != 0)) then exit end if
     l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
-    jv = jm_track_1__hO(this, l_geographicMapCellPosition)
+    jv = jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -121,8 +121,8 @@ end function
 function GeographicMapCellHistory__m_track_1__pO(atom this, atom p_geographicMapCellPosition)
   atom l_geographicMapCellPosition = 0
   l_geographicMapCellPosition = p_geographicMapCellPosition
-  if (((jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+  if (((jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
     if (jexc != 0) then return 0 end if
     jv = jm_add_1__hU(GeographicMapCellHistory__uget_visitedList(this), jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this)))
     if (jexc != 0) then return 0 end if
@@ -144,7 +144,7 @@ function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(atom this, atom p_g
   atom l_geographicMapCellPosition = 0, l_localList = 0, l_index = 0
   l_geographicMapCellPosition = p_geographicMapCellPosition
   l_localList = GeographicMapCellHistory__uget_list(this)
-  l_index = jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition)
+  l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)
   if (jexc != 0) then return 0 end if
   if ((jm_size_0(l_localList) > ji((l_index + 1))) != 0) then return jm_get_1__hI(l_localList, ji((l_index + 1))) end if
   return l_geographicMapCellPosition
@@ -217,8 +217,8 @@ function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(atom this, ato
     if (not ((l_index < l_size) != 0)) then exit end if
     l_geographicMapCellPosition = jm_get_1__hI(l_pathList, l_index)
     if (jexc != 0) then exit end if
-    if (((jm_contains_1__hO(l_localList, l_geographicMapCellPosition) != 0) = 0) != 0) then
-      jv = jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition)
+    if (((jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition) != 0) = 0) != 0) then
+      jv = jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition)
       if (jexc != 0) then exit end if
     end if
   end while
@@ -230,7 +230,7 @@ end function
 function GeographicMapCellHistory__m_isVisited_1__pO(atom this, atom p_geographicMapCellPosition)
   atom l_geographicMapCellPosition = 0, l_index = 0, l_value = 0
   l_geographicMapCellPosition = p_geographicMapCellPosition
-  l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+  l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
   if (jexc != 0) then return 0 end if
   if ((l_index != (-1)) != 0) then
     l_value = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index)
@@ -245,7 +245,7 @@ end function
 function GeographicMapCellHistory__m_visit_1__pO(atom this, atom p_geographicMapCellPosition)
   atom l_geographicMapCellPosition = 0, l_index = 0, l_value = 0, l_TRUE = 0
   l_geographicMapCellPosition = p_geographicMapCellPosition
-  l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+  l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
   if (jexc != 0) then return 0 end if
   l_value = 0
   if ((l_index != (-1)) != 0) then
@@ -253,7 +253,7 @@ function GeographicMapCellHistory__m_visit_1__pO(atom this, atom p_geographicMap
     if (jexc != 0) then return 0 end if
     l_TRUE = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this))
     if ((l_value != l_TRUE) != 0) then
-      jv = jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
+      jv = jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
       if (jexc != 0) then return 0 end if
       jv = GeographicMapCellHistory__uset_totalVisited(this, ji((GeographicMapCellHistory__uget_totalVisited(this) + 1)))
       return 1
@@ -313,7 +313,7 @@ function GeographicMapCellHistory__m_reset_0(atom this)
     end if
     jfirst_N77356 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean)
+    jv = jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -335,7 +335,7 @@ function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(atom
     if (jexc != 0) then return 0 end if
   end if
   l_height = ji((2 * GeographicMapCellHistory__uget_fontHeight(this)))
-  jv = jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + l_height)))
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + l_height)))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -345,7 +345,7 @@ function GeographicMapCellHistory__m_paintNotVisited_2__pOO(atom this, atom p_gr
   l_graphics = p_graphics
   l_geographicMapInterface = p_geographicMapInterface
   while 1 do
-    jv = jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
+    jv = jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
     if (jexc != 0) then exit end if
     jv = jm_setColor_1__hI(l_graphics, GeographicMapCellHistory__uget_RED(this))
     if (jexc != 0) then exit end if

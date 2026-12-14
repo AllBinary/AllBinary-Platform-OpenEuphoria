@@ -36,7 +36,7 @@ function OpenGLOptions__m_init_0(atom this)
     if (jexc != 0) then return 0 end if
     jv = jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList)
+    jv = jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList)
     if (jexc != 0) then return 0 end if
     l_openGLVersionSelectorMultipleList = BasicArrayListD__new_0()
     if (jexc != 0) then return 0 end if
@@ -44,7 +44,7 @@ function OpenGLOptions__m_init_0(atom this)
     if (jexc != 0) then return 0 end if
     jv = jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList)
+    jv = jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList)
     if (jexc != 0) then return 0 end if
     l_openGLImageColorMultipleList = BasicArrayListD__new_0()
     if (jexc != 0) then return 0 end if
@@ -52,7 +52,7 @@ function OpenGLOptions__m_init_0(atom this)
     if (jexc != 0) then return 0 end if
     jv = jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList)
+    jv = jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList)
     if (jexc != 0) then return 0 end if
   end if
   return 0

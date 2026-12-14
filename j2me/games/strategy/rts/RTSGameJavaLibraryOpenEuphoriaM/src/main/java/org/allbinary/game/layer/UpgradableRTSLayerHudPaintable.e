@@ -57,13 +57,13 @@ end function
 function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_font = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
   jv = UpgradableRTSLayerHudPaintable__uset_charHeight(this, jm_getHeight_0(l_font))
   if (jexc != 0) then return 0 end if
-  jv = UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO(l_font))
+  jv = UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -93,7 +93,7 @@ function UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(atom this)
   atom l_rtsLayer = 0
   l_rtsLayer = jm_getRtsLayer_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
+  jv = jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
   if (jexc != 0) then return 0 end if
   jv = jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer))
   if (jexc != 0) then return 0 end if
@@ -127,9 +127,9 @@ end function
 function UpgradableRTSLayerHudPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_drawChars_6__hAIIUII(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0)
   if (jexc != 0) then return 0 end if

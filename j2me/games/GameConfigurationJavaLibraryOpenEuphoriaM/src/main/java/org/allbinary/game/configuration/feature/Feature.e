@@ -62,7 +62,7 @@ function Feature__s_add_2__pSO(atom p_name, atom p_gameFeature)
   jv = Feature__clinit()
   l_name = p_name
   l_gameFeature = p_gameFeature
-  jv = jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+  jv = jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

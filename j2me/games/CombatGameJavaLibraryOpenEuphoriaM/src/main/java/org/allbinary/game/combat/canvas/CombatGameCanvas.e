@@ -60,7 +60,7 @@ function CombatGameCanvas__m_initApp_1__pO(atom this, atom p_abeClientInformatio
   l_abeClientInformation = p_abeClientInformation
   jv = jm_CombatGameCanvas_init_0(this)
   if (jexc != 0) then return 0 end if
-  jv = AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+  jv = AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -97,13 +97,13 @@ function CombatGameCanvas__m_initConfigurablePortion_1__pI(atom this, atom p_por
   return 0
 end function
 function CombatGameCanvas__m_processPlayingGame_0(atom this)
-  atom l_index = 0, jfirst_N84425 = 0
+  atom l_index = 0, jfirst_N84503 = 0
   jv = AllBinaryGameCanvas__m_processPlayingGame_0(this)
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-  jfirst_N84425 = 1
+  jfirst_N84503 = 1
   while 1 do
-    jfirst_N84425 = 0
+    jfirst_N84503 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this))
@@ -114,13 +114,13 @@ function CombatGameCanvas__m_processPlayingGame_0(atom this)
   return 0
 end function
 function CombatGameCanvas__m_cleanupGame_0(atom this)
-  atom l_index = 0, jfirst_N84620 = 0
+  atom l_index = 0, jfirst_N84698 = 0
   jv = AllBinaryGameCanvas__m_cleanupGame_0(this)
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-  jfirst_N84620 = 1
+  jfirst_N84698 = 1
   while 1 do
-    jfirst_N84620 = 0
+    jfirst_N84698 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)))

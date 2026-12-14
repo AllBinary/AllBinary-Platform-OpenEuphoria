@@ -50,7 +50,7 @@ function TempExplosionWeaponLayer__m_processTick_1__pO(atom this, atom p_allBina
     jv = TempExplosionWeaponLayer__uset_totalDamage(this, ji((jm_getInitDamage_0(this) + 1)))
     if (jexc != 0) then return 0 end if
   end if
-  jv = SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager)
+  jv = SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

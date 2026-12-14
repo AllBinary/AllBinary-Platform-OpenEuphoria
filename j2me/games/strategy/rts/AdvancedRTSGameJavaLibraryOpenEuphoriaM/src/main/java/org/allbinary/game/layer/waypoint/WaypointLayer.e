@@ -27,9 +27,9 @@ function WaypointLayer__init_10(atom this, atom p_remoteInfo, atom p_parentLayer
   jv = AdvancedRTSGameLayer__init_18(this, l_remoteInfo, l_parentLayer, AdvancedRTSProperties__s_createProperties_0(), l_groupInterface, l_rootName, l_name, Health__new_1(1000), NullRTSFormInputFactory__s_getInstance_0(), l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, TileLayerPositionIntoViewPosition__new_0())
   if (jexc != 0) then return 0 end if
   jv = WaypointLayer__initFields(this)
-  jv = jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+  jv = jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
   if (jexc != 0) then return 0 end if
-  jv = jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+  jv = jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   jv = jm_setAnimationInterface_1__hU(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
   if (jexc != 0) then return 0 end if
@@ -49,7 +49,7 @@ function WaypointLayer__m_construct_1__pO(atom this, atom p_rtsPlayerLayerInterf
   atom l_rtsPlayerLayerInterface = 0
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   jv = WaypointLayer__uset_percentCompleteP(this, 100)
-  jv = jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+  jv = jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -58,7 +58,7 @@ function WaypointLayer__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
   if (jm_isVisible_0(this) != 0) then
-    jv = AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+    jv = AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     if (jexc != 0) then return 0 end if
   end if
   return 0

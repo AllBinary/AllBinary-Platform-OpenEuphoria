@@ -59,7 +59,7 @@ end function
 function BaseChangedGameFeatureListener__m_add_1__pO(atom this, atom p_gameFeature)
   atom l_gameFeature = 0
   l_gameFeature = p_gameFeature
-  jv = jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+  jv = jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -67,7 +67,7 @@ end function
 function BaseChangedGameFeatureListener__m_remove_1__pO(atom this, atom p_gameFeature)
   atom l_gameFeature = 0
   l_gameFeature = p_gameFeature
-  jv = jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+  jv = jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -86,17 +86,17 @@ end function
 function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(atom this, atom p_gameFeature)
   atom l_gameFeature = 0, l_isChanged = 0, l_stringBuffer = 0
   l_gameFeature = p_gameFeature
-  l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
+  l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
   if (jexc != 0) then return 0 end if
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_f6b18e9ee6c22635))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_00db7d915ff8d0d7))
   if (jexc != 0) then return 0 end if
-  jv = jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature))
+  jv = jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_6d18c68937f4517a))
   if (jexc != 0) then return 0 end if

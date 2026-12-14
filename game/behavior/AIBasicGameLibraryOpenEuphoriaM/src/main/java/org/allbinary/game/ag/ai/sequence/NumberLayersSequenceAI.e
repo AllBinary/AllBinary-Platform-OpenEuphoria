@@ -44,7 +44,7 @@ function NumberLayersSequenceAI__m_processAI_1__pO(atom this, atom p_allBinaryLa
       if (jexc != 0) then return 0 end if
     end if
   end if
-  jv = SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+  jv = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

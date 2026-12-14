@@ -60,8 +60,8 @@ end function
 function UpKeyEventHandlerBase__m_addListener_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  if (((jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+  if (((jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -78,9 +78,9 @@ end function
 function UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -88,9 +88,9 @@ end function
 function UpKeyEventHandlerBase__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -107,7 +107,7 @@ function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(atom this, atom p_ev
     while 1 do
       l_playerGameInput = jr_aget(jgetf_objectArray(UpKeyEventHandlerBase__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+      jv = jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -130,7 +130,7 @@ function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(atom this, atom p_ev
     while 1 do
       l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface)
+      jv = jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -156,7 +156,7 @@ function UpKeyEventHandlerBase__m_processForInteger_2__pOO(atom this, atom p_eve
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_upKeyEventListenerInterface = l_eventListenerInterface
-  jv = jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject)
+  jv = jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

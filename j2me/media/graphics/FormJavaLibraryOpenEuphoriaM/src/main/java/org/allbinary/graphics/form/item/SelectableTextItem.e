@@ -44,7 +44,7 @@ function SelectableTextItem__m_paintXY_3__pOII(atom this, atom p_graphics, atom 
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_stringComponent = jm_getLabelStringComponent_0(this)
   if (jexc != 0) then return 0 end if

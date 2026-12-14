@@ -55,9 +55,9 @@ function RTSLayerTextAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, at
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   l_adjustedCostY = ji((jm_getHeight_0(RTSLayerTextAnimation__uget_image(this)) - RTSLayerTextAnimation__uget_fontHeight(this)))
   if (jexc != 0) then return 0 end if

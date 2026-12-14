@@ -246,7 +246,7 @@ end function
 function ProgressCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -254,13 +254,13 @@ end function
 function ProgressCanvas__m_paint2_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setColor_1__hI(l_graphics, jm_intValue_0(ProgressCanvas__uget_backgroundBasicColor(this)))
   if (jexc != 0) then return 0 end if
   jv = jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ProgressCanvas__uget_displayInfo(this)), jm_getLastHeight_0(ProgressCanvas__uget_displayInfo(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
   if (jexc != 0) then return 0 end if
   jv = ProgressCanvas__uset_hasPainted(this, 1)
   return 0

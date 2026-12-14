@@ -34,7 +34,7 @@ function OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_proc
   l_layerInterface = p_layerInterface
   l_index = p_index
   l_artificialIntelligenceCompositeInterface = l_layerInterface
-  jv = jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+  jv = jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

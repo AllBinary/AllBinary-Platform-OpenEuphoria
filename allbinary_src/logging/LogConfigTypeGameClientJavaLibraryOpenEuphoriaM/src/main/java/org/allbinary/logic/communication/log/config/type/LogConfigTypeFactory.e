@@ -42,7 +42,7 @@ function LogConfigTypeFactory__init_0(atom this)
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = LogConfigTypeFactory__initFields(this)
-  jv = jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
+  jv = jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
   if (jexc != 0) then return 0 end if
   jv = jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this))
   if (jexc != 0) then return 0 end if

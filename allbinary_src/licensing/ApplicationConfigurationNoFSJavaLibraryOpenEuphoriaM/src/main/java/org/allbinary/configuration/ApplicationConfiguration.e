@@ -101,7 +101,7 @@ function ApplicationConfiguration__m_update_1__pO(atom this, atom p_gameFeature)
   if ((l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) != 0) then
     l_features = Features__s_getInstance_0()
     if (jexc != 0) then return 0 end if
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if (((jm_isFullscreen_0(this) != 0) = 0) != 0) then
         jv = jm_setFullscreen_1__hZ(this, 1)
         if (jexc != 0) then return 0 end if

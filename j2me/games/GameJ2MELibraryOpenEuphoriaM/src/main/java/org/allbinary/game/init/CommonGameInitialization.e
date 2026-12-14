@@ -39,7 +39,7 @@ function CommonGameInitialization__m_init_3__pOOI(atom this, atom p_abeClientInf
   l_abeClientInformation = p_abeClientInformation
   l_commandListener = p_commandListener
   l_level = p_level
-  jv = BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+  jv = BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level)
   if (jexc != 0) then return 0 end if
   l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if

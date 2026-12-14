@@ -293,7 +293,7 @@ function DisplayInfoSingleton__m_add_1__pS(atom this, atom p_reason)
   if (jexc != 0) then return 0 end if
   jv = jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
   if (jexc != 0) then return 0 end if
-  jv = jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
+  jv = jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
   if (jexc != 0) then return 0 end if
   jv = jm_add_1__hS(DisplayInfoSingleton__uget_list(this), l_reason)
   if (jexc != 0) then return 0 end if
@@ -466,7 +466,7 @@ function DisplayInfoSingleton__m_toString_0(atom this)
   atom l_stringBuffer = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  return jm_toStringAppend_1__hO(this, l_stringBuffer)
+  return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   return 0
   return 0
 end function

@@ -103,7 +103,7 @@ function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(atom thi
   l_isCurrentTargetDestroyed = p_isCurrentTargetDestroyed
   jt_0 = (jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) != 0)
   if jt_0 then
-    jt_0 = (jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance) != 0)
+    jt_0 = (jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance) != 0)
   end if
   if (jt_0 != 0) then
     l_stringBuffer = StringMaker__new_0()
@@ -316,7 +316,7 @@ function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(atom t
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_9b3fd63b8f5080a3))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_c0f197a6cc19b39f))
   if (jexc != 0) then return 0 end if
@@ -442,7 +442,7 @@ function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(atom this, ato
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_91aa998451a49cb2))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_ba9d7a292fbb40b9))
   if (jexc != 0) then return 0 end if

@@ -33,7 +33,7 @@ function CapitalEventHandler__m_process_2__pOO(atom this, atom p_eventObject, at
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_capitalEventListenerInterface = l_eventListenerInterface
-  jv = jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface, l_eventObject)
+  jv = jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

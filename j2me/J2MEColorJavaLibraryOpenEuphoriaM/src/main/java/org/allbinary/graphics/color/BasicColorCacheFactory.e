@@ -53,7 +53,7 @@ end function
 function BasicColorCacheFactory__m_add_1__pO(atom this, atom p_basicDefaultColor)
   atom l_basicDefaultColor = 0
   l_basicDefaultColor = p_basicDefaultColor
-  jv = jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+  jv = jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -61,12 +61,12 @@ end function
 function BasicColorCacheFactory__m_getAndOrCreate_1__pO(atom this, atom p_integer)
   atom l_integer = 0, l_basicColor = 0
   l_integer = p_integer
-  l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer)
+  l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
   if (jexc != 0) then return 0 end if
   if ((l_basicColor = 0) != 0) then
     l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer))
     if (jexc != 0) then return 0 end if
-    jv = jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+    jv = jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
     if (jexc != 0) then return 0 end if
   end if
   return l_basicColor

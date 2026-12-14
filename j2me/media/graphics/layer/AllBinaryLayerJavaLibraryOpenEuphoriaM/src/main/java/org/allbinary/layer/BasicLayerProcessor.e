@@ -49,8 +49,8 @@ end function
 function BasicLayerProcessor__m_add_1__pO(atom this, atom p_layerInterface)
   atom l_layerInterface = 0
   l_layerInterface = p_layerInterface
-  if (((jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)
+  if (((jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0

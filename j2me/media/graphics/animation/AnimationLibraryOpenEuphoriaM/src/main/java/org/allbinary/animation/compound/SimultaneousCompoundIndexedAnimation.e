@@ -126,7 +126,7 @@ function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(atom this, atom
     end if
     jfirst_N69127 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -148,7 +148,7 @@ function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(atom th
     end if
     jfirst_N69408 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+    jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

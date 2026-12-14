@@ -57,8 +57,8 @@ end function
 function LayerManagerEventHandler__m_addListener_1__pO(atom this, atom p_layerManagerEventListener)
   atom l_layerManagerEventListener = 0
   l_layerManagerEventListener = p_layerManagerEventListener
-  if (((jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+  if (((jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -75,9 +75,9 @@ end function
 function LayerManagerEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -94,7 +94,7 @@ function LayerManagerEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObje
     while 1 do
       l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+      jv = jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -111,7 +111,7 @@ function LayerManagerEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObje
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -128,7 +128,7 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(atom this, atom p_eve
     while 1 do
       l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+      jv = jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -154,7 +154,7 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(atom this, atom p_eve
       l_eventListenerInterface = jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex)
       if (jexc != 0) then exit end if
       l_layerManagerEventListenerInterface = l_eventListenerInterface
-      jv = jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+      jv = jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -180,7 +180,7 @@ function LayerManagerEventHandler__m_process_2__pOO(atom this, atom p_eventObjec
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_layerManagerEventListenerInterface = l_eventListenerInterface
-  jv = jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+  jv = jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

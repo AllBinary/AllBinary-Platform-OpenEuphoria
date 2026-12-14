@@ -33,7 +33,7 @@ function SingleLayerLayerProcessor__m_process_1__pO(atom this, atom p_allBinaryL
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_layerManager = jm_getLayerManager_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
+  jv = jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

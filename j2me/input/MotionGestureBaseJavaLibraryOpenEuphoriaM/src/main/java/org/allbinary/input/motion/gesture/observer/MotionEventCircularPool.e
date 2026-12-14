@@ -31,7 +31,7 @@ function MotionEventCircularPool__init_1(atom this, atom p_id)
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = MotionEventCircularPool__initFields(this)
-  jv = jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
+  jv = jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

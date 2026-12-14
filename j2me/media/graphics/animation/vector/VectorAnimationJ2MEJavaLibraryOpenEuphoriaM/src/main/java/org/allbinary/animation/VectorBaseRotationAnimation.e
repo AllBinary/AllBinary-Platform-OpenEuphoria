@@ -26,7 +26,7 @@ function VectorBaseRotationAnimation__init_4(atom this, atom p_angleInfo, atom p
   jv = VectorBaseRotationAnimation__initFields(this)
   jv = jm_setPoints_1__hA(this, l_currentPoints)
   if (jexc != 0) then return 0 end if
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -161,7 +161,7 @@ end function
 function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   atom l_basicColor = 0
   l_basicColor = p_basicColor
-  jv = RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

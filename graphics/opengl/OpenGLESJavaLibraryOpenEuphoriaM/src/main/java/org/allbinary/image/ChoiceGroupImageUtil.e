@@ -47,7 +47,7 @@ function ChoiceGroupImageUtil__s_getInstance_0()
   return 0
 end function
 function ChoiceGroupImageUtil__m_init_0(atom this)
-  atom l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N71876 = 0
+  atom l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N71903 = 0
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_choiceGroupFactory = ChoiceGroupImageFactory__s_getInstance_0()
@@ -59,12 +59,12 @@ function ChoiceGroupImageUtil__m_init_0(atom this)
     if (jexc != 0) then return 0 end if
     l_size = jr_alen(l_imageArray)
     l_index = 0
-    jfirst_N71876 = 1
+    jfirst_N71903 = 1
     while 1 do
-      if (not jfirst_N71876) then
+      if (not jfirst_N71903) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71876 = 0
+      jfirst_N71903 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jr_aset(l_imageArray, l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(l_imageArray, l_index)))
       if (jexc != 0) then exit end if
@@ -76,8 +76,8 @@ function ChoiceGroupImageUtil__m_init_0(atom this)
   return 0
   return 0
 end function
-function ChoiceGroupImageUtil__m_update_1__pO(atom this, atom p_gl)
-  atom l_gl = 0, l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N72379 = 0
+function ChoiceGroupImageUtil__m_update_1__pO__xGL(atom this, atom p_gl)
+  atom l_gl = 0, l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N72406 = 0
   l_gl = p_gl
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -90,12 +90,12 @@ function ChoiceGroupImageUtil__m_update_1__pO(atom this, atom p_gl)
     if (jexc != 0) then return 0 end if
     l_size = jr_alen(l_imageArray)
     l_index = 0
-    jfirst_N72379 = 1
+    jfirst_N72406 = 1
     while 1 do
-      if (not jfirst_N72379) then
+      if (not jfirst_N72406) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N72379 = 0
+      jfirst_N72406 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index))
       if (jexc != 0) then exit end if
@@ -107,8 +107,8 @@ function ChoiceGroupImageUtil__m_update_1__pO(atom this, atom p_gl)
   return 0
   return 0
 end function
-function ChoiceGroupImageUtil__m_update_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N72885 = 0
+function ChoiceGroupImageUtil__m_update_1__pO__xGraphics(atom this, atom p_graphics)
+  atom l_graphics = 0, l_features = 0, l_choiceGroupFactory = 0, l_imageArray = 0, l_preResourceImageUtil = 0, l_size = 0, l_index = 0, jfirst_N72912 = 0
   l_graphics = p_graphics
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -121,12 +121,12 @@ function ChoiceGroupImageUtil__m_update_1__pO(atom this, atom p_graphics)
     if (jexc != 0) then return 0 end if
     l_size = jr_alen(l_imageArray)
     l_index = 0
-    jfirst_N72885 = 1
+    jfirst_N72912 = 1
     while 1 do
-      if (not jfirst_N72885) then
+      if (not jfirst_N72912) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N72885 = 0
+      jfirst_N72912 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index))
       if (jexc != 0) then exit end if

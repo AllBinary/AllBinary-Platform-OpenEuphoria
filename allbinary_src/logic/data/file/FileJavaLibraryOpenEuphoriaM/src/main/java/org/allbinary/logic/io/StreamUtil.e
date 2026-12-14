@@ -95,7 +95,7 @@ function StreamUtil__m_getByteArray_3__pOOA(atom this, atom p_inputStream, atom 
   end if
   jsave_N69233 = jexc
   jexc = 0
-  jv = jm_close_1__hO(this, l_outputStream)
+  jv = jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
     jexc = jsave_N69233

@@ -23,9 +23,9 @@ function Line__init_2(atom this, atom p_p1, atom p_p2)
   jv = Line__uset_p1(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   jv = Line__uset_p2(this, Line__uget_p1(this))
-  jv = jm_setP1_1__hO(this, l_p1)
+  jv = jm_setP1_1__hO__xGPoint(this, l_p1)
   if (jexc != 0) then return 0 end if
-  jv = jm_setP2_1__hO(this, l_p2)
+  jv = jm_setP2_1__hO__xGPoint(this, l_p2)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

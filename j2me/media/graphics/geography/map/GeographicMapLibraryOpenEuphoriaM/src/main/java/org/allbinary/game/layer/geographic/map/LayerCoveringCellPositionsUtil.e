@@ -58,7 +58,7 @@ function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(atom this, atom p_
   l_reusableList = p_reusableList
   l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+  return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
   return 0
   return 0
 end function
@@ -80,7 +80,7 @@ function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(atom this, atom p_geo
   if ((l_rows = 0) != 0) then
     l_rows = 1
   end if
-  return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+  return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
   return 0
   return 0
 end function

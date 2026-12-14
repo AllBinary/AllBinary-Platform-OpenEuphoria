@@ -53,8 +53,8 @@ end function
 function CompleteMotionGestureInputEventHandler__m_addListener_1__pO(atom this, atom p_completeMotionGestureInputEventListener)
   atom l_completeMotionGestureInputEventListener = 0
   l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener
-  if (((jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
+  if (((jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -71,9 +71,9 @@ end function
 function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -90,7 +90,7 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(atom this, at
     while 1 do
       l_completeMotionGestureInputEventListener = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject)
+      jv = jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -107,7 +107,7 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(atom this, at
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -117,7 +117,7 @@ function CompleteMotionGestureInputEventHandler__m_process_2__pOO(atom this, ato
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_completeMotionGestureInputEventListenerInterface = l_eventListenerInterface
-  jv = jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
+  jv = jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -71,11 +71,11 @@ function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOO
   l_magnitudeBasicDecimal = p_magnitudeBasicDecimal
   l_direction = p_direction
   l_otherDirection = p_otherDirection
-  l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+  l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
   if (jexc != 0) then return 0 end if
-  l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+  l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
   if (jexc != 0) then return 0 end if
-  jv = jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+  jv = jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -85,11 +85,11 @@ function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(atom this, 
   l_magnitude = p_magnitude
   l_direction = p_direction
   l_otherDirection = p_otherDirection
-  l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+  l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
   if (jexc != 0) then return 0 end if
-  l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+  l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
   if (jexc != 0) then return 0 end if
-  jv = jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+  jv = jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -99,11 +99,11 @@ function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOO
   l_magnitudeBasicDecimal = p_magnitudeBasicDecimal
   l_direction = p_direction
   l_otherDirection = p_otherDirection
-  l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+  l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
   if (jexc != 0) then return 0 end if
-  l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+  l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
   if (jexc != 0) then return 0 end if
-  jv = jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+  jv = jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -113,11 +113,11 @@ function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(atom this, 
   l_magnitude = p_magnitude
   l_direction = p_direction
   l_otherDirection = p_otherDirection
-  l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+  l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
   if (jexc != 0) then return 0 end if
-  l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+  l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
   if (jexc != 0) then return 0 end if
-  jv = jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+  jv = jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -129,7 +129,7 @@ function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(atom this,
   l_otherAngle = p_otherAngle
   l_magnitude = jm_getUnscaled_0(l_magnitudeBasicDecimal)
   if (jexc != 0) then return 0 end if
-  jv = jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+  jv = jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -141,7 +141,7 @@ function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(atom this,
   l_otherAngle = p_otherAngle
   l_magnitude = jm_getUnscaled_0(l_magnitudeBasicDecimal)
   if (jexc != 0) then return 0 end if
-  jv = jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+  jv = jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

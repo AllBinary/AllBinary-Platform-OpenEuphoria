@@ -26,7 +26,7 @@ function GameInputMapping__init_2(atom this, atom p_name, atom p_gameKey)
   jv = GameInputMapping__initFields(this)
   jv = jm_setName_1__hS(this, l_name)
   if (jexc != 0) then return 0 end if
-  jv = jm_setGameKey_1__hO(this, l_gameKey)
+  jv = jm_setGameKey_1__hO__xGameKey(this, l_gameKey)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -57,7 +57,7 @@ function FileFactory__m_getInstance_2__pOS(atom this, atom p_file, atom p_childF
   atom l_file = 0, l_childFilePath = 0
   l_file = p_file
   l_childFilePath = p_childFilePath
-  return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+  return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
   return 0
   return 0
 end function

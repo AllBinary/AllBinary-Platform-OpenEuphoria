@@ -59,7 +59,7 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(atom this, at
   l_tranlateY = jishr(l_height, 2)
   jv = jm_translate_2__hII(l_graphics, l_tranlateX, l_tranlateY)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
   if (jexc != 0) then return 0 end if
   jv = jm_translate_2__hII(l_graphics, ji((0 - l_tranlateX)), ji((0 - l_tranlateY)))
   if (jexc != 0) then return 0 end if
@@ -76,7 +76,7 @@ function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(atom this, atom p_wi
   if (jexc != 0) then return 0 end if
   l_graphics = jm_getGraphics_0(l_image)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
   if (jexc != 0) then return 0 end if
   return l_image
   return 0

@@ -100,7 +100,7 @@ function RawKeyEventHandler__m_addListeners_1__pO(atom this, atom p_vector)
     if (not ((l_index < l_size) != 0)) then exit end if
     l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
     if (jexc != 0) then exit end if
-    jv = jm_addListener_1__hO(this, l_eventListenerInterface)
+    jv = jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -110,8 +110,8 @@ end function
 function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  if (((jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+  if (((jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -120,8 +120,8 @@ end function
 function RawKeyEventHandler__m_addListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  if (((jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+  if (((jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -130,7 +130,7 @@ end function
 function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -138,7 +138,7 @@ end function
 function RawKeyEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -154,7 +154,7 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(atom this, atom p_keyCode, atom
     while 1 do
       l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+      jv = jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
       if (jexc != 0) then exit end if
       exit
     end while

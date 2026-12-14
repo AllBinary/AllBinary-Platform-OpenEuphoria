@@ -23,7 +23,7 @@ function DestroyedEvent__init_1(atom this, atom p_combatGameCanvas)
   jv = AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0())
   if (jexc != 0) then return 0 end if
   jv = DestroyedEvent__initFields(this)
-  jv = jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
+  jv = jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

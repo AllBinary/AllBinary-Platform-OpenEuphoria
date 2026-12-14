@@ -55,7 +55,7 @@ function LayerUtil__s_toString_4__pOIII(atom p_hashtable, atom p_x, atom p_y, at
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, LayerUtil__sget_HASHTABLE())
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
   if (jexc != 0) then return 0 end if

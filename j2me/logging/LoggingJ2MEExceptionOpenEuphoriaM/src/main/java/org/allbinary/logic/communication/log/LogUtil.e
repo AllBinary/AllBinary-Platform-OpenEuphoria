@@ -65,7 +65,7 @@ function LogUtil__m_putL_1__pO(atom this, atom p_log)
   if (jexc != 0) then return 0 end if
   l_functionName = jm_getFunctionName_0(l_log)
   if (jexc != 0) then return 0 end if
-  jv = jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+  jv = jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -98,7 +98,7 @@ function LogUtil__m_put_4__pSOSO(atom this, atom p_specialMessage, atom p_anyTyp
     l_className = jr_newString1(jr_classNameOf(l_anyType))
     if (jexc != 0) then return 0 end if
   end if
-  l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
+  l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
   if (jexc != 0) then return 0 end if
   jv = jr_print(LogUtil__uget_LOG_SUCCESS(this))
   if (jexc != 0) then return 0 end if

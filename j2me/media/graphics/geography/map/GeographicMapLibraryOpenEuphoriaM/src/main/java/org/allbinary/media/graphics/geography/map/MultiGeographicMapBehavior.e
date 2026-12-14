@@ -40,7 +40,7 @@ function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(atom this, atom p_g
     jfirst_N68073 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+    l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
     if (jexc != 0) then exit end if
     jv = jr_aset(l_geographicMapCellTypeArray, l_index, l_cellType)
     if (jexc != 0) then exit end if

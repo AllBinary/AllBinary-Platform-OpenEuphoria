@@ -50,7 +50,7 @@ function CheatGameInputProcessor__new_1(atom p_gameCanvas)
   return 0
 end function
 function CheatGameInputProcessor__m_update_0(atom this)
-  atom l_gameLayerManager = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N83136 = 0, l_anyType = 0, l_key = 0, jt_0 = 0, l_e = 0
+  atom l_gameLayerManager = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N83214 = 0, l_anyType = 0, l_key = 0, jt_0 = 0, l_e = 0
   while 1 do
     l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this))
     if (jexc != 0) then exit end if
@@ -59,16 +59,16 @@ function CheatGameInputProcessor__m_update_0(atom this)
     l_size = jm_size_0(l_list)
     if (jexc != 0) then exit end if
     l_index = 0
-    jfirst_N83136 = 1
+    jfirst_N83214 = 1
     while 1 do
-      if (not jfirst_N83136) then
+      if (not jfirst_N83214) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N83136 = 0
+      jfirst_N83214 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
       if (jexc != 0) then exit end if
-      l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+      l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
       if (jexc != 0) then exit end if
       if ((l_key = jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))) != 0) then
         jv = jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor())

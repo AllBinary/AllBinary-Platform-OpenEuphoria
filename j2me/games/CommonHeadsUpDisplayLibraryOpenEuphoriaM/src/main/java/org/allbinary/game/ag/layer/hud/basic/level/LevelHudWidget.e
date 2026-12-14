@@ -64,7 +64,7 @@ function LevelHudWidget__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   jv = LevelHudWidget__uset_offset(this, ji((jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font))))
   if (jexc != 0) then return 0 end if
-  jv = BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

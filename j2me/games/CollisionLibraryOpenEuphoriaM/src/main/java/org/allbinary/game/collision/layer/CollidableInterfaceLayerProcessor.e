@@ -34,7 +34,7 @@ function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(atom this, atom 
   l_layerInterface = p_layerInterface
   l_index = p_index
   l_collidableInterfaceCompositeInterface = l_layerInterface
-  if (jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) != 0) then
+  if (jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface) != 0) then
     jv = jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index)
     if (jexc != 0) then return 0 end if
   end if

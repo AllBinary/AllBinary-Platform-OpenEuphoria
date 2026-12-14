@@ -60,56 +60,56 @@ end function
 function PlatformKeyFactory__m_isSubmission_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isDelete_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isBackSpace_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isUp_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isDown_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isEnter_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isLeft_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function
 function PlatformKeyFactory__m_isRight_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), l_input)
+  return jm_isRight_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input)
   return 0
   return 0
 end function

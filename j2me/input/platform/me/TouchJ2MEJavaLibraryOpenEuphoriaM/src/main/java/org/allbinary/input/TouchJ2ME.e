@@ -26,7 +26,7 @@ function TouchJ2ME__init_0(atom this)
   jv = TouchJ2ME__initFields(this)
   l_motionGesturesHandler = jm_getMotionGesturesHandler_0(jm_getMotionGestureRecognizer_0(TouchJ2ME__uget_motionRecognizer(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addListenerInterface_1__hO(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
+  jv = jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

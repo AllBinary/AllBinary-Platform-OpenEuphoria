@@ -114,7 +114,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
+  jv = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -122,7 +122,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
+  jv = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -130,7 +130,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
+  jv = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -138,7 +138,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
+  jv = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -146,7 +146,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
+  jv = jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -167,7 +167,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0, l_isRemoved = 0
   l_touchButtonInput = p_touchButtonInput
-  l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput)
+  l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   jv = CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)))
   if (jexc != 0) then return 0 end if
@@ -180,7 +180,7 @@ end function
 function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput)
+  jv = CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   jv = CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)))
   if (jexc != 0) then return 0 end if

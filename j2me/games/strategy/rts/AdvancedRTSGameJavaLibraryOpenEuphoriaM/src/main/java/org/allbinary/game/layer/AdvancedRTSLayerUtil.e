@@ -49,7 +49,7 @@ end function
 function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(atom this, atom p_baseRaceTrackGeographicMap)
   atom l_baseRaceTrackGeographicMap = 0, l_hashtable = 0
   l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap
-  l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+  l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50))
   if (jexc != 0) then return 0 end if

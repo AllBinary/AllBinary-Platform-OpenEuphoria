@@ -36,9 +36,9 @@ function SimpleGeographicMap__init_6(atom this, atom p_id, atom p_name, atom p_c
   jv = SimpleGeographicMap__uset_name(this, l_name)
   jv = SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType)
   jv = SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer)
-  jv = jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor)
+  jv = jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor)
   if (jexc != 0) then return 0 end if
-  jv = jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor)
+  jv = jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

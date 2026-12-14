@@ -52,7 +52,7 @@ function ScrollMapEventHandler__m_process_2__pOO(atom this, atom p_eventObject, 
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_scrollMapEventListenerInterface = l_eventListenerInterface
-  jv = jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject)
+  jv = jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

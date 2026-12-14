@@ -19,7 +19,7 @@ function HealLayerCircularStaticPool__init_2(atom this, atom p_allbinaryLayerFac
   jv = AllBinaryLayerCircularPool__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = HealLayerCircularStaticPool__initFields(this)
-  jv = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+  jv = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -41,7 +41,7 @@ function HealLayerCircularStaticPool__m_visit_1__pO(atom this, atom p_sourceLaye
   l_healthInterfaceCompositeInterface = l_sourceLayerInterface
   l_healthInterface = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface)
   if (jexc != 0) then return 0 end if
-  jv = jm_visit_1__hO(l_healLayer, l_healthInterface)
+  jv = jm_visit_1__hO__xHealthInterface(l_healLayer, l_healthInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

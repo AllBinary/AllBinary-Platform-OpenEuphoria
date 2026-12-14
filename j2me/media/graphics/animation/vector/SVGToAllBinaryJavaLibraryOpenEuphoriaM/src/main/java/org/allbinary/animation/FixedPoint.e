@@ -49,14 +49,14 @@ function FixedPoint__s_getInstance_0()
   return 0
   return 0
 end function
-function FixedPoint__m_toFixed_1__pD(atom this, atom p_val)
+function FixedPoint__m_toFixed_1__pD__xdouble(atom this, atom p_val)
   atom l_val = 0
   l_val = p_val
   return jr_d2i(jd((jf(l_val) * jf(4679240012837945344))))
   return 0
   return 0
 end function
-function FixedPoint__m_toFixed_1__pD(atom this, atom p_val)
+function FixedPoint__m_toFixed_1__pD__xfloat(atom this, atom p_val)
   atom l_val = 0
   l_val = p_val
   return jr_d2i(jd2f(jd((jf(l_val) * jf(4679240012837945344)))))

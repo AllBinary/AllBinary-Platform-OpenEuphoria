@@ -37,7 +37,7 @@ function MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(atom p_
   l_foregroundBasicColor = p_foregroundBasicColor
   l_scrollSelectionForm = MultipleScrollSelectionHorizontalForm__new_6(l_title, l_items, ItemPaintableFactory__s_getInstance_0(), l_border, l_backgroundBasicColor, l_foregroundBasicColor)
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+  jv = jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
   if (jexc != 0) then return 0 end if
   return l_scrollSelectionForm
   return 0
@@ -89,7 +89,7 @@ function MultipleScrollSelectionHorizontalForm__m_init_2__pOO(atom this, atom p_
   atom l_rectangle = 0, l_formType = 0, l_formTypeFactory = 0
   l_rectangle = p_rectangle
   l_formType = p_formType
-  jv = ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+  jv = ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
   if (jexc != 0) then return 0 end if
   l_formTypeFactory = FormTypeFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -130,9 +130,9 @@ function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(atom
   l_item = p_item
   l_dx = p_dx
   l_dy = p_dy
-  l_dx2 = ji((jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
+  l_dx2 = ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+  jv = jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
   if (jexc != 0) then return 0 end if
   l_dx = l_dx2
   return l_dx
@@ -146,9 +146,9 @@ function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(atom t
   l_item = p_item
   l_dx = p_dx
   l_dy = p_dy
-  jv = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy)
+  jv = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+  jv = jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
   if (jexc != 0) then return 0 end if
   return l_dx
   return 0
@@ -160,10 +160,10 @@ function MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(atom this)
   return 0
 end function
 function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_start = 0, l_size = 0, l_dx = 0, l_dy = 0, l_item = 0, l_index = 0, jfirst_N77537 = 0, jt_0 = 0, l_e = 0
+  atom l_graphics = 0, l_start = 0, l_size = 0, l_dx = 0, l_dy = 0, l_item = 0, l_index = 0, jfirst_N77557 = 0, jt_0 = 0, l_e = 0
   l_graphics = p_graphics
   while 1 do
-    jv = jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
+    jv = jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
     if (jexc != 0) then exit end if
     l_start = jm_getStartIndex_0(this)
     if (jexc != 0) then exit end if
@@ -171,18 +171,18 @@ function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(atom this, atom p_
     if (jexc != 0) then exit end if
     l_dx = MultipleScrollSelectionHorizontalForm__uget_x(this)
     l_dy = MultipleScrollSelectionHorizontalForm__uget_y(this)
-    jv = jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
+    jv = jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
     if (jexc != 0) then exit end if
     jv = jm_drawString_4__hUUUI(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji((MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this))), 0)
     if (jexc != 0) then exit end if
     l_item = 0
     l_index = l_start
-    jfirst_N77537 = 1
+    jfirst_N77557 = 1
     while 1 do
-      if (not jfirst_N77537) then
+      if (not jfirst_N77557) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N77537 = 0
+      jfirst_N77557 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_item = jm_get_1__hI(this, l_index)
       if (jexc != 0) then exit end if
@@ -194,7 +194,7 @@ function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(atom this, atom p_
           if (jexc != 0) then exit end if
         end if
       end if
-      l_dx = jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
+      l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then exit end if

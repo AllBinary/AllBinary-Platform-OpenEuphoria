@@ -63,15 +63,15 @@ function WaypointEventHandlerFactory__s_getInstance_1__pO(atom p_groupInterface)
   return 0
 end function
 function WaypointEventHandlerFactory__s_removeAll_0()
-  atom l_index = 0, jfirst_N67895 = 0
+  atom l_index = 0, jfirst_N69105 = 0
   jv = WaypointEventHandlerFactory__clinit()
   l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
-  jfirst_N67895 = 1
+  jfirst_N69105 = 1
   while 1 do
-    if (not jfirst_N67895) then
+    if (not jfirst_N69105) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N67895 = 0
+    jfirst_N69105 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
     if (jexc != 0) then exit end if

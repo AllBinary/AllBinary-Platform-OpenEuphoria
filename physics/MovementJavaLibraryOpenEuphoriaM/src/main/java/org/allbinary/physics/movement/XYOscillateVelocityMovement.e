@@ -38,7 +38,7 @@ end function
 function XYOscillateVelocityMovement__m_process_1__pO(atom this, atom p_layer)
   atom l_layer = 0
   l_layer = p_layer
-  jv = BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+  jv = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
   if (jexc != 0) then return 0 end if
   if ((XYOscillateVelocityMovement__uget_oscillate(this) < XYOscillateVelocityMovement__uget_oscillateMin(this)) != 0) then
     jv = XYOscillateVelocityMovement__uset_oscillatePositive(this, 1)

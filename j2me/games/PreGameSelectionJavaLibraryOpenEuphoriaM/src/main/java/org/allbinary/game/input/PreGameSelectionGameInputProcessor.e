@@ -67,7 +67,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(atom this, atom p_l
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
-    l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+    l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
     if (jexc != 0) then exit end if
     jt_0 = ((l_key = Canvas__sget_LEFT()) != 0)
     if not jt_0 then
@@ -101,7 +101,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(atom this, atom p_l
           if (((jm_isRunning_0(PreGameSelectionGameInputProcessor__uget_abRunnable(this)) != 0) = 0) != 0) then
             jv = jm_setRunning_1__hZ(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1)
             if (jexc != 0) then exit end if
-            jv = jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
+            jv = jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
             if (jexc != 0) then exit end if
           end if
           exit
@@ -143,14 +143,14 @@ function PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(atom this)
   return 0
   return 0
 end function
--- jclass PreGameSelectionRunnable extends Processor
+-- jclass PreGameSelectionRunnable extends ABRunnable
 -- jfield PreGameSelectionRunnable jouter inputProcessor
 -- jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 -- jglobal PreGameSelectionRunnable__sinit 0
 function PreGameSelectionRunnable__clinit()
   if (PreGameSelectionRunnable__sinit != 0) then return 0 end if
   PreGameSelectionRunnable__sinit = 1
-  jv = Processor__clinit()
+  jv = ABRunnable__clinit()
   return 0
   return 0
 end function
@@ -158,35 +158,36 @@ function PreGameSelectionRunnable__initFields(atom this)
   return 0
   return 0
 end function
-function PreGameSelectionGameInputProcessor__init_1(atom this, atom p_inputProcessor)
+function PreGameSelectionRunnable__init_2(atom this, atom p_jouter, atom p_inputProcessor)
   atom l_inputProcessor = 0
+  jv = PreGameSelectionRunnable__uset_jouter(this, p_jouter)
   l_inputProcessor = p_inputProcessor
-  jv = Processor__init_0(this)
+  jv = ABRunnable__init_0(this)
   if (jexc != 0) then return 0 end if
-  jv = PreGameSelectionGameInputProcessor__initFields(this)
-  jv = PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor)
+  jv = PreGameSelectionRunnable__initFields(this)
+  jv = PreGameSelectionRunnable__uset_inputProcessor(this, l_inputProcessor)
   return 0
   return 0
 end function
-function PreGameSelectionGameInputProcessor__new_1(atom p_inputProcessor)
+function PreGameSelectionRunnable__new_2(atom p_jouter, atom p_inputProcessor)
   atom this = 0
-  jv = PreGameSelectionGameInputProcessor__clinit()
-  this = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-  jv = PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor)
+  jv = PreGameSelectionRunnable__clinit()
+  this = jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+  jv = PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor)
   if (jexc != 0) then return 0 end if
   return this
   return 0
 end function
-function PreGameSelectionGameInputProcessor__m_run_0(atom this)
+function PreGameSelectionRunnable__m_run_0(atom this)
   atom jt_0 = 0, l_e = 0, l_logUtil = 0, l_commonStrings = 0
   while 1 do
     jv = jm_setRunning_1__hZ(this, 1)
     if (jexc != 0) then exit end if
     jv = jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
     if (jexc != 0) then exit end if
-    jv = jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+    jv = jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)))
     if (jexc != 0) then exit end if
-    jv = jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+    jv = jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)))
     if (jexc != 0) then exit end if
     jv = jm_setRunning_1__hZ(this, 0)
     if (jexc != 0) then exit end if

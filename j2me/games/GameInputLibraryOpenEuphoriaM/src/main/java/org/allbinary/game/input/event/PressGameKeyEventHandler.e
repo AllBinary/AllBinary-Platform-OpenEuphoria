@@ -53,8 +53,8 @@ end function
 function PressGameKeyEventHandler__m_addListener_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  if (((jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)
+  if (((jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -71,9 +71,9 @@ end function
 function PressGameKeyEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -90,7 +90,7 @@ function PressGameKeyEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObje
     while 1 do
       l_playerGameInput = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+      jv = jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -107,7 +107,7 @@ function PressGameKeyEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObje
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -117,7 +117,7 @@ function PressGameKeyEventHandler__m_process_2__pOO(atom this, atom p_eventObjec
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_pressGameKeyEventListenerInterface = l_eventListenerInterface
-  jv = jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject)
+  jv = jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

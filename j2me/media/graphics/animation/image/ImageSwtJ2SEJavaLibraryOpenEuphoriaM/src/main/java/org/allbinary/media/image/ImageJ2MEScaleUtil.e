@@ -48,16 +48,16 @@ function ImageJ2MEScaleUtil__new_0()
   return 0
 end function
 function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(atom this, atom p_images, atom p_width, atom p_height)
-  atom l_images = 0, l_width = 0, l_height = 0, l_scaledImages = 0, l_index = 0, jfirst_N71406 = 0
+  atom l_images = 0, l_width = 0, l_height = 0, l_scaledImages = 0, l_index = 0, jfirst_N71433 = 0
   l_images = p_images
   l_width = p_width
   l_height = p_height
   l_scaledImages = jr_newArray(jr_alen(l_images))
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(l_images)
-  jfirst_N71406 = 1
+  jfirst_N71433 = 1
   while 1 do
-    jfirst_N71406 = 0
+    jfirst_N71433 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
@@ -73,7 +73,7 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(atom this, atom p_image, atom p_wid
   l_image = p_image
   l_width = p_width
   l_height = p_height
-  l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
+  l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
   if (jexc != 0) then return 0 end if
   return l_scaledImage
   return 0

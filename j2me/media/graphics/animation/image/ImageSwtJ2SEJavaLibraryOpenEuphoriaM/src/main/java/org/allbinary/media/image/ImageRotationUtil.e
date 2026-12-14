@@ -60,7 +60,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(atom this, atom p_originalImag
   l_originalImage2 = l_originalImage
   if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
     if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
       if (jexc != 0) then return 0 end if
       jv = jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle)
       return 0
@@ -79,7 +79,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(atom this, atom p_originalImag
     if (jexc != 0) then return 0 end if
     l_gc = jm_getGc_0(l_swtImage)
     if (jexc != 0) then return 0 end if
-    jv = jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+    jv = jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
     if (jexc != 0) then return 0 end if
   else
     jv = PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jls_ddcfda2332d8a898), jm_toString_0(l_image)), this, jr_str(jls_66edec620f5e3246))

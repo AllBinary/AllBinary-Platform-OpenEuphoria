@@ -53,7 +53,7 @@ function BasicRandomAI__new_4(atom p_ownerLayerInterface, atom p_gameInput, atom
   return 0
 end function
 function BasicRandomAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_repeat = 0, l_repeatLikelyhoodIntegerArray = 0, jt_0 = 0, l_likelyhoodIntegerArray = 0, l_size = 0, l_likelyhoodIntegerKeyArray = 0, l_index = 0, jfirst_N78216 = 0, l_key = 0, jt_1 = 0, jt_2 = 0
+  atom l_allBinaryLayerManager = 0, l_repeat = 0, l_repeatLikelyhoodIntegerArray = 0, jt_0 = 0, l_likelyhoodIntegerArray = 0, l_size = 0, l_likelyhoodIntegerKeyArray = 0, l_index = 0, jfirst_N78309 = 0, l_key = 0, jt_1 = 0, jt_2 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   if (jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
     jv = BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))))
@@ -76,12 +76,12 @@ function BasicRandomAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManage
       l_size = jr_alen(BasicRandomAI__uget_keyArray(this))
       l_likelyhoodIntegerKeyArray = 0
       l_index = 0
-      jfirst_N78216 = 1
+      jfirst_N78309 = 1
       while 1 do
-        if (not jfirst_N78216) then
+        if (not jfirst_N78309) then
           l_index = ji((l_index + 1))
         end if
-        jfirst_N78216 = 0
+        jfirst_N78309 = 0
         if (not ((l_index < l_size) != 0)) then exit end if
         l_key = jr_aget(BasicRandomAI__uget_keyArray(this), l_index)
         if (jexc != 0) then exit end if

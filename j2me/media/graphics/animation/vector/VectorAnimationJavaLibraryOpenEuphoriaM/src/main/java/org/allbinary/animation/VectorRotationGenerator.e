@@ -96,7 +96,7 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(atom this, atom p
       l_index = ji((l_index + l_angleIncrement))
     end while
     if (jexc != 0) then exit end if
-    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
     if (jexc != 0) then exit end if
     return l_newPoints
     exit
@@ -130,7 +130,7 @@ function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(atom this, atom p_wi
   if (jexc != 0) then return 0 end if
   jv = jm_translate_2__hII(l_graphicsPipe, ji((0 - jishr(l_width, 1))), ji((0 - jishr(l_height, 1))))
   if (jexc != 0) then return 0 end if
-  jv = jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+  jv = jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle)
   if (jexc != 0) then return 0 end if
   jv = jm_translate_2__hII(l_graphicsPipe, jishr(l_width, 1), jishr(l_height, 1))
   if (jexc != 0) then return 0 end if

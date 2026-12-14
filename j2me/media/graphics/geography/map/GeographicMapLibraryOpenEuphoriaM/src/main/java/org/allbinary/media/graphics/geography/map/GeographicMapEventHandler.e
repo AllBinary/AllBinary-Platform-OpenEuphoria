@@ -53,8 +53,8 @@ end function
 function GeographicMapEventHandler__m_addListener_1__pO(atom this, atom p_gameLayer)
   atom l_gameLayer = 0
   l_gameLayer = p_gameLayer
-  if (((jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+  if (((jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -71,19 +71,19 @@ end function
 function GeographicMapEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function GeographicMapEventHandler__m_fireEvent_0(atom this)
-  atom l_index = 0, jfirst_N69961 = 0, l_gameLayer = 0, jt_0 = 0, l_e = 0
+  atom l_index = 0, jfirst_N69976 = 0, l_gameLayer = 0, jt_0 = 0, l_e = 0
   l_index = jm_size_0(GeographicMapEventHandler__uget_list(this))
-  jfirst_N69961 = 1
+  jfirst_N69976 = 1
   while 1 do
-    jfirst_N69961 = 0
+    jfirst_N69976 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     while 1 do

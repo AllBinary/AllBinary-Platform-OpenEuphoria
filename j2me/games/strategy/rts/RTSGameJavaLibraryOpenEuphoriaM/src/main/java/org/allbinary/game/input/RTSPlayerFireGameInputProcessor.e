@@ -34,7 +34,7 @@ function RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(atom this, atom 
   atom l_allbinaryLayerManager = 0, l_gameKeyEvent = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
+  jv = jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

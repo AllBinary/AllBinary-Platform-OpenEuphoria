@@ -56,7 +56,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(atom this, atom p_abeClientI
     l_features = Features__s_getInstance_0()
     if (jexc != 0) then return 0 end if
     if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)) != 0) then
-      jv = jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+      jv = jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
       if (jexc != 0) then return 0 end if
     else
       if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory)) != 0) then

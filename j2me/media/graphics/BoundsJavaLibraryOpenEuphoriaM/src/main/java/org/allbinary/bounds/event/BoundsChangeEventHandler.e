@@ -52,7 +52,7 @@ function BoundsChangeEventHandler__m_process_2__pOO(atom this, atom p_eventObjec
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_boundsChangeEventListener = l_eventListenerInterface
-  jv = jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject)
+  jv = jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

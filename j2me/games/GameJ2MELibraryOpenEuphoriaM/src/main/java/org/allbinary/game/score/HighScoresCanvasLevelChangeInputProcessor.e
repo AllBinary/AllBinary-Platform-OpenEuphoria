@@ -66,22 +66,22 @@ function HighScoresCanvasLevelChangeInputProcessor__m_close_0(atom this)
   return 0
 end function
 function HighScoresCanvasLevelChangeInputProcessor__m_update_0(atom this)
-  atom l_list = 0, l_size = 0, l_index = 0, jfirst_N79925 = 0, l_anyType = 0, l_key = 0
+  atom l_list = 0, l_size = 0, l_index = 0, jfirst_N80030 = 0, l_anyType = 0, l_key = 0
   l_list = jm_getGameKeyEventList_0(this)
   if (jexc != 0) then return 0 end if
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N79925 = 1
+  jfirst_N80030 = 1
   while 1 do
-    if (not jfirst_N79925) then
+    if (not jfirst_N80030) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N79925 = 0
+    jfirst_N80030 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+    l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
     if (jexc != 0) then exit end if
     if ((l_key = Canvas__sget_RIGHT()) != 0) then
       jv = jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
@@ -104,7 +104,7 @@ end function
 function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_width = 0, l_topScoresWidth = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_width = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this))
   if (jexc != 0) then return 0 end if

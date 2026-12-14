@@ -35,7 +35,7 @@ end function
 function GameCanvasNonBotPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)
+  jv = jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

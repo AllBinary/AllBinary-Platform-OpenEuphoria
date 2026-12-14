@@ -39,9 +39,9 @@ end function
 function PlayerGameInput__m_onPressGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_add_1__hO(this, l_gameKeyEvent)
+  jv = jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
-  jv = jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+  jv = jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -49,7 +49,7 @@ end function
 function PlayerGameInput__m_onDownGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_add_1__hO(this, l_gameKeyEvent)
+  jv = jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -57,9 +57,9 @@ end function
 function PlayerGameInput__m_onDownKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_add_1__hO(this, l_gameKeyEvent)
+  jv = jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
-  jv = jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+  jv = jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -75,7 +75,7 @@ end function
 function PlayerGameInput__m_onUpGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+  jv = jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -15,7 +15,7 @@ end function
 function AbFileLocalInputStream__init_1(atom this, atom p_file)
   atom l_file = 0
   l_file = p_file
-  jv = AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+  jv = AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
   if (jexc != 0) then return 0 end if
   jv = AbFileLocalInputStream__initFields(this)
   return 0

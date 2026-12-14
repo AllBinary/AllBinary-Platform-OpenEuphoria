@@ -63,7 +63,7 @@ end function
 function SimpleTextPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_width = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_width = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this)))
   if (jexc != 0) then return 0 end if

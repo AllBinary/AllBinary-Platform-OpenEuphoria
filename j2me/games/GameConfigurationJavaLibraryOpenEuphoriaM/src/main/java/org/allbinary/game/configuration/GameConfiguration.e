@@ -49,13 +49,13 @@ function GameConfiguration__init_4(atom this, atom p_name, atom p_defaultValue, 
   jv = GameConfiguration__initFields(this)
   jv = jm_setName_1__hS(this, l_name)
   if (jexc != 0) then return 0 end if
-  jv = jm_setDefaultValue_1__hO(this, l_defaultValue)
+  jv = jm_setDefaultValue_1__hO__xInteger(this, l_defaultValue)
   if (jexc != 0) then return 0 end if
   jv = GameConfiguration__uset_value(this, jm_getDefaultValue_0(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_setMinValue_1__hO(this, l_minValue)
+  jv = jm_setMinValue_1__hO__xInteger(this, l_minValue)
   if (jexc != 0) then return 0 end if
-  jv = jm_setMaxValue_1__hO(this, l_maxValue)
+  jv = jm_setMaxValue_1__hO__xInteger(this, l_maxValue)
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hSO(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this)
   if (jexc != 0) then return 0 end if
@@ -77,7 +77,7 @@ function GameConfiguration__m_setValue_1__pO(atom this, atom p_value)
   if ((GameConfiguration__uget_value(this) != l_value) != 0) then
     l_oldValue = GameConfiguration__uget_value(this)
     jv = GameConfiguration__uset_value(this, l_value)
-    jv = jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jls_2f1c2c7ffcbfc80a)), jm_intValue_0(l_oldValue)), jr_str(jls_3501c7e67e015090)), jm_intValue_0(GameConfiguration__uget_value(this))))))
+    jv = jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jls_2f1c2c7ffcbfc80a)), jm_intValue_0(l_oldValue)), jr_str(jls_3501c7e67e015090)), jm_intValue_0(GameConfiguration__uget_value(this))))))
     if (jexc != 0) then return 0 end if
   end if
   return 0

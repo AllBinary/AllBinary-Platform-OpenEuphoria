@@ -137,17 +137,17 @@ function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(atom this, atom p_gr
   return 0
 end function
 function ImageArrayBaseRotationAnimation__m_close_0(atom this)
-  atom l_disposalUtil = 0, l_size2 = 0, l_index = 0, jfirst_N75155 = 0, l_size = 0, jfirst_N75324 = 0
+  atom l_disposalUtil = 0, l_size2 = 0, l_index = 0, jfirst_N75182 = 0, l_size = 0, jfirst_N75351 = 0
   l_disposalUtil = DisposalUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
   l_index = 0
-  jfirst_N75155 = 1
+  jfirst_N75182 = 1
   while 1 do
-    if (not jfirst_N75155) then
+    if (not jfirst_N75182) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75155 = 0
+    jfirst_N75182 = 0
     if (not ((l_index < l_size2) != 0)) then exit end if
     jv = jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index))
     if (jexc != 0) then exit end if
@@ -155,12 +155,12 @@ function ImageArrayBaseRotationAnimation__m_close_0(atom this)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
   l_index = 0
-  jfirst_N75324 = 1
+  jfirst_N75351 = 1
   while 1 do
-    if (not jfirst_N75324) then
+    if (not jfirst_N75351) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75324 = 0
+    jfirst_N75351 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index))
     if (jexc != 0) then exit end if
@@ -172,17 +172,17 @@ function ImageArrayBaseRotationAnimation__m_close_0(atom this)
   return 0
 end function
 function ImageArrayBaseRotationAnimation__m_finalize_0(atom this)
-  atom l_disposalUtil = 0, l_size2 = 0, l_index = 0, jfirst_N75613 = 0, l_size = 0, jfirst_N75782 = 0
+  atom l_disposalUtil = 0, l_size2 = 0, l_index = 0, jfirst_N75640 = 0, l_size = 0, jfirst_N75809 = 0
   l_disposalUtil = DisposalUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
   l_index = 0
-  jfirst_N75613 = 1
+  jfirst_N75640 = 1
   while 1 do
-    if (not jfirst_N75613) then
+    if (not jfirst_N75640) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75613 = 0
+    jfirst_N75640 = 0
     if (not ((l_index < l_size2) != 0)) then exit end if
     jv = jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index))
     if (jexc != 0) then exit end if
@@ -190,12 +190,12 @@ function ImageArrayBaseRotationAnimation__m_finalize_0(atom this)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
   l_index = 0
-  jfirst_N75782 = 1
+  jfirst_N75809 = 1
   while 1 do
-    if (not jfirst_N75782) then
+    if (not jfirst_N75809) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75782 = 0
+    jfirst_N75809 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index))
     if (jexc != 0) then exit end if

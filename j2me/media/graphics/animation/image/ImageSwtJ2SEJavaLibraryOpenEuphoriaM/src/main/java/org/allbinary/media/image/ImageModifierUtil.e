@@ -61,7 +61,7 @@ function ImageModifierUtil__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
 end function
 function ImageModifierUtil__m_setColor_4__pOOIO(atom this, atom p_unusedOriginalImage, atom p_image, atom p_imageIndex, atom p_basicColor)
   atom l_unusedOriginalImage = 0, l_image = 0, l_imageIndex = 0, l_basicColor = 0, l_newBufferedImage = 0, l_swtImage = 0, l_r = 0, l_g = 0, l_b = 0, l_width = 0, l_height = 0, l_imageData = 0, l_rx = 0, l_gx = 0, l_bx = 0, l_index3 = 0
-  atom l_index = 0, jfirst_N74799 = 0, l_index2 = 0, jfirst_N74807 = 0
+  atom l_index = 0, jfirst_N75051 = 0, l_index2 = 0, jfirst_N75059 = 0
   l_unusedOriginalImage = p_unusedOriginalImage
   l_image = p_image
   l_imageIndex = p_imageIndex
@@ -91,20 +91,20 @@ function ImageModifierUtil__m_setColor_4__pOOIO(atom this, atom p_unusedOriginal
     l_bx = 0
     l_index3 = 0
     l_index = 0
-    jfirst_N74799 = 1
+    jfirst_N75051 = 1
     while 1 do
-      if (not jfirst_N74799) then
+      if (not jfirst_N75051) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N74799 = 0
+      jfirst_N75051 = 0
       if (not ((l_index < l_width) != 0)) then exit end if
       l_index2 = 0
-      jfirst_N74807 = 1
+      jfirst_N75059 = 1
       while 1 do
-        if (not jfirst_N74807) then
+        if (not jfirst_N75059) then
           l_index2 = ji((l_index2 + 1))
         end if
-        jfirst_N74807 = 0
+        jfirst_N75059 = 0
         if (not ((l_index2 < l_height) != 0)) then exit end if
         l_index3 = ji((ji((l_index2 * jgetf_bytesPerLine(l_imageData))) + ji((l_index * 4))))
         l_rx = jishl(jr_and(jr_aget(jgetf_data(l_imageData), l_index3), 255), 16)
@@ -131,14 +131,14 @@ function ImageModifierUtil__m_setColor_4__pOOIO(atom this, atom p_unusedOriginal
 end function
 function ImageModifierUtil__m_changeColor_4__pOOIO(atom this, atom p_unusedOriginalImage, atom p_image, atom p_imageIndex, atom p_basicColor)
   atom l_unusedOriginalImage = 0, l_image = 0, l_imageIndex = 0, l_basicColor = 0, l_openGLESImage = 0, l_newBufferedImage = 0, l_swtImage = 0, l_MAX = 0, l_r = 0, l_g = 0, l_b = 0, l_rx = 0, l_gx = 0, l_bx = 0, l_imageData = 0, l_size = 0
-  atom l_index = 0, jfirst_N76794 = 0
+  atom l_index = 0, jfirst_N77046 = 0
   l_unusedOriginalImage = p_unusedOriginalImage
   l_image = p_image
   l_imageIndex = p_imageIndex
   l_basicColor = p_basicColor
   if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
     if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
       if (jexc != 0) then return 0 end if
       jv = jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0())
       if (jexc != 0) then return 0 end if
@@ -173,12 +173,12 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(atom this, atom p_unusedOrigi
   if ((jgetf_depth(l_imageData) = 24) != 0) then
     l_size = jr_alen(jgetf_data(l_imageData))
     l_index = 0
-    jfirst_N76794 = 1
+    jfirst_N77046 = 1
     while 1 do
-      if (not jfirst_N76794) then
+      if (not jfirst_N77046) then
         l_index = ji((l_index + 4))
       end if
-      jfirst_N76794 = 0
+      jfirst_N77046 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_rx = jishl(jr_and(jr_aget(jgetf_data(l_imageData), l_index), 255), 16)
       if (jexc != 0) then exit end if
@@ -209,7 +209,7 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(atom this, atom p_unusedOriginal
   l_alphaInt = p_alphaInt
   if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
     if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
       if (jexc != 0) then return 0 end if
       jv = jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0())
       if (jexc != 0) then return 0 end if
@@ -217,7 +217,7 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(atom this, atom p_unusedOriginal
       return 0
     end if
   end if
-  jv = jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt)
+  jv = jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -243,7 +243,7 @@ function ImageModifierUtil__m_setAlphaSWT_2__pOI(atom this, atom p_image, atom p
   return 0
 end function
 function ImageModifierUtil__m_getImageArray_1__pA(atom this, atom p_originalImageArray)
-  atom l_originalImageArray = 0, l_newImageArray = 0, l_size = 0, l_originalImage = 0, l_index = 0, jfirst_N78557 = 0, l_image = 0, jt_0 = 0, l_e = 0, l_commonStrings = 0
+  atom l_originalImageArray = 0, l_newImageArray = 0, l_size = 0, l_originalImage = 0, l_index = 0, jfirst_N78809 = 0, l_image = 0, jt_0 = 0, l_e = 0, l_commonStrings = 0
   l_originalImageArray = p_originalImageArray
   while 1 do
     l_newImageArray = jr_newArray(jr_alen(l_originalImageArray))
@@ -251,16 +251,16 @@ function ImageModifierUtil__m_getImageArray_1__pA(atom this, atom p_originalImag
     l_size = jr_alen(l_newImageArray)
     l_originalImage = 0
     l_index = 0
-    jfirst_N78557 = 1
+    jfirst_N78809 = 1
     while 1 do
-      if (not jfirst_N78557) then
+      if (not jfirst_N78809) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N78557 = 0
+      jfirst_N78809 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_originalImage = jr_aget(l_originalImageArray, l_index)
       if (jexc != 0) then exit end if
-      l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
+      l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
       if (jexc != 0) then exit end if
       jv = jr_aset(l_newImageArray, l_index, l_image)
       if (jexc != 0) then exit end if

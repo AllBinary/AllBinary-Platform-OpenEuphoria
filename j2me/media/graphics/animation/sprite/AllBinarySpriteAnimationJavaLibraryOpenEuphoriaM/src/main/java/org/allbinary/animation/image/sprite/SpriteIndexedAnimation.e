@@ -51,15 +51,15 @@ function SpriteIndexedAnimation__m_getAnimationSize_0(atom this)
   return 0
 end function
 function SpriteIndexedAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
-  atom l_basicColor = 0, l_index = 0, jfirst_N73762 = 0
+  atom l_basicColor = 0, l_index = 0, jfirst_N73789 = 0
   l_basicColor = p_basicColor
   l_index = 0
-  jfirst_N73762 = 1
+  jfirst_N73789 = 1
   while 1 do
-    if (not jfirst_N73762) then
+    if (not jfirst_N73789) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N73762 = 0
+    jfirst_N73789 = 0
     if (not ((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))) != 0)) then exit end if
     if ((l_basicColor = jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index)) != 0) then
       jv = jm_setFrame_1__hI(this, l_index)
@@ -90,7 +90,7 @@ function SpriteIndexedAnimation__m_paintFrame_4__pOIII(atom this, atom p_graphic
   if (jexc != 0) then return 0 end if
   jv = jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -102,7 +102,7 @@ function SpriteIndexedAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, a
   l_y = p_y
   jv = jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -110,7 +110,7 @@ end function
 function SpriteIndexedAnimation__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

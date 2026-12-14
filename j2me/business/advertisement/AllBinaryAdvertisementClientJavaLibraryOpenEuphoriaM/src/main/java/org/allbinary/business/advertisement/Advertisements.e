@@ -37,8 +37,8 @@ end function
 function Advertisements__m_addPage_1__pO(atom this, atom p_advertisementProcessorInterface)
   atom l_advertisementProcessorInterface = 0
   l_advertisementProcessorInterface = p_advertisementProcessorInterface
-  if (((jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
+  if (((jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -96,8 +96,8 @@ end function
 function Advertisements__m_addBanner_1__pO(atom this, atom p_advertisementProcessorInterface)
   atom l_advertisementProcessorInterface = 0
   l_advertisementProcessorInterface = p_advertisementProcessorInterface
-  if (((jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
+  if (((jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0

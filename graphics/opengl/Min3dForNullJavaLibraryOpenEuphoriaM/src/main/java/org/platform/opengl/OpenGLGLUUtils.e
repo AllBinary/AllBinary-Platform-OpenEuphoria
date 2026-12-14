@@ -55,7 +55,7 @@ function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(atom this, atom p_bmp, atom p_f
   return 0
   return 0
 end function
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(atom this, atom p_gl, atom p_glVersion, atom p_target, atom p_level, atom p_generateMipMap, atom p_openGLESImage, atom p_border, atom p_flip)
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(atom this, atom p_gl, atom p_glVersion, atom p_target, atom p_level, atom p_generateMipMap, atom p_openGLESImage, atom p_border, atom p_flip)
   atom l_gl = 0, l_glVersion = 0, l_target = 0, l_level = 0, l_generateMipMap = 0, l_openGLESImage = 0, l_border = 0, l_flip = 0
   l_gl = p_gl
   l_glVersion = p_glVersion
@@ -70,7 +70,7 @@ function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(atom this, atom p_gl, atom p_
   return 0
   return 0
 end function
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(atom this, atom p_gl, atom p_glVersion, atom p_target, atom p_level, atom p_generateMipMap, atom p_bitmap, atom p_border, atom p_flip)
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(atom this, atom p_gl, atom p_glVersion, atom p_target, atom p_level, atom p_generateMipMap, atom p_bitmap, atom p_border, atom p_flip)
   atom l_gl = 0, l_glVersion = 0, l_target = 0, l_level = 0, l_generateMipMap = 0, l_bitmap = 0, l_border = 0, l_flip = 0
   l_gl = p_gl
   l_glVersion = p_glVersion

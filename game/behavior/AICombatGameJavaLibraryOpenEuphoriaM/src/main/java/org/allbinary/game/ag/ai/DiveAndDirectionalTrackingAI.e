@@ -85,7 +85,7 @@ function DiveAndDirectionalTrackingAI__m_processAI_1__pO(atom this, atom p_allBi
     if (jexc != 0) then return 0 end if
   end if
   if (((DiveAndDirectionalTrackingAI__uget_diveP(this) != 0) = 0) != 0) then
-    jv = jm_target_1__hO(this, l_allBinaryLayerManager)
+    jv = jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if (jexc != 0) then return 0 end if
   else
     jv = jm_dive_0(this)
@@ -175,7 +175,7 @@ function DiveAndDirectionalTrackingAI__m_target_1__pO(atom this, atom p_allBinar
         jv = jm_horizontalTargeting_1__hI(this, l_y)
         if (jexc != 0) then return 0 end if
       else
-        jv = jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
+        jv = jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
         if (jexc != 0) then return 0 end if
       end if
     end if
@@ -351,7 +351,7 @@ end function
 function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(atom this, atom p_trackingEvent)
   atom l_trackingEvent = 0
   l_trackingEvent = p_trackingEvent
-  jv = jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
+  jv = jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

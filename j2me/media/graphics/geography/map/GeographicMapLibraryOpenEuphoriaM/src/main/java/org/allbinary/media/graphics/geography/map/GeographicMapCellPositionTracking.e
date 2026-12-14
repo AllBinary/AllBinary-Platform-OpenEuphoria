@@ -42,7 +42,7 @@ function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(atom 
   l_geographicMap = p_geographicMap
   l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
   if ((l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) != 0) then
-    jv = GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
+    jv = GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
     if (jexc != 0) then return 0 end if
   end if
   return GeographicMapCellPositionTracking__uget_currentCellType(this)

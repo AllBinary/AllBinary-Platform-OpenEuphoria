@@ -43,7 +43,7 @@ function EndLevelTouchButtonsBuilder__m_getList_0(atom this)
     if (jexc != 0) then exit end if
     jv = jm_addAllList_1__hU(l_list, jm_getList_0(UpgradeDowngradeTouchButtonsBuilder__new_0()))
     if (jexc != 0) then exit end if
-    jv = jm_addList_1__hO(this, l_list)
+    jv = jm_addList_1__hO__xBasicArrayList(this, l_list)
     if (jexc != 0) then exit end if
     return l_list
     exit

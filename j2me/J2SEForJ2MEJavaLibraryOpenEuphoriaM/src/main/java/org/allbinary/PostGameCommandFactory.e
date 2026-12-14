@@ -49,7 +49,7 @@ end function
 function PostGameCommandFactory__m_addCommands_1__pO(atom this, atom p_canvas)
   atom l_canvas = 0
   l_canvas = p_canvas
-  jv = jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+  jv = jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -186,7 +186,7 @@ function TitleAnimation__m_paintFrameXY_4__pOIII(atom this, atom p_graphics, ato
   l_y = p_y
   jv = jm_setFrame_1__hI(this, l_frame)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -219,7 +219,7 @@ function TitleAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_ax
       jv = jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index))
       if (jexc != 0) then exit end if
     end if
-    jv = jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

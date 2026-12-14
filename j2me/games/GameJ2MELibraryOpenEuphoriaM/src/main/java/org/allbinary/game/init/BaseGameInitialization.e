@@ -66,7 +66,7 @@ function BaseGameInitialization__m_initKeyMapping_2__pOI(atom this, atom p_abeCl
   l_abeClientInformation = p_abeClientInformation
   l_portion = p_portion
   if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0) then
-    jv = jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
+    jv = jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
     if (jexc != 0) then return 0 end if
     jv = jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jls_49b2129680e9e9bf))
     if (jexc != 0) then return 0 end if
@@ -100,7 +100,7 @@ function BaseGameInitialization__m_init_3__pOOI(atom this, atom p_abeClientInfor
     if (jexc != 0) then return 0 end if
     jv = jm_initKey_1__hI(this, jm_getPortion_0(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this))
+    jv = jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_getPortion_0(this))
     if (jexc != 0) then return 0 end if
     jv = jm_init_0(GameKeyEventFactory__s_getInstance_0())
     if (jexc != 0) then return 0 end if

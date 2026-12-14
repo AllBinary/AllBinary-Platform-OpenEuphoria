@@ -30,7 +30,7 @@ function GameNotificationEvent__init_5(atom this, atom p_anyType, atom p_string,
   jv = jm_setString_1__hS(this, l_string)
   if (jexc != 0) then return 0 end if
   jv = GameNotificationEvent__uset_seconds(this, l_seconds)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   jv = GameNotificationEvent__uset_removeable(this, l_permanent)
   return 0

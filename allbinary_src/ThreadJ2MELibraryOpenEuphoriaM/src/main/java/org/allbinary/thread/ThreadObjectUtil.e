@@ -69,7 +69,7 @@ function ThreadObjectUtil__m_waitObjectFor_2__pOL(atom this, atom p_anyType, ato
   atom l_anyType = 0, l_delay = 0
   l_anyType = p_anyType
   l_delay = p_delay
-  jv = jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay)
+  jv = jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

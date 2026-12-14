@@ -53,7 +53,7 @@ function FullScreenUtil__m_initOnRun_2__pOO(atom this, atom p_fullScreenInterfac
   jv = jm_waitOnNotify_1__hI(l_fullScreenInterface, 0)
   if (jexc != 0) then return 0 end if
   if ((l_commandListener != 0) != 0) then
-    jv = jm_init_1__hO(this, l_fullScreenInterface)
+    jv = jm_init_1__hO__xCanvas(this, l_fullScreenInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0

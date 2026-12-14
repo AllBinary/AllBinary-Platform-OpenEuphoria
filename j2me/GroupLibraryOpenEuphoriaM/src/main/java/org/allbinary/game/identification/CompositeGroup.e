@@ -61,7 +61,7 @@ function CompositeGroup__m_add_1__pO(atom this, atom p_groupInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings))
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface)
+  jv = jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -69,7 +69,7 @@ end function
 function CompositeGroup__m_isInGroup_1__pO(atom this, atom p_groupInterface)
   atom l_groupInterface = 0
   l_groupInterface = p_groupInterface
-  if (jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface) != 0) then
+  if (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) != 0) then
     return 1
   else
     return 0

@@ -53,7 +53,7 @@ function ScrollCurrentSelectionForm__m_init_2__pOO(atom this, atom p_rectangle, 
   atom l_rectangle = 0, l_formType = 0, l_formTypeFactory = 0
   l_rectangle = p_rectangle
   l_formType = p_formType
-  jv = ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+  jv = ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
   if (jexc != 0) then return 0 end if
   l_formTypeFactory = FormTypeFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -103,18 +103,18 @@ function ScrollCurrentSelectionForm__m_processTempHorizontalForm_0(atom this)
   return 0
 end function
 function ScrollCurrentSelectionForm__m_processHorizontalForm_0(atom this)
-  atom l_size = 0, l_totalWidth = 0, l_item = 0, l_index = 0, jfirst_N75084 = 0, l_maxTitleHeight = 0
+  atom l_size = 0, l_totalWidth = 0, l_item = 0, l_index = 0, jfirst_N75104 = 0, l_maxTitleHeight = 0
   l_size = jm_size_0(this)
   if (jexc != 0) then return 0 end if
   l_totalWidth = 0
   l_item = 0
   l_index = 0
-  jfirst_N75084 = 1
+  jfirst_N75104 = 1
   while 1 do
-    if (not jfirst_N75084) then
+    if (not jfirst_N75104) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75084 = 0
+    jfirst_N75104 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_item = jm_get_1__hI(this, l_index)
     if (jexc != 0) then exit end if
@@ -136,18 +136,18 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(atom this)
   return 0
 end function
 function ScrollCurrentSelectionForm__m_processVerticalForm_0(atom this)
-  atom l_totalHeight = 0, l_size = 0, l_item2 = 0, l_index = 0, jfirst_N75641 = 0, l_maxTitleHeight = 0
+  atom l_totalHeight = 0, l_size = 0, l_item2 = 0, l_index = 0, jfirst_N75661 = 0, l_maxTitleHeight = 0
   l_totalHeight = 0
   l_size = jm_size_0(this)
   if (jexc != 0) then return 0 end if
   l_item2 = 0
   l_index = 0
-  jfirst_N75641 = 1
+  jfirst_N75661 = 1
   while 1 do
-    if (not jfirst_N75641) then
+    if (not jfirst_N75661) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75641 = 0
+    jfirst_N75661 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_item2 = jm_get_1__hI(this, l_index)
     if (jexc != 0) then exit end if
@@ -182,7 +182,7 @@ function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(atom this
   l_item = p_item
   l_dx = p_dx
   l_dy = p_dy
-  return jm_getDiffX_1__hO(this, l_item)
+  return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
   return 0
   return 0
 end function
@@ -202,7 +202,7 @@ function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(atom this, atom
   l_item = p_item
   l_dx = p_dx
   l_dy = p_dy
-  return ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
+  return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
   return 0
   return 0
 end function
@@ -224,7 +224,7 @@ function ScrollCurrentSelectionForm__m_getDy_0(atom this)
   return 0
 end function
 function ScrollCurrentSelectionForm__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_delta = 0, l_deltaX = 0, l_deltaY = 0, l_size = 0, l_formTypeFactory = 0, l_item = 0, l_index = 0, jfirst_N77097 = 0, l_diffX = 0, jt_0 = 0, l_e = 0
+  atom l_graphics = 0, l_delta = 0, l_deltaX = 0, l_deltaY = 0, l_size = 0, l_formTypeFactory = 0, l_item = 0, l_index = 0, jfirst_N77117 = 0, l_diffX = 0, jt_0 = 0, l_e = 0
   l_graphics = p_graphics
   while 1 do
     jv = jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -240,26 +240,26 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(atom this, atom p_graphics)
     if (jexc != 0) then exit end if
     l_item = 0
     l_index = 0
-    jfirst_N77097 = 1
+    jfirst_N77117 = 1
     while 1 do
-      if (not jfirst_N77097) then
+      if (not jfirst_N77117) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N77097 = 0
+      jfirst_N77117 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_item = jm_get_1__hI(this, l_index)
       if (jexc != 0) then exit end if
-      l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+      l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
       if (jexc != 0) then exit end if
       if ((l_index = jm_getSelectedIndex_0(this)) != 0) then
-        l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+        l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
         if (jexc != 0) then exit end if
-        jv = jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+        jv = jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
         if (jexc != 0) then exit end if
       else
-        l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+        l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
         if (jexc != 0) then exit end if
-        jv = jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+        jv = jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
         if (jexc != 0) then exit end if
       end if
       if ((ScrollCurrentSelectionForm__uget_formType(this) = jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)) != 0) then

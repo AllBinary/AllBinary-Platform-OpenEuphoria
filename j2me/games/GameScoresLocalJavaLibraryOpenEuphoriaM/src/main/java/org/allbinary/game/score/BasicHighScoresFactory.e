@@ -51,7 +51,7 @@ function BasicHighScoresFactory__m_fetchHighScores_2__pOO(atom this, atom p_game
   l_highScoresResultsListener = p_highScoresResultsListener
   jv = jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str(jls_dc045e200ed0f236), this, BasicHighScoresFactory__uget_FETCH(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+  jv = jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -110,7 +110,7 @@ function BasicGeographicMapCellPositionFactory__m_visit_1__pO(atom this, atom p_
         if (not ((l_row < l_rows) != 0)) then exit end if
         l_cellPosition = jm_getAt_2__hII(this, l_column, l_row)
         if (jexc != 0) then exit end if
-        jv = jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+        jv = jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
         if (jexc != 0) then exit end if
       end while
       if (jexc != 0) then exit end if

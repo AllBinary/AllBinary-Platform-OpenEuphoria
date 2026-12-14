@@ -52,7 +52,7 @@ function GameMidletEventHandler__m_process_2__pOO(atom this, atom p_eventObject,
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_gameMidletEventListener = l_eventListenerInterface
-  jv = jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject)
+  jv = jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

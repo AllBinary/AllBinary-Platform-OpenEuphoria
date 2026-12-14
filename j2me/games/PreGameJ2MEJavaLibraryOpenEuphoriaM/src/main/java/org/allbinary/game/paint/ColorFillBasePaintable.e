@@ -21,7 +21,7 @@ function ColorFillBasePaintable__init_1(atom this, atom p_basicColor)
   jv = Paintable__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = ColorFillBasePaintable__initFields(this)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

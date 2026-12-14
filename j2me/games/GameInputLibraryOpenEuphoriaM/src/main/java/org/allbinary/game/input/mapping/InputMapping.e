@@ -70,30 +70,30 @@ function InputMapping__m_remove_2__pOO(atom this, atom p_input, atom p_mappedToI
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_00a00d4ea91014b6))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_3971a49ad1765d9d))
   if (jexc != 0) then return 0 end if
-  l_list = jm_getMappedInput_1__hO(this, l_input)
+  l_list = jm_getMappedInput_1__hO__xInput(this, l_input)
   if (jexc != 0) then return 0 end if
-  if (jm_contains_1__hO(l_list, l_mappedToInput) != 0) then
-    jv = jm_remove_1__hO(l_list, l_mappedToInput)
+  if (jm_contains_1__hO__xInput(l_list, l_mappedToInput) != 0) then
+    jv = jm_remove_1__hO__xInput(l_list, l_mappedToInput)
     if (jexc != 0) then return 0 end if
-    jv = jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+    jv = jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
     if (jexc != 0) then return 0 end if
     jv = jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_a01651f745d49c51))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_00a00d4ea91014b6))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
     if (jexc != 0) then return 0 end if
     jv = jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_3971a49ad1765d9d))
     if (jexc != 0) then return 0 end if
@@ -102,11 +102,11 @@ function InputMapping__m_remove_2__pOO(atom this, atom p_input, atom p_mappedToI
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_89cbe45bbe38a1af))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_00a00d4ea91014b6))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+    jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
     if (jexc != 0) then return 0 end if
     jv = jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_3971a49ad1765d9d))
     if (jexc != 0) then return 0 end if
@@ -126,12 +126,12 @@ function InputMapping__m_add_2__pOO(atom this, atom p_input, atom p_mappedToInpu
   atom l_input = 0, l_mappedToInput = 0, l_list = 0
   l_input = p_input
   l_mappedToInput = p_mappedToInput
-  l_list = jm_getMappedInput_1__hO(this, l_input)
+  l_list = jm_getMappedInput_1__hO__xInput(this, l_input)
   if (jexc != 0) then return 0 end if
-  if (((jm_contains_1__hO(l_list, l_mappedToInput) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(l_list, l_mappedToInput)
+  if (((jm_contains_1__hO__xInput(l_list, l_mappedToInput) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xInput(l_list, l_mappedToInput)
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+    jv = jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -140,19 +140,19 @@ end function
 function InputMapping__m_isMapped_1__pO(atom this, atom p_input)
   atom l_input = 0
   l_input = p_input
-  return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input)
+  return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
   return 0
   return 0
 end function
 function InputMapping__m_getMappedInput_1__pO(atom this, atom p_id)
   atom l_id = 0, l_mappingInputCanBeNullList = 0, l_list = 0
   l_id = p_id
-  l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id)
+  l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id)
   if (jexc != 0) then return 0 end if
   if ((l_mappingInputCanBeNullList = 0) != 0) then
     l_list = BasicArrayListD__new_0()
     if (jexc != 0) then return 0 end if
-    jv = jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list)
+    jv = jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list)
     if (jexc != 0) then return 0 end if
     return l_list
   end if

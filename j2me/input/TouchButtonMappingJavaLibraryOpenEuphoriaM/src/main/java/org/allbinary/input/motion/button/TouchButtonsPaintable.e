@@ -39,7 +39,7 @@ function TouchButtonsPaintable__new_1(atom p_basicColor)
   return 0
 end function
 function TouchButtonsPaintable__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_list = 0, l_touchButton = 0, l_index = 0, jfirst_N68955 = 0, jfirst_N69114 = 0
+  atom l_graphics = 0, l_list = 0, l_touchButton = 0, l_index = 0, jfirst_N68982 = 0, jfirst_N69141 = 0
   l_graphics = p_graphics
   l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
   if (jexc != 0) then return 0 end if
@@ -47,26 +47,26 @@ function TouchButtonsPaintable__m_paint_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   l_touchButton = 0
   l_index = jm_size_0(l_list)
-  jfirst_N68955 = 1
+  jfirst_N68982 = 1
   while 1 do
-    jfirst_N68955 = 0
+    jfirst_N68982 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_paint_1__hO(l_touchButton, l_graphics)
+    jv = jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
   l_index = jm_size_0(l_list)
-  jfirst_N69114 = 1
+  jfirst_N69141 = 1
   while 1 do
-    jfirst_N69114 = 0
+    jfirst_N69141 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_paintHint_1__hO(l_touchButton, l_graphics)
+    jv = jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

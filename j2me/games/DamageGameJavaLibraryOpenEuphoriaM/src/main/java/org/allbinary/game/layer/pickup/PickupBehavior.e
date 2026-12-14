@@ -109,18 +109,18 @@ function PickupBehavior__m_doPickupLayer_1__pO(atom this, atom p_pickupLayerInte
       jt_2 = ((l_pickedUpLayerType = jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory)) != 0)
     end if
     if (jt_2 != 0) then
-      jv = jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface)
+      jv = jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
       if (jexc != 0) then exit end if
     else
       if ((jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) = jgetf_PART(l_pickedUpLayerTypeFactory)) != 0) then
         l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
-        jv = jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+        jv = jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
         if (jexc != 0) then exit end if
       else
         if ((l_pickedUpLayerType = jgetf_NONE(l_pickedUpLayerTypeFactory)) != 0) then
         else
           l_pickupProcessorInterface = l_pickedUpLayerInterfaceFactoryInterface
-          jv = jm_doPickup_1__hO(this, l_pickupProcessorInterface)
+          jv = jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface)
           if (jexc != 0) then exit end if
         end if
       end if
@@ -150,7 +150,7 @@ function PickupBehavior__m_add_1__pO(atom this, atom p_countedPickedUpLayerInter
   l_countedPickedUpLayerInterfaceFactoryInterface = p_countedPickedUpLayerInterfaceFactoryInterface
   l_partIndex = ji((jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+  jv = jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -168,7 +168,7 @@ function PickupBehavior__m_addAt_2__pOI(atom this, atom p_countedPickedUpLayerIn
   return 0
 end function
 function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(atom this, atom p_pickedUpLayerTypeArray)
-  atom l_pickedUpLayerTypeArray = 0, l_collidableDestroyableDamageableLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_nextCountedLayerInterfaceFactory = 0, l_countedPickedUpLayerInterfaceFactory = 0, l_index = 0, jfirst_N74677 = 0, l_index2 = 0, jfirst_N74775 = 0
+  atom l_pickedUpLayerTypeArray = 0, l_collidableDestroyableDamageableLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_nextCountedLayerInterfaceFactory = 0, l_countedPickedUpLayerInterfaceFactory = 0, l_index = 0, jfirst_N74692 = 0, l_index2 = 0, jfirst_N74790 = 0
   l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray
   l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
   l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -177,21 +177,21 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(a
   l_nextCountedLayerInterfaceFactory = 0
   l_countedPickedUpLayerInterfaceFactory = 0
   l_index = PickupBehavior__uget_countedIndex(this)
-  jfirst_N74677 = 1
+  jfirst_N74692 = 1
   while 1 do
-    if (not jfirst_N74677) then
+    if (not jfirst_N74692) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N74677 = 0
+    jfirst_N74692 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
     if (jexc != 0) then exit end if
     l_countedPickedUpLayerInterfaceFactory = jm_getCountedPickedUpLayerInterfaceFactory_0(l_nextCountedLayerInterfaceFactory)
     if (jexc != 0) then exit end if
     l_index2 = jr_alen(l_pickedUpLayerTypeArray)
-    jfirst_N74775 = 1
+    jfirst_N74790 = 1
     while 1 do
-      jfirst_N74775 = 0
+      jfirst_N74790 = 0
       l_index2 = ji(l_index2 - 1)
       if (not ((l_index2 >= 0) != 0)) then exit end if
       if ((jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory) = jr_aget(l_pickedUpLayerTypeArray, l_index2)) != 0) then
@@ -206,7 +206,7 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(a
   return 0
 end function
 function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(atom this, atom p_slotIndex)
-  atom l_slotIndex = 0, l_currentSlot = 0, l_collidableDestroyableDamageableLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_nextCountedLayerInterfaceFactory = 0, l_index = 0, jfirst_N75310 = 0
+  atom l_slotIndex = 0, l_currentSlot = 0, l_collidableDestroyableDamageableLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_nextCountedLayerInterfaceFactory = 0, l_index = 0, jfirst_N75325 = 0
   l_slotIndex = p_slotIndex
   l_currentSlot = 0
   l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
@@ -215,12 +215,12 @@ function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(atom thi
   l_size = jr_alen(l_partInterfaceArray)
   l_nextCountedLayerInterfaceFactory = 0
   l_index = PickupBehavior__uget_countedIndex(this)
-  jfirst_N75310 = 1
+  jfirst_N75325 = 1
   while 1 do
-    if (not jfirst_N75310) then
+    if (not jfirst_N75325) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75310 = 0
+    jfirst_N75325 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
     if (jexc != 0) then exit end if

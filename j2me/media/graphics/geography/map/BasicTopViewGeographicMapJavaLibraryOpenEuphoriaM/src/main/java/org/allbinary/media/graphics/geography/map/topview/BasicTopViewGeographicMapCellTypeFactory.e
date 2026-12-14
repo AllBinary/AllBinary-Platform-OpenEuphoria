@@ -15,7 +15,7 @@ function BasicTopViewGeographicMapCellTypeFactory__initFields(atom this)
 end function
 function BasicTopViewGeographicMapCellTypeFactory__init_2(atom this, atom p_tileTypeToTileIdsMap, atom p_maxTileId)
   atom l_tileTypeToTileIdsMap = 0, l_maxTileId = 0, l_commonStrings = 0, l_basicTopViewGeographicMapStrings = 0, l_geographicMapCellTypeFactory = 0, l_geographicMapCellTypeArray = 0, l_type = 0, l_BLOCK_CELL_TYPE = 0, l_OFF_MAP_CELL_TYPE = 0, l_FLOOR_CELL_TYPE = 0, l_DOOR_CELL_TYPE = 0, l_STAIRS_UP_CELL_TYPE = 0, l_STAIRS_DOWN_CELL_TYPE = 0, l_OTHER_CELL_TYPE = 0, l_keyArray = 0, l_size = 0
-  atom l_idsWithTypeList = 0, l_key = 0, l_basicPlatormGeographicMapCellType = 0, l_index = 0, jfirst_N69310 = 0
+  atom l_idsWithTypeList = 0, l_key = 0, l_basicPlatormGeographicMapCellType = 0, l_index = 0, jfirst_N69353 = 0
   l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap
   l_maxTileId = p_maxTileId
   jv = GeographicMapCellTypeFactory__init_0(this)
@@ -46,19 +46,19 @@ function BasicTopViewGeographicMapCellTypeFactory__init_2(atom this, atom p_tile
   l_STAIRS_UP_CELL_TYPE = l_BLOCK_CELL_TYPE
   l_STAIRS_DOWN_CELL_TYPE = l_BLOCK_CELL_TYPE
   l_OTHER_CELL_TYPE = l_BLOCK_CELL_TYPE
-  l_keyArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
+  l_keyArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_keyArray)
   l_idsWithTypeList = 0
   l_key = 0
   l_basicPlatormGeographicMapCellType = 0
   l_index = 0
-  jfirst_N69310 = 1
+  jfirst_N69353 = 1
   while 1 do
-    if (not jfirst_N69310) then
+    if (not jfirst_N69353) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69310 = 0
+    jfirst_N69353 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_key = jr_aget(l_keyArray, l_index)
     if (jexc != 0) then exit end if
@@ -156,7 +156,7 @@ end function
 function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(atom this, atom p_cellType)
   atom l_cellType = 0
   l_cellType = p_cellType
-  if (jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) != 0) then return 1 end if
+  if (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) != 0) then return 1 end if
   return 0
   return 0
   return 0

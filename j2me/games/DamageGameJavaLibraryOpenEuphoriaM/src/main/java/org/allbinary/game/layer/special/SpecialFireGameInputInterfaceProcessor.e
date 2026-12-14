@@ -34,7 +34,7 @@ function SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(atom this
   atom l_allbinaryLayerManager = 0, l_gameKeyEvent = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
+  jv = jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

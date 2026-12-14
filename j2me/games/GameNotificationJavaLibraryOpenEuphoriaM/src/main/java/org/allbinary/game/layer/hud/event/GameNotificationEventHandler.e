@@ -55,7 +55,7 @@ function GameNotificationEventHandler__m_removeAllListeners_0(atom this)
   jv = BasicEventHandler__m_removeAllListeners_0(this)
   if (jexc != 0) then return 0 end if
   if ((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) != 0) then
-    jv = jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+    jv = jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -73,7 +73,7 @@ function GameNotificationEventHandler__m_process_2__pOO(atom this, atom p_eventO
   l_eventListenerInterface = p_eventListenerInterface
   if (((GameNotificationEventHandler__uget_enabled(this) != 0) = 0) != 0) then return 0 end if
   l_gameNotificationListenerInterface = l_eventListenerInterface
-  jv = jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+  jv = jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

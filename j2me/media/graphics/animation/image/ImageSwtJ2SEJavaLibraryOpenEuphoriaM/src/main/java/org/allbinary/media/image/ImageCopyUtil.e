@@ -79,7 +79,7 @@ function ImageCopyUtil__m_createImageForRotation_1__pO(atom this, atom p_origina
     if (jexc != 0) then return 0 end if
     return l_image
   else
-    return jm_createImage_1__hO(this, l_originalImage)
+    return jm_createImage_1__hO__xImage(this, l_originalImage)
   end if
   return 0
   return 0
@@ -95,9 +95,9 @@ function ImageCopyUtil__m_createImage_1__pO(atom this, atom p_originalImage)
   l_originalImage2 = l_originalImage
   if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
     if ((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
       if (jexc != 0) then return 0 end if
-      l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+      l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
       if (jexc != 0) then return 0 end if
     end if
   end if
@@ -130,11 +130,11 @@ function ImageCopyUtil__m_createImageWH_4__pOIIZ(atom this, atom p_originalImage
     return l_originalImage
   end if
   if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
-    if (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage) != 0) then return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable) end if
+    if (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage) != 0) then return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable) end if
     if ((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
       if (jexc != 0) then return 0 end if
-      l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+      l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
       if (jexc != 0) then return 0 end if
     end if
   end if
@@ -146,7 +146,7 @@ function ImageCopyUtil__m_createImageWH_4__pOIIZ(atom this, atom p_originalImage
       if (jexc != 0) then return 0 end if
       l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
       if (jexc != 0) then return 0 end if
-      l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+      l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
       if (jexc != 0) then return 0 end if
     else
       l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
@@ -160,7 +160,7 @@ function ImageCopyUtil__m_createImageWH_4__pOIIZ(atom this, atom p_originalImage
       if ((((l_width > 0) != 0) and ((l_height > 0) != 0)) != 0) then
         l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
         if (jexc != 0) then return 0 end if
-        l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+        l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
         if (jexc != 0) then return 0 end if
       else
         jv = jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
@@ -196,7 +196,7 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
     l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
     if (jexc != 0) then return 0 end if
     if ((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) != 0) then
-      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+      l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
       if (jexc != 0) then return 0 end if
       l_openGLESImageProperties = jgetf_openGLESImageProperties(l_openGLESImage)
       l_openGLWidth = jm_getWidth_0(jgetf_openGLBitmap(l_openGLESImage))
@@ -213,7 +213,7 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
         jv = jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd(jr_ddiv(jf(4607182418800017408), jf(jd2f(jl2d(l_openGLWidth)))))))))))
         jv = jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd(jr_ddiv(jf(4607182418800017408), jf(jd2f(jl2d(l_openGLHeight)))))))))))
       end if
-      l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+      l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
       if (jexc != 0) then return 0 end if
     else
       l_image = l_originalImage
@@ -252,7 +252,7 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
           jv = jsetf_scaleY(l_openGLESImageProperties, 4607182418800017408)
         end if
       end if
-      l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+      l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
       if (jexc != 0) then return 0 end if
     end if
   else
@@ -263,7 +263,7 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
         if (jexc != 0) then return 0 end if
         l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
         if (jexc != 0) then return 0 end if
-        l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+        l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
         if (jexc != 0) then return 0 end if
       else
         l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
@@ -276,7 +276,7 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
         if (jexc != 0) then return 0 end if
         l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
         if (jexc != 0) then return 0 end if
-        l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+        l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
         if (jexc != 0) then return 0 end if
       else
         l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
@@ -291,8 +291,8 @@ function ImageCopyUtil__m_createImage2_4__pOIIZ(atom this, atom p_originalImage,
   return 0
 end function
 function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalImage, atom p_canvasScale, atom p_resize)
-  atom l_originalImage = 0, l_canvasScale = 0, l_resize = 0, l_newWidth = 0, l_newHeight = 0, l_image = 0, l_originalImageData = 0, l_mutableImage2 = 0, l_halfWidthDelta = 0, l_halfHeightDelta = 0, l_originalPixelArray = 0, l_newPixelArray = 0, l_width = 0, l_height = 0, l_i = 0, jfirst_N91548 = 0
-  atom l_index = 0, jfirst_N91698 = 0, l_index2 = 0, jfirst_N91706 = 0, l_originalImmutableImage = 0, jfirst_N90394 = 0, jfirst_N90544 = 0, jfirst_N90552 = 0
+  atom l_originalImage = 0, l_canvasScale = 0, l_resize = 0, l_newWidth = 0, l_newHeight = 0, l_image = 0, l_originalImageData = 0, l_mutableImage2 = 0, l_halfWidthDelta = 0, l_halfHeightDelta = 0, l_originalPixelArray = 0, l_newPixelArray = 0, l_width = 0, l_height = 0, l_i = 0, jfirst_N91888 = 0
+  atom l_index = 0, jfirst_N92038 = 0, l_index2 = 0, jfirst_N92046 = 0, l_originalImmutableImage = 0, jfirst_N90734 = 0, jfirst_N90884 = 0, jfirst_N90892 = 0
   l_originalImage = p_originalImage
   l_canvasScale = p_canvasScale
   l_resize = p_resize
@@ -313,7 +313,7 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
       l_newHeight = l_newWidth
     end if
   end if
-  l_image = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1)
+  l_image = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1)
   if (jexc != 0) then return 0 end if
   if (jm_isMutable_0(l_image) != 0) then
     l_originalImageData = jm_getImageData_0(jm_getImage_0(l_originalImage))
@@ -332,32 +332,32 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
     l_height = jm_getHeight_0(l_originalImage)
     if (jexc != 0) then return 0 end if
     l_i = 0
-    jfirst_N91548 = 1
+    jfirst_N91888 = 1
     while 1 do
-      if (not jfirst_N91548) then
+      if (not jfirst_N91888) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N91548 = 0
+      jfirst_N91888 = 0
       if (not ((l_i < l_height) != 0)) then exit end if
       jv = jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji((l_i * l_width)))
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
     l_index = l_halfWidthDelta
-    jfirst_N91698 = 1
+    jfirst_N92038 = 1
     while 1 do
-      if (not jfirst_N91698) then
+      if (not jfirst_N92038) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N91698 = 0
+      jfirst_N92038 = 0
       if (not ((l_index < l_width) != 0)) then exit end if
       l_index2 = l_halfHeightDelta
-      jfirst_N91706 = 1
+      jfirst_N92046 = 1
       while 1 do
-        if (not jfirst_N91706) then
+        if (not jfirst_N92046) then
           l_index2 = ji((l_index2 + 1))
         end if
-        jfirst_N91706 = 0
+        jfirst_N92046 = 0
         if (not ((l_index2 < l_height) != 0)) then exit end if
         jv = jr_aset(l_newPixelArray, ji((l_index + ji((l_index2 * l_width)))), jr_aget(l_originalPixelArray, ji((ji((l_index - l_halfWidthDelta)) + ji((ji((l_index2 - l_halfHeightDelta)) * l_width))))))
         if (jexc != 0) then exit end if
@@ -385,32 +385,32 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
     l_height = jm_getHeight_0(l_originalImage)
     if (jexc != 0) then return 0 end if
     l_i = 0
-    jfirst_N90394 = 1
+    jfirst_N90734 = 1
     while 1 do
-      if (not jfirst_N90394) then
+      if (not jfirst_N90734) then
         l_i = ji((l_i + 1))
       end if
-      jfirst_N90394 = 0
+      jfirst_N90734 = 0
       if (not ((l_i < l_height) != 0)) then exit end if
       jv = jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ji((l_i * l_width)))
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
     l_index = l_halfWidthDelta
-    jfirst_N90544 = 1
+    jfirst_N90884 = 1
     while 1 do
-      if (not jfirst_N90544) then
+      if (not jfirst_N90884) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N90544 = 0
+      jfirst_N90884 = 0
       if (not ((l_index < l_width) != 0)) then exit end if
       l_index2 = l_halfHeightDelta
-      jfirst_N90552 = 1
+      jfirst_N90892 = 1
       while 1 do
-        if (not jfirst_N90552) then
+        if (not jfirst_N90892) then
           l_index2 = ji((l_index2 + 1))
         end if
-        jfirst_N90552 = 0
+        jfirst_N90892 = 0
         if (not ((l_index2 < l_height) != 0)) then exit end if
         jv = jr_aset(l_newPixelArray, ji((l_index + ji((l_index2 * l_width)))), jr_aget(l_originalPixelArray, ji((ji((l_index - l_halfWidthDelta)) + ji((ji((l_index2 - l_halfHeightDelta)) * l_width))))))
         if (jexc != 0) then exit end if

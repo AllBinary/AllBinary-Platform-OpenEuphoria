@@ -50,7 +50,7 @@ function InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(atom this, atom p_all
   atom l_allBinaryGameCanvas = 0, l_displayChangeEvent = 0
   l_allBinaryGameCanvas = p_allBinaryGameCanvas
   l_displayChangeEvent = p_displayChangeEvent
-  jv = jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent)
+  jv = jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -58,7 +58,7 @@ end function
 function InGameMenuBehavior__m_initSpecialPaint_1__pO(atom this, atom p_allBinaryGameCanvas)
   atom l_allBinaryGameCanvas = 0
   l_allBinaryGameCanvas = p_allBinaryGameCanvas
-  jv = jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
+  jv = jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

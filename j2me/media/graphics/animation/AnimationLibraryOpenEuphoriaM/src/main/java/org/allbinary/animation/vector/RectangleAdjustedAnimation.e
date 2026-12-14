@@ -27,7 +27,7 @@ function RectangleAdjustedAnimation__init_5(atom this, atom p_width, atom p_heig
   jv = RectangleAdjustedAnimation__uset_height(this, l_height)
   jv = RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX)
   jv = RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -93,7 +93,7 @@ end function
 function RectangleAdjustedAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   atom l_basicColor = 0
   l_basicColor = p_basicColor
-  jv = Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

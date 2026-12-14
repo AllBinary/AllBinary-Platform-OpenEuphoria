@@ -49,7 +49,7 @@ function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(atom this, 
   atom l_list = 0, l_commandAction = 0
   l_list = p_list
   l_commandAction = p_commandAction
-  jv = jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+  jv = jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

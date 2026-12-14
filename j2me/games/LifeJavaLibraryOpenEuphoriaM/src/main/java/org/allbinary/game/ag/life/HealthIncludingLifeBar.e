@@ -64,7 +64,7 @@ end function
 function HealthIncludingLifeBar__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -72,7 +72,7 @@ end function
 function HealthIncludingLifeBar__m_paintThreed_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
+  jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -101,7 +101,7 @@ function GameConfigurationCentral__m_load_1__pO(atom this, atom p_abeClientInfor
     if (jexc != 0) then exit end if
     jv = jm_clear_0(l_keyValuePersistance)
     if (jexc != 0) then exit end if
-    jv = jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+    jv = jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
     if (jexc != 0) then exit end if
     l_list = jm_getIds_0(l_keyValuePersistance)
     if (jexc != 0) then exit end if
@@ -110,7 +110,7 @@ function GameConfigurationCentral__m_load_1__pO(atom this, atom p_abeClientInfor
       if (jexc != 0) then exit end if
       l_anyType = jm_getName_0(GameConfigurationCentral__uget_SCALE(this))
       if (jexc != 0) then exit end if
-      l_value = jm_get_1__hO(l_hashtable, l_anyType)
+      l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
       if (jexc != 0) then exit end if
       jv = jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
       if (jexc != 0) then exit end if

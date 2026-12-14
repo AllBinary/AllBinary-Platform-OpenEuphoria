@@ -93,7 +93,7 @@ function ImageArraySpecialAnimation__m_paintXY_3__pOII(atom this, atom p_graphic
   l_x = ji((jm_getLastHalfWidth_0(DisplayInfoSingleton__s_getInstance_0()) - jishr(jm_getWidth_0(jm_getImage_1__hI(this, jm_getIndex_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)))), 1)))
   if (jexc != 0) then return 0 end if
   l_y = 5
-  jv = ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

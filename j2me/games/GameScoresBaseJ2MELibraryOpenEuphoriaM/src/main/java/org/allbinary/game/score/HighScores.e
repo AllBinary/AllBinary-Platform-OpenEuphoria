@@ -65,7 +65,7 @@ end function
 function HighScores__m_addHighScore_1__pO(atom this, atom p_newHighScore)
   atom l_newHighScore = 0
   l_newHighScore = p_newHighScore
-  jv = jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+  jv = jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

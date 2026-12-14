@@ -48,18 +48,18 @@ function TopViewCharacterBehavior__m_terrainMove_4__pOAII(atom this, atom p_laye
   return 0
 end function
 function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(atom this, atom p_geographicMapInterfaceArray, atom p_geographicMapCellTypeArray)
-  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N70375 = 0
+  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N70390 = 0
   l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
   l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
   l_size = jr_alen(l_geographicMapInterfaceArray)
   l_basicTopViewGeographicMapCellTypeFactory = 0
   l_index = 0
-  jfirst_N70375 = 1
+  jfirst_N70390 = 1
   while 1 do
-    if (not jfirst_N70375) then
+    if (not jfirst_N70390) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70375 = 0
+    jfirst_N70390 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
     if (jexc != 0) then exit end if

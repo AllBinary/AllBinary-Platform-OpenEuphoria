@@ -27,7 +27,7 @@ function TerrainPatrolAI__init_3(atom this, atom p_hashtable, atom p_ownerLayerI
   jv = PacePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput)
   if (jexc != 0) then return 0 end if
   jv = TerrainPatrolAI__initFields(this)
-  jv = jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+  jv = jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
   if (jexc != 0) then return 0 end if
   jv = jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)))
   if (jexc != 0) then return 0 end if
@@ -52,18 +52,18 @@ function TerrainPatrolAI__m_update_0(atom this)
   return 0
 end function
 function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(atom this)
-  atom l_list = 0, l_size = 0, l_index = 0, jfirst_N71593 = 0, l_terrainEvent = 0, l_basicTerrainInfo = 0, l_angle = 0
+  atom l_list = 0, l_size = 0, l_index = 0, jfirst_N71651 = 0, l_terrainEvent = 0, l_basicTerrainInfo = 0, l_angle = 0
   l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this))
   if (jexc != 0) then return 0 end if
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N71593 = 1
+  jfirst_N71651 = 1
   while 1 do
-    if (not jfirst_N71593) then
+    if (not jfirst_N71651) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71593 = 0
+    jfirst_N71651 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_terrainEvent = jm_removeAt_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if

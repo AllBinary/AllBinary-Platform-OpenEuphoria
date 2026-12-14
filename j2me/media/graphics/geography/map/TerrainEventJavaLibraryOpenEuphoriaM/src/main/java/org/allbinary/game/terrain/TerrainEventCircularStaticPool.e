@@ -50,7 +50,7 @@ function TerrainEventCircularStaticPool__s_getInstance_0()
   return 0
 end function
 function TerrainEventCircularStaticPool__m_init_0(atom this)
-  jv = jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0())
+  jv = jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0())
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -60,7 +60,7 @@ function TerrainEventCircularStaticPool__m_getNext_1__pO(atom this, atom p_basic
   l_basicTerrainInfo = p_basicTerrainInfo
   l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo)
+  jv = jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
   if (jexc != 0) then return 0 end if
   return l_trackingEvent
   return 0

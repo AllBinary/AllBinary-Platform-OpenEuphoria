@@ -75,12 +75,12 @@ function RecordStoreHighScores__s_getInstance_6__pOOSSSO(atom p_abeClientInforma
   l_heading = p_heading
   l_columnTwoHeading = p_columnTwoHeading
   l_recordComparatorInterface = p_recordComparatorInterface
-  l_highScoresCanBeNull = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
+  l_highScoresCanBeNull = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
   if (jexc != 0) then return 0 end if
   if ((l_highScoresCanBeNull = 0) != 0) then
     l_highScores = RecordStoreHighScores__new_6(l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface)
     if (jexc != 0) then return 0 end if
-    jv = jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+    jv = jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
     if (jexc != 0) then return 0 end if
     return l_highScores
   end if
@@ -91,12 +91,12 @@ end function
 function RecordStoreHighScores__m_getRecordId_1__pO(atom this, atom p_abeClientInformation)
   atom l_abeClientInformation = 0
   l_abeClientInformation = p_abeClientInformation
-  return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
+  return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
   return 0
   return 0
 end function
 function RecordStoreHighScores__m_addHighScore_1__pO(atom this, atom p_newHighScore)
-  atom l_newHighScore = 0, l_recordStore = 0, l_highScoreBytes = 0, l_recordId = 0, jt_0 = 0, l_e = 0, jt_1 = 0, jt_2 = 0, jsave_N74206 = 0, jt_3 = 0
+  atom l_newHighScore = 0, l_recordStore = 0, l_highScoreBytes = 0, l_recordId = 0, jt_0 = 0, l_e = 0, jt_1 = 0, jt_2 = 0, jsave_N74249 = 0, jt_3 = 0
   l_newHighScore = p_newHighScore
   l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
   while 1 do
@@ -150,7 +150,7 @@ function RecordStoreHighScores__m_addHighScore_1__pO(atom this, atom p_newHighSc
       end if
     end if
   end if
-  jsave_N74206 = jexc
+  jsave_N74249 = jexc
   jexc = 0
   while 1 do
     if ((l_recordStore != 0) != 0) then
@@ -173,14 +173,14 @@ function RecordStoreHighScores__m_addHighScore_1__pO(atom this, atom p_newHighSc
   end if
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N74206
+    jexc = jsave_N74249
   end if
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function RecordStoreHighScores__m_removeLowestHighScore_0(atom this)
-  atom l_recordStore = 0, l_recordEnum = 0, l_scoreComparator = 0, l_bestHighScore = 0, l_recordAsBytes = 0, l_byteArrayInputStream = 0, l_inputStream = 0, l_id = 0, l_name = 0, l_nextScore = 0, l_nextCurrentHighScore = 0, jt_0 = 0, l_e = 0, jt_1 = 0, jsave_N75288 = 0, jt_2 = 0
+  atom l_recordStore = 0, l_recordEnum = 0, l_scoreComparator = 0, l_bestHighScore = 0, l_recordAsBytes = 0, l_byteArrayInputStream = 0, l_inputStream = 0, l_id = 0, l_name = 0, l_nextScore = 0, l_nextCurrentHighScore = 0, jt_0 = 0, l_e = 0, jt_1 = 0, jsave_N75331 = 0, jt_2 = 0
   l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
   while 1 do
     l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -196,7 +196,7 @@ function RecordStoreHighScores__m_removeLowestHighScore_0(atom this)
     while (jm_hasNextElement_0(l_recordEnum) != 0) do
       l_id = jm_nextRecordId_0(l_recordEnum)
       if (jexc != 0) then exit end if
-      l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+      l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
       if (jexc != 0) then exit end if
       if ((l_recordAsBytes != 0) != 0) then
         l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes)
@@ -244,7 +244,7 @@ function RecordStoreHighScores__m_removeLowestHighScore_0(atom this)
       if (jexc != 0) then return 0 end if
     end if
   end if
-  jsave_N75288 = jexc
+  jsave_N75331 = jexc
   jexc = 0
   while 1 do
     if ((l_recordStore != 0) != 0) then
@@ -267,20 +267,20 @@ function RecordStoreHighScores__m_removeLowestHighScore_0(atom this)
   end if
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N75288
+    jexc = jsave_N75331
   end if
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function RecordStoreHighScores__m_load_0(atom this)
-  atom l_recordStore = 0, l_recordEnum = 0, l_recordAsBytes = 0, l_byteArrayInputStream = 0, l_inputStream = 0, l_id = 0, l_name = 0, l_score = 0, l_newHighScore = 0, l_list = 0, l_size = 0, l_lastIndex = 0, l_index = 0, jfirst_N77882 = 0, l_highScore = 0, jt_0 = 0
-  atom l_e = 0, jt_1 = 0, jt_2 = 0, jt_3 = 0, jt_4 = 0, jsave_N76851 = 0, jt_5 = 0
+  atom l_recordStore = 0, l_recordEnum = 0, l_recordAsBytes = 0, l_byteArrayInputStream = 0, l_inputStream = 0, l_id = 0, l_name = 0, l_score = 0, l_newHighScore = 0, l_list = 0, l_size = 0, l_lastIndex = 0, l_index = 0, jfirst_N77925 = 0, l_highScore = 0, jt_0 = 0
+  atom l_e = 0, jt_1 = 0, jt_2 = 0, jt_3 = 0, jt_4 = 0, jsave_N76894 = 0, jt_5 = 0
   l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
   while 1 do
     l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
     if (jexc != 0) then exit end if
-    jv = jm_setList_1__hO(this, BasicArrayListD__new_0())
+    jv = jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
     if (jexc != 0) then exit end if
     l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
     if (jexc != 0) then exit end if
@@ -290,7 +290,7 @@ function RecordStoreHighScores__m_load_0(atom this)
     while (jm_hasNextElement_0(l_recordEnum) != 0) do
       l_id = jm_nextRecordId_0(l_recordEnum)
       if (jexc != 0) then exit end if
-      l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+      l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
       if (jexc != 0) then exit end if
       if ((l_recordAsBytes != 0) != 0) then
         l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes)
@@ -310,12 +310,12 @@ function RecordStoreHighScores__m_load_0(atom this)
           if (jexc != 0) then exit end if
           l_lastIndex = l_size
           l_index = 0
-          jfirst_N77882 = 1
+          jfirst_N77925 = 1
           while 1 do
-            if (not jfirst_N77882) then
+            if (not jfirst_N77925) then
               l_index = ji((l_index + 1))
             end if
-            jfirst_N77882 = 0
+            jfirst_N77925 = 0
             if (not ((l_index < l_size) != 0)) then exit end if
             l_highScore = jr_aget(jgetf_objectArray(l_list), l_index)
             if (jexc != 0) then exit end if
@@ -325,7 +325,7 @@ function RecordStoreHighScores__m_load_0(atom this)
             end if
           end while
           if (jexc != 0) then exit end if
-          jv = jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore)
+          jv = jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore)
           if (jexc != 0) then exit end if
           exit
         end while
@@ -390,7 +390,7 @@ function RecordStoreHighScores__m_load_0(atom this)
       end if
     end if
   end if
-  jsave_N76851 = jexc
+  jsave_N76894 = jexc
   jexc = 0
   while 1 do
     if ((l_recordStore != 0) != 0) then
@@ -413,7 +413,7 @@ function RecordStoreHighScores__m_load_0(atom this)
   end if
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N76851
+    jexc = jsave_N76894
   end if
   if (jexc != 0) then return 0 end if
   return 0
@@ -436,7 +436,7 @@ function RecordStoreHighScores__m_isTooManyHighScores_0(atom this)
   return 0
 end function
 function RecordStoreHighScores__m_isBestScore_1__pO(atom this, atom p_newHighScore)
-  atom l_newHighScore = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N79105 = 0, l_highScore = 0, jt_0 = 0, l_e = 0
+  atom l_newHighScore = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N79148 = 0, l_highScore = 0, jt_0 = 0, l_e = 0
   l_newHighScore = p_newHighScore
   while 1 do
     if (((jm_isTooManyHighScores_0(this) != 0) = 0) != 0) then
@@ -449,12 +449,12 @@ function RecordStoreHighScores__m_isBestScore_1__pO(atom this, atom p_newHighSco
       l_size = jm_size_0(l_list)
       if (jexc != 0) then exit end if
       l_index = 0
-      jfirst_N79105 = 1
+      jfirst_N79148 = 1
       while 1 do
-        if (not jfirst_N79105) then
+        if (not jfirst_N79148) then
           l_index = ji((l_index + 1))
         end if
-        jfirst_N79105 = 0
+        jfirst_N79148 = 0
         if (not ((l_index < l_size) != 0)) then exit end if
         l_highScore = jr_aget(jgetf_objectArray(l_list), l_index)
         if (jexc != 0) then exit end if
@@ -488,7 +488,7 @@ function RecordStoreHighScores__m_isBestScore_1__pO(atom this, atom p_newHighSco
   return 0
 end function
 function RecordStoreHighScores__m_toString_0(atom this)
-  atom l_stringBuffer = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N79856 = 0, l_highScore = 0
+  atom l_stringBuffer = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N79899 = 0, l_highScore = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, HighScores__m_toString_0(this))
@@ -498,12 +498,12 @@ function RecordStoreHighScores__m_toString_0(atom this)
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N79856 = 1
+  jfirst_N79899 = 1
   while 1 do
-    if (not jfirst_N79856) then
+    if (not jfirst_N79899) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N79856 = 0
+    jfirst_N79899 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_highScore = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if

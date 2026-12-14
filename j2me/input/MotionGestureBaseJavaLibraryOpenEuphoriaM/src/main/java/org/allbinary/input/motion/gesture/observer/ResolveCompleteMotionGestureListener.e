@@ -24,7 +24,7 @@ function ResolveCompleteMotionGestureListener__init_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jls_b504d752ea1bc925), this, jgetf_CONSTRUCTOR(l_commonStrings))
   if (jexc != 0) then return 0 end if
-  jv = jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+  jv = jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -57,10 +57,10 @@ function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
     if (not ((l_index >= 0) != 0)) then exit end if
     l_association = jr_aget(jgetf_objectArray(l_commandActionsList), l_index)
     if (jexc != 0) then exit end if
-    if ((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) = 1) != 0) then
+    if ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) = 1) != 0) then
       l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
       if (jexc != 0) then exit end if
       exit
     end if

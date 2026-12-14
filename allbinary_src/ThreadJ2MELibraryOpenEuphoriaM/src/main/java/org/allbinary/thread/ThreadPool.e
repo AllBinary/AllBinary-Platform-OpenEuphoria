@@ -138,12 +138,12 @@ function ThreadPool__m_runTaskWithPriority_1__pO(atom this, atom p_task)
     end while
     if (jexc != 0) then return 0 end if
     if ((l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))) != 0) then
-      jv = jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+      jv = jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
       if (jexc != 0) then return 0 end if
     else
-      l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+      l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
       if (jexc != 0) then return 0 end if
-      jv = jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
+      jv = jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task)
       if (jexc != 0) then return 0 end if
     end if
     jv = jm_notify_0(this)
@@ -160,7 +160,7 @@ function ThreadPool__m_runTask_1__pO(atom this, atom p_task)
     if (jexc != 0) then return 0 end if
   end if
   if ((l_task != 0) != 0) then
-    jv = jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+    jv = jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
     if (jexc != 0) then return 0 end if
     jv = jm_notify_0(this)
     if (jexc != 0) then return 0 end if

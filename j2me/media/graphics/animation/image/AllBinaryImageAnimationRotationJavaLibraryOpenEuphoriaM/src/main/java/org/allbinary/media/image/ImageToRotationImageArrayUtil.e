@@ -48,7 +48,7 @@ function ImageToRotationImageArrayUtil__new_0()
   return 0
 end function
 function ImageToRotationImageArrayUtil__m_generate_3__pOII(atom this, atom p_image, atom p_angleIncrement, atom p_totalAngle)
-  atom l_image = 0, l_angleIncrement = 0, l_totalAngle = 0, l_imageRotationUtil = 0, l_totalFrames = 0, l_imageArray = 0, l_index = 0, jfirst_N70815 = 0
+  atom l_image = 0, l_angleIncrement = 0, l_totalAngle = 0, l_imageRotationUtil = 0, l_totalFrames = 0, l_imageArray = 0, l_index = 0, jfirst_N70842 = 0
   l_image = p_image
   l_angleIncrement = p_angleIncrement
   l_totalAngle = p_totalAngle
@@ -60,14 +60,14 @@ function ImageToRotationImageArrayUtil__m_generate_3__pOII(atom this, atom p_ima
   jv = jr_aset(l_imageArray, 0, l_image)
   if (jexc != 0) then return 0 end if
   l_index = 1
-  jfirst_N70815 = 1
+  jfirst_N70842 = 1
   while 1 do
-    if (not jfirst_N70815) then
+    if (not jfirst_N70842) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70815 = 0
+    jfirst_N70842 = 0
     if (not ((l_index < l_totalFrames) != 0)) then exit end if
-    jv = jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+    jv = jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

@@ -31,7 +31,7 @@ function SimpleWeaponLayer__init_8(atom this, atom p_name, atom p_remoteInfo, at
   jv = WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
   if (jexc != 0) then return 0 end if
   jv = SimpleWeaponLayer__initFields(this)
-  jv = jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
+  jv = jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

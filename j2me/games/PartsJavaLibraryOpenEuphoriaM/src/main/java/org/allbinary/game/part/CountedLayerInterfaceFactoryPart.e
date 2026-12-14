@@ -45,7 +45,7 @@ function CountedLayerInterfaceFactoryPart__init_2(atom this, atom p_total, atom 
   jv = CountedLayerInterfaceFactoryPart__initFields(this)
   jv = CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000))
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory)
+  jv = jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -75,7 +75,7 @@ function CountedLayerInterfaceFactoryPart__m_init_2__pIO(atom this, atom p_total
   atom l_total = 0, l_countedPickedUpLayerInterfaceFactory = 0
   l_total = p_total
   l_countedPickedUpLayerInterfaceFactory = p_countedPickedUpLayerInterfaceFactory
-  jv = jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory)
+  jv = jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
   if (jexc != 0) then return 0 end if
   jv = CountedLayerInterfaceFactoryPart__uset_total(this, l_total)
   return 0
@@ -90,7 +90,7 @@ function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(atom this, ato
   if ((CountedLayerInterfaceFactoryPart__uget_total(this) > 0) != 0) then
     jv = jm_setTotal_1__hI(this, ji((CountedLayerInterfaceFactoryPart__uget_total(this) - 1)))
     if (jexc != 0) then return 0 end if
-    return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
+    return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
   else
     jv = jthrow(Exception__new_1(jr_str(jls_fd01e41b821a1360)))
     if (jexc != 0) then return 0 end if
@@ -116,7 +116,7 @@ end function
 function CountedLayerInterfaceFactoryPart__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

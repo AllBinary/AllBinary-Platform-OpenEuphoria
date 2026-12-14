@@ -84,7 +84,7 @@ function HighScoreUtil__m_update_1__pS(atom this, atom p_name)
   return 0
 end function
 function HighScoreUtil__m_saveHighScore_0(atom this)
-  atom l_size = 0, l_highScores = 0, l_highScoresAsString = 0, l_index = 0, jfirst_N80081 = 0
+  atom l_size = 0, l_highScores = 0, l_highScoresAsString = 0, l_index = 0, jfirst_N80167 = 0
   jv = jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jls_8190d211cf39cdd4))
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(HighScoreUtil__uget_highScoresArray(this))
@@ -98,12 +98,12 @@ function HighScoreUtil__m_saveHighScore_0(atom this)
   l_highScores = 0
   l_highScoresAsString = 0
   l_index = 0
-  jfirst_N80081 = 1
+  jfirst_N80167 = 1
   while 1 do
-    if (not jfirst_N80081) then
+    if (not jfirst_N80167) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N80081 = 0
+    jfirst_N80167 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index)
     if (jexc != 0) then exit end if

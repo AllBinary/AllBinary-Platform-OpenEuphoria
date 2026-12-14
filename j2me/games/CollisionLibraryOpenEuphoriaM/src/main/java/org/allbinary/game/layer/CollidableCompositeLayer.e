@@ -92,7 +92,7 @@ function CollidableCompositeLayer__m_toStringAppend_1__pO(atom this, atom p_stri
   l_stringBuffer = p_stringBuffer
   l_commonSeps = CommonSeps__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  jv = AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+  jv = AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
   if (jexc != 0) then return 0 end if
@@ -105,7 +105,7 @@ function CollidableCompositeLayer__m_toString_0(atom this)
   atom l_stringBuffer = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_toStringAppend_1__hO(this, l_stringBuffer)
+  jv = jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   if (jexc != 0) then return 0 end if
   return jm_toString_0(l_stringBuffer)
   return 0

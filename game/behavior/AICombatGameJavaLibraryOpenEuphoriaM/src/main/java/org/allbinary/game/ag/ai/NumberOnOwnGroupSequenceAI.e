@@ -43,14 +43,14 @@ function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(atom this, atom p_allBina
   l_index = jm_getIndex_0(this)
   if (jexc != 0) then return 0 end if
   if ((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index) != 0) then
-    l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+    l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
     if (jexc != 0) then return 0 end if
     if ((jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size) != 0) then
       jv = jm_next_0(this)
       if (jexc != 0) then return 0 end if
     end if
   end if
-  jv = SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+  jv = SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

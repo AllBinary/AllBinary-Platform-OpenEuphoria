@@ -46,7 +46,7 @@ function DelayedConstantVelocityMovement__m_process_1__pO(atom this, atom p_laye
   atom l_layer = 0
   l_layer = p_layer
   if (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
-    jv = BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    jv = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if (jexc != 0) then return 0 end if
   end if
   return 0

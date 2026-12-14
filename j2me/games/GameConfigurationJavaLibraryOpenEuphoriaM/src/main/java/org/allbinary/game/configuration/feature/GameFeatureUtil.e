@@ -58,7 +58,7 @@ function GameFeatureUtil__s_getInstance_0()
   return 0
 end function
 function GameFeatureUtil__m_setDefault_1__pO(atom this, atom p_choiceGroup)
-  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_features = 0, l_index = 0, jfirst_N75207 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0, l_gameFeature = 0
+  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_features = 0, l_index = 0, jfirst_N75258 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0, l_gameFeature = 0
   l_choiceGroup = p_choiceGroup
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
@@ -78,12 +78,12 @@ function GameFeatureUtil__m_setDefault_1__pO(atom this, atom p_choiceGroup)
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N75207 = 1
+  jfirst_N75258 = 1
   while 1 do
-    if (not jfirst_N75207) then
+    if (not jfirst_N75258) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75207 = 0
+    jfirst_N75258 = 0
     if (not ((l_index < jr_alen(l_selectedArray_return)) != 0)) then exit end if
     l_isSelected = jr_aget(l_selectedArray_return, l_index)
     if (jexc != 0) then exit end if
@@ -103,13 +103,13 @@ function GameFeatureUtil__m_setDefault_1__pO(atom this, atom p_choiceGroup)
     if (jexc != 0) then exit end if
     l_gameFeature = Feature__s_getInstance_1__hS(l_selectedChoiceLabel)
     if (jexc != 0) then exit end if
-    if (jm_isDefault_1__hO(l_features, l_gameFeature) != 0) then
-      jv = jm_add_1__hO(l_features, l_gameFeature)
+    if (jm_isDefault_1__hO__xFeature(l_features, l_gameFeature) != 0) then
+      jv = jm_add_1__hO__xFeature(l_features, l_gameFeature)
       if (jexc != 0) then exit end if
       jv = jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1)
       if (jexc != 0) then exit end if
     else
-      jv = jm_remove_1__hO(l_features, l_gameFeature)
+      jv = jm_remove_1__hO__xFeature(l_features, l_gameFeature)
       if (jexc != 0) then exit end if
       jv = jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 0)
       if (jexc != 0) then exit end if
@@ -120,7 +120,7 @@ function GameFeatureUtil__m_setDefault_1__pO(atom this, atom p_choiceGroup)
   return 0
 end function
 function GameFeatureUtil__m_updateMultiple_1__pO(atom this, atom p_choiceGroup)
-  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_features = 0, l_index = 0, jfirst_N76309 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0, l_gameFeature = 0, jt_0 = 0, jt_1 = 0
+  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_features = 0, l_index = 0, jfirst_N76360 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0, l_gameFeature = 0, jt_0 = 0, jt_1 = 0
   l_choiceGroup = p_choiceGroup
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
@@ -140,12 +140,12 @@ function GameFeatureUtil__m_updateMultiple_1__pO(atom this, atom p_choiceGroup)
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N76309 = 1
+  jfirst_N76360 = 1
   while 1 do
-    if (not jfirst_N76309) then
+    if (not jfirst_N76360) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N76309 = 0
+    jfirst_N76360 = 0
     if (not ((l_index < jr_alen(l_selectedArray_return)) != 0)) then exit end if
     l_isSelected = jr_aget(l_selectedArray_return, l_index)
     if (jexc != 0) then exit end if
@@ -167,18 +167,18 @@ function GameFeatureUtil__m_updateMultiple_1__pO(atom this, atom p_choiceGroup)
     if (jexc != 0) then exit end if
     jt_0 = (((l_isSelected != 0) = 0) != 0)
     if jt_0 then
-      jt_0 = (jm_isFeature_1__hO(l_features, l_gameFeature) != 0)
+      jt_0 = (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0)
     end if
     if (jt_0 != 0) then
-      jv = jm_remove_1__hO(l_features, l_gameFeature)
+      jv = jm_remove_1__hO__xFeature(l_features, l_gameFeature)
       if (jexc != 0) then exit end if
     else
       jt_1 = (l_isSelected != 0)
       if jt_1 then
-        jt_1 = (((jm_isFeature_1__hO(l_features, l_gameFeature) != 0) = 0) != 0)
+        jt_1 = (((jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) = 0) != 0)
       end if
       if (jt_1 != 0) then
-        jv = jm_add_1__hO(l_features, l_gameFeature)
+        jv = jm_add_1__hO__xFeature(l_features, l_gameFeature)
         if (jexc != 0) then exit end if
       end if
     end if
@@ -188,7 +188,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(atom this, atom p_choiceGroup)
   return 0
 end function
 function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(atom this, atom p_choiceGroup)
-  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_index = 0, jfirst_N77365 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0
+  atom l_choiceGroup = 0, l_stringBuffer = 0, l_METHOD_NAME = 0, l_SELECTED_ARRAY_RETURN = 0, l_SELECTED_SEP = 0, l_selectedArray_return = 0, l_total = 0, l_index = 0, jfirst_N77416 = 0, l_isSelected = 0, l_selectedChoiceLabel = 0
   l_choiceGroup = p_choiceGroup
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
@@ -206,12 +206,12 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(atom this, atom 
   jv = jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N77365 = 1
+  jfirst_N77416 = 1
   while 1 do
-    if (not jfirst_N77365) then
+    if (not jfirst_N77416) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N77365 = 0
+    jfirst_N77416 = 0
     if (not ((l_index < jr_alen(l_selectedArray_return)) != 0)) then exit end if
     l_isSelected = jr_aget(l_selectedArray_return, l_index)
     if (jexc != 0) then exit end if
@@ -244,8 +244,8 @@ function GameFeatureUtil__m_isExclusive_1__pS(atom this, atom p_itemLabel)
   l_enumeration = jm_keys_0(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()))
   if (jexc != 0) then return 0 end if
   l_name = 0
-  while (jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
-    l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
+  while (jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
+    l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
     if (jexc != 0) then exit end if
     if ((jm_compareTo_2__hSS(GameFeatureUtil__uget_tsUtil(this), l_itemLabel, l_name) = 0) != 0) then return 1 end if
   end while
@@ -255,7 +255,7 @@ function GameFeatureUtil__m_isExclusive_1__pS(atom this, atom p_itemLabel)
   return 0
 end function
 function GameFeatureUtil__m_updateExclusive_1__pS(atom this, atom p_selectedChoiceLabel)
-  atom l_selectedChoiceLabel = 0, l_gameFeature = 0, l_hashtable = 0, l_objectArray = 0, l_basicArrayList = 0, l_anyType = 0, l_size = 0, l_index = 0, jfirst_N78590 = 0
+  atom l_selectedChoiceLabel = 0, l_gameFeature = 0, l_hashtable = 0, l_objectArray = 0, l_basicArrayList = 0, l_anyType = 0, l_size = 0, l_index = 0, jfirst_N78641 = 0
   l_selectedChoiceLabel = p_selectedChoiceLabel
   jv = jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jls_a40b0f2a7e2bf625))
   if (jexc != 0) then return 0 end if
@@ -263,24 +263,24 @@ function GameFeatureUtil__m_updateExclusive_1__pS(atom this, atom p_selectedChoi
   if (jexc != 0) then return 0 end if
   l_hashtable = jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0())
   if (jexc != 0) then return 0 end if
-  l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+  l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
   if (jexc != 0) then return 0 end if
   l_basicArrayList = 0
   l_anyType = 0
   l_size = jr_alen(l_objectArray)
   l_index = 0
-  jfirst_N78590 = 1
+  jfirst_N78641 = 1
   while 1 do
-    if (not jfirst_N78590) then
+    if (not jfirst_N78641) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N78590 = 0
+    jfirst_N78641 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jr_aget(l_objectArray, l_index)
     if (jexc != 0) then exit end if
-    l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+    l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
     if (jexc != 0) then exit end if
-    jv = jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList)
+    jv = jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -288,29 +288,29 @@ function GameFeatureUtil__m_updateExclusive_1__pS(atom this, atom p_selectedChoi
   return 0
 end function
 function GameFeatureUtil__m_updateExclusiveList_2__pOO(atom this, atom p_gameFeature, atom p_list)
-  atom l_gameFeature = 0, l_list = 0, l_features = 0, l_addIndex = 0, l_size = 0, l_index = 0, jfirst_N79033 = 0
+  atom l_gameFeature = 0, l_list = 0, l_features = 0, l_addIndex = 0, l_size = 0, l_index = 0, jfirst_N79084 = 0
   l_gameFeature = p_gameFeature
   l_list = p_list
-  if (jm_contains_1__hO(l_list, l_gameFeature) != 0) then
+  if (jm_contains_1__hO__xFeature(l_list, l_gameFeature) != 0) then
     l_features = Features__s_getInstance_0()
     if (jexc != 0) then return 0 end if
-    l_addIndex = jm_indexOf_1__hO(l_list, l_gameFeature)
+    l_addIndex = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature)
     if (jexc != 0) then return 0 end if
     l_size = jm_size_0(l_list)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N79033 = 1
+    jfirst_N79084 = 1
     while 1 do
-      if (not jfirst_N79033) then
+      if (not jfirst_N79084) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N79033 = 0
+      jfirst_N79084 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       if ((l_addIndex != l_index) != 0) then
-        jv = jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+        jv = jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
         if (jexc != 0) then exit end if
       else
-        jv = jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+        jv = jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
         if (jexc != 0) then exit end if
       end if
     end while

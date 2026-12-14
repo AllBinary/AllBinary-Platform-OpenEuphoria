@@ -24,7 +24,7 @@ function VectorAnimationInterfaceFactory__init_3(atom this, atom p_currentPoints
   if (jexc != 0) then return 0 end if
   jv = VectorAnimationInterfaceFactory__initFields(this)
   jv = VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   jv = VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
   return 0

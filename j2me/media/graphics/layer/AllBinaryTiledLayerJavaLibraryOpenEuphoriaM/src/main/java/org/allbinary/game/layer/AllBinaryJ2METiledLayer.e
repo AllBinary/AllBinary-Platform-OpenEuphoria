@@ -43,7 +43,7 @@ end function
 function AllBinaryJ2METiledLayer__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -113,7 +113,7 @@ function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(atom this, atom p_graphics)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = jm_setFont_1__hO(l_graphics, l_font)
+  jv = jm_setFont_1__hO__xFont(l_graphics, l_font)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

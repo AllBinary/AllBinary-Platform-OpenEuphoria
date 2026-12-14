@@ -133,7 +133,7 @@ function MultipassWaypointPathRunnable__m_processFirstRunnable_0(atom this)
       jv = jthrow(Exception__new_1(jr_str(jls_e2e492a3ba733437)))
       if (jexc != 0) then exit end if
     end if
-    jv = MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
+    jv = MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
     if (jexc != 0) then exit end if
     l_localPathFindingInfo = MultipassWaypointPathRunnable__uget_pathFindingInfo(this)
     jv = MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)))
@@ -231,14 +231,14 @@ function MultipassWaypointPathRunnable__m_processEndRunnable_0(atom this)
   return 0
   return 0
 end function
--- jclass FirstRunnable extends WaypointPathRunnableBase
+-- jclass FirstRunnable extends ARunnable
 -- jfield FirstRunnable jouter multipassWaypointPathRunnable
 -- jouter FirstRunnable MultipassWaypointPathRunnable
 -- jglobal FirstRunnable__sinit 0
 function FirstRunnable__clinit()
   if (FirstRunnable__sinit != 0) then return 0 end if
   FirstRunnable__sinit = 1
-  jv = WaypointPathRunnableBase__clinit()
+  jv = ARunnable__clinit()
   return 0
   return 0
 end function
@@ -246,39 +246,40 @@ function FirstRunnable__initFields(atom this)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__init_1(atom this, atom p_multipassWaypointPathRunnable)
+function FirstRunnable__init_2(atom this, atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom l_multipassWaypointPathRunnable = 0
+  jv = FirstRunnable__uset_jouter(this, p_jouter)
   l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-  jv = WaypointPathRunnableBase__init_0(this)
+  jv = ARunnable__init_0(this)
   if (jexc != 0) then return 0 end if
-  jv = MultipassWaypointPathRunnable__initFields(this)
-  jv = MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+  jv = FirstRunnable__initFields(this)
+  jv = FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__new_1(atom p_multipassWaypointPathRunnable)
+function FirstRunnable__new_2(atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom this = 0
-  jv = MultipassWaypointPathRunnable__clinit()
-  this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-  jv = MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+  jv = FirstRunnable__clinit()
+  this = jnew(jcid_FirstRunnable, jsize_FirstRunnable)
+  jv = FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
   if (jexc != 0) then return 0 end if
   return this
   return 0
 end function
-function MultipassWaypointPathRunnable__m_run_0(atom this)
-  jv = jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+function FirstRunnable__m_run_0(atom this)
+  jv = jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
--- jclass SecondRunnable extends WaypointPathRunnableBase
+-- jclass SecondRunnable extends ARunnable
 -- jfield SecondRunnable jouter multipassWaypointPathRunnable
 -- jouter SecondRunnable MultipassWaypointPathRunnable
 -- jglobal SecondRunnable__sinit 0
 function SecondRunnable__clinit()
   if (SecondRunnable__sinit != 0) then return 0 end if
   SecondRunnable__sinit = 1
-  jv = WaypointPathRunnableBase__clinit()
+  jv = ARunnable__clinit()
   return 0
   return 0
 end function
@@ -286,39 +287,40 @@ function SecondRunnable__initFields(atom this)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__init_1(atom this, atom p_multipassWaypointPathRunnable)
+function SecondRunnable__init_2(atom this, atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom l_multipassWaypointPathRunnable = 0
+  jv = SecondRunnable__uset_jouter(this, p_jouter)
   l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-  jv = WaypointPathRunnableBase__init_0(this)
+  jv = ARunnable__init_0(this)
   if (jexc != 0) then return 0 end if
-  jv = MultipassWaypointPathRunnable__initFields(this)
-  jv = MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+  jv = SecondRunnable__initFields(this)
+  jv = SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__new_1(atom p_multipassWaypointPathRunnable)
+function SecondRunnable__new_2(atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom this = 0
-  jv = MultipassWaypointPathRunnable__clinit()
-  this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-  jv = MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+  jv = SecondRunnable__clinit()
+  this = jnew(jcid_SecondRunnable, jsize_SecondRunnable)
+  jv = SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
   if (jexc != 0) then return 0 end if
   return this
   return 0
 end function
-function MultipassWaypointPathRunnable__m_run_0(atom this)
-  jv = jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+function SecondRunnable__m_run_0(atom this)
+  jv = jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
--- jclass EndRunnable extends WaypointPathRunnableBase
+-- jclass EndRunnable extends ARunnable
 -- jfield EndRunnable jouter multipassWaypointPathRunnable
 -- jouter EndRunnable MultipassWaypointPathRunnable
 -- jglobal EndRunnable__sinit 0
 function EndRunnable__clinit()
   if (EndRunnable__sinit != 0) then return 0 end if
   EndRunnable__sinit = 1
-  jv = WaypointPathRunnableBase__clinit()
+  jv = ARunnable__clinit()
   return 0
   return 0
 end function
@@ -326,27 +328,28 @@ function EndRunnable__initFields(atom this)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__init_1(atom this, atom p_multipassWaypointPathRunnable)
+function EndRunnable__init_2(atom this, atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom l_multipassWaypointPathRunnable = 0
+  jv = EndRunnable__uset_jouter(this, p_jouter)
   l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable
-  jv = WaypointPathRunnableBase__init_0(this)
+  jv = ARunnable__init_0(this)
   if (jexc != 0) then return 0 end if
-  jv = MultipassWaypointPathRunnable__initFields(this)
-  jv = MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
+  jv = EndRunnable__initFields(this)
+  jv = EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable)
   return 0
   return 0
 end function
-function MultipassWaypointPathRunnable__new_1(atom p_multipassWaypointPathRunnable)
+function EndRunnable__new_2(atom p_jouter, atom p_multipassWaypointPathRunnable)
   atom this = 0
-  jv = MultipassWaypointPathRunnable__clinit()
-  this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-  jv = MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable)
+  jv = EndRunnable__clinit()
+  this = jnew(jcid_EndRunnable, jsize_EndRunnable)
+  jv = EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable)
   if (jexc != 0) then return 0 end if
   return this
   return 0
 end function
-function MultipassWaypointPathRunnable__m_run_0(atom this)
-  jv = jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this))
+function EndRunnable__m_run_0(atom this)
+  jv = jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

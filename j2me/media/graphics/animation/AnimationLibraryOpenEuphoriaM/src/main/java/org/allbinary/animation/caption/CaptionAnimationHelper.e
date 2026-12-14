@@ -64,7 +64,7 @@ function CaptionAnimationHelper__m_update_2__pSO(atom this, atom p_message, atom
   atom l_message = 0, l_basicColor = 0
   l_message = p_message
   l_basicColor = p_basicColor
-  jv = jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor)
   if (jexc != 0) then return 0 end if
   jv = jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this), l_message)
   if (jexc != 0) then return 0 end if
@@ -79,7 +79,7 @@ function CaptionAnimationHelper__m_paintXY_3__pOII(atom this, atom p_graphics, a
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

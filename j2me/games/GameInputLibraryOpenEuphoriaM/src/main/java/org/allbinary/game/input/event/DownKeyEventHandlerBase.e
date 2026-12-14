@@ -60,8 +60,8 @@ end function
 function DownKeyEventHandlerBase__m_addListener_1__pO(atom this, atom p_playerGameInput)
   atom l_playerGameInput = 0
   l_playerGameInput = p_playerGameInput
-  if (((jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+  if (((jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -78,9 +78,9 @@ end function
 function DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -88,9 +88,9 @@ end function
 function DownKeyEventHandlerBase__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -107,7 +107,7 @@ function DownKeyEventHandlerBase__m_fireEventI_1__pO(atom this, atom p_eventObje
     while 1 do
       l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onDownKey_1__hO(l_playerGameInput, l_eventObject)
+      jv = jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -130,7 +130,7 @@ function DownKeyEventHandlerBase__m_fireEventI_1__pO(atom this, atom p_eventObje
     while 1 do
       l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_processI_2__hOO(this, l_eventObject, l_eventListenerInterface)
+      jv = jm_processI_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -165,7 +165,7 @@ function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(atom this, at
     while 1 do
       l_playerGameInput = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+      jv = jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -188,7 +188,7 @@ function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(atom this, at
     while 1 do
       l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_processEvent_2__hOO(this, l_eventObject, l_eventListenerInterface)
+      jv = jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -214,7 +214,7 @@ function DownKeyEventHandlerBase__m_processI_2__pOO(atom this, atom p_eventObjec
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_downKeyEventListenerInterface = l_eventListenerInterface
-  jv = jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+  jv = jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -224,7 +224,7 @@ function DownKeyEventHandlerBase__m_processEvent_2__pOO(atom this, atom p_eventO
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_downKeyEventListenerInterface = l_eventListenerInterface
-  jv = jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+  jv = jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

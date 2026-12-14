@@ -37,7 +37,7 @@ function HudGraphicsPosition__init_2(atom this, atom p_point, atom p_anchor)
   jv = HudGraphicsPosition__initFields(this)
   jv = jm_setAnchor_1__hI(this, l_anchor)
   if (jexc != 0) then return 0 end if
-  jv = jm_setPoint_1__hO(this, l_point)
+  jv = jm_setPoint_1__hO__xGPoint(this, l_point)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

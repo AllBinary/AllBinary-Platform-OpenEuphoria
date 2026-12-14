@@ -107,7 +107,7 @@ end function
 function CollidableDestroyableDamageableLayer__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+  jv = CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -333,13 +333,13 @@ function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(atom th
   return 0
 end function
 function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(atom this, atom p_stringBuffer)
-  atom l_stringBuffer = 0, l_commonSeps = 0, l_positionStrings = 0, l_groupInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N81261 = 0, l_pickupBehavior = 0
+  atom l_stringBuffer = 0, l_commonSeps = 0, l_positionStrings = 0, l_groupInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N82082 = 0, l_pickupBehavior = 0
   l_stringBuffer = p_stringBuffer
   l_commonSeps = CommonSeps__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_positionStrings = PositionStrings__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  jv = CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+  jv = CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
   if (jexc != 0) then return 0 end if
@@ -347,12 +347,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(atom this,
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_groupInterfaceArray)
   l_index = 0
-  jfirst_N81261 = 1
+  jfirst_N82082 = 1
   while 1 do
-    if (not jfirst_N81261) then
+    if (not jfirst_N82082) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N81261 = 0
+    jfirst_N82082 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
     if (jexc != 0) then exit end if
@@ -399,7 +399,7 @@ function CollidableDestroyableDamageableLayer__m_toString_0(atom this)
   atom l_stringBuffer = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_toStringAppend_1__hO(this, l_stringBuffer)
+  jv = jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   if (jexc != 0) then return 0 end if
   return jm_toString_0(l_stringBuffer)
   return 0

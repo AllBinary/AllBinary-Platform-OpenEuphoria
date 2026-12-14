@@ -66,7 +66,7 @@ function ImageFactory__m_createImageFromInputStream_2__pOO(atom this, atom p_key
   atom l_key = 0, l_inputStream = 0, l_image = 0
   l_key = p_key
   l_inputStream = p_inputStream
-  l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+  l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
   if (jexc != 0) then return 0 end if
   return l_image
   return 0
@@ -75,7 +75,7 @@ end function
 function ImageFactory__m_createImageFromInputStream_1__pO(atom this, atom p_inputStream)
   atom l_inputStream = 0
   l_inputStream = p_inputStream
-  return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+  return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
   return 0
   return 0
 end function

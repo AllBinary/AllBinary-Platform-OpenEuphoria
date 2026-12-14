@@ -53,7 +53,7 @@ function MineLayer__m_initXYZ_3__pIII(atom this, atom p_x, atom p_y, atom p_z)
   l_z = p_z
   jv = jm_setPosition_3__hIII(this, ji((l_x + 5)), ji((l_y + 5)), l_z)
   if (jexc != 0) then return 0 end if
-  jv = jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this)
+  jv = jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this)
   if (jexc != 0) then return 0 end if
   jv = jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())
   if (jexc != 0) then return 0 end if

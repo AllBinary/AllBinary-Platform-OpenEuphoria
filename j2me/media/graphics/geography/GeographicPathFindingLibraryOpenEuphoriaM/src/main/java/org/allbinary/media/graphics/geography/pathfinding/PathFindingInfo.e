@@ -69,7 +69,7 @@ end function
 function PathFindingInfo__m_addStartPathFindingNode_1__pO(atom this, atom p_startPathFindingNode)
   atom l_startPathFindingNode = 0
   l_startPathFindingNode = p_startPathFindingNode
-  jv = jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
+  jv = jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -77,7 +77,7 @@ end function
 function PathFindingInfo__m_addEndPathFindingNode_1__pO(atom this, atom p_endPathFindingNode)
   atom l_endPathFindingNode = 0
   l_endPathFindingNode = p_endPathFindingNode
-  jv = jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
+  jv = jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

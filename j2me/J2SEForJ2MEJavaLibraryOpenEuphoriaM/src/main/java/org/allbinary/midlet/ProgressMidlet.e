@@ -49,7 +49,7 @@ function ProgressMidlet__m_exitProgress_1__pZ(atom this, atom p_isProgress)
     if (jexc != 0) then exit end if
     l_runnable = ExitRunnable__new_3(this, l_processor, l_isProgress)
     if (jexc != 0) then exit end if
-    jv = jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+    jv = jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
     if (jexc != 0) then exit end if
     exit
   end while

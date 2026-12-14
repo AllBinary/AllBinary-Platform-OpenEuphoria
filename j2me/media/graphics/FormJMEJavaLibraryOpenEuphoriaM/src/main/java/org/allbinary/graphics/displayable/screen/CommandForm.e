@@ -113,26 +113,26 @@ end function
 function CommandForm__m_addCommand_1__pO(atom this, atom p_command)
   atom l_command = 0
   l_command = p_command
-  jv = jm_push_1__hO(CommandForm__uget_commandStack(this), l_command)
+  jv = jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
   if (jexc != 0) then return 0 end if
-  jv = Form__m_addCommand_1__hO(this, l_command)
+  jv = Form__m_addCommand_1__hO__xCommand(this, l_command)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function CommandForm__m_removeAllCommands_0(atom this)
-  atom l_size = 0, l_index = 0, jfirst_N77903 = 0
+  atom l_size = 0, l_index = 0, jfirst_N78666 = 0
   l_size = jm_size_0(CommandForm__uget_commandStack(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N77903 = 1
+  jfirst_N78666 = 1
   while 1 do
-    if (not jfirst_N77903) then
+    if (not jfirst_N78666) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N77903 = 0
+    jfirst_N78666 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)))
+    jv = Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

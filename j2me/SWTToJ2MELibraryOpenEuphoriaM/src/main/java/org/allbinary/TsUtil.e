@@ -116,7 +116,7 @@ function TsUtil__m_equalsNotstring_2__pOO(atom this, atom p_anyType, atom p_obje
   atom l_anyType = 0, l_object2 = 0
   l_anyType = p_anyType
   l_object2 = p_object2
-  return jm_equals_1__hO(l_anyType, l_object2)
+  return jm_equals_1__hO__xAny(l_anyType, l_object2)
   return 0
   return 0
 end function

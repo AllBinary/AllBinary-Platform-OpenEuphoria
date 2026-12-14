@@ -49,19 +49,19 @@ function CommandCurrentSelectionForm__m_updateMeasurement_1__pO(atom this, atom 
   l_graphics = p_graphics
   jv = jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
   if (jexc != 0) then return 0 end if
-  jv = ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function CommandCurrentSelectionForm__m_initAnimations_0(atom this)
-  atom l_nullAnimation = 0, l_index = 0, jfirst_N75324 = 0, jfirst_N75438 = 0
+  atom l_nullAnimation = 0, l_index = 0, jfirst_N75437 = 0, jfirst_N75551 = 0
   l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-  jfirst_N75324 = 1
+  jfirst_N75437 = 1
   while 1 do
-    jfirst_N75324 = 0
+    jfirst_N75437 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation)
@@ -69,9 +69,9 @@ function CommandCurrentSelectionForm__m_initAnimations_0(atom this)
   end while
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-  jfirst_N75438 = 1
+  jfirst_N75551 = 1
   while 1 do
-    jfirst_N75438 = 0
+    jfirst_N75551 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
@@ -82,12 +82,12 @@ function CommandCurrentSelectionForm__m_initAnimations_0(atom this)
   return 0
 end function
 function CommandCurrentSelectionForm__m_addAll_1__pA(atom this, atom p_items)
-  atom l_items = 0, l_index = 0, jfirst_N75577 = 0
+  atom l_items = 0, l_index = 0, jfirst_N75690 = 0
   l_items = p_items
   l_index = jr_alen(l_items)
-  jfirst_N75577 = 1
+  jfirst_N75690 = 1
   while 1 do
-    jfirst_N75577 = 0
+    jfirst_N75690 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
@@ -140,16 +140,16 @@ function CommandCurrentSelectionForm__m_addAt_2__pIO(atom this, atom p_index, at
   return 0
 end function
 function CommandCurrentSelectionForm__m_updateAll_2__pOA(atom this, atom p_graphics, atom p_items)
-  atom l_graphics = 0, l_items = 0, l_index = 0, jfirst_N76762 = 0
+  atom l_graphics = 0, l_items = 0, l_index = 0, jfirst_N76875 = 0
   l_graphics = p_graphics
   l_items = p_items
   l_index = jr_alen(l_items)
-  jfirst_N76762 = 1
+  jfirst_N76875 = 1
   while 1 do
-    jfirst_N76762 = 0
+    jfirst_N76875 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+    jv = jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
     if (jexc != 0) then exit end if
     jv = jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
     if (jexc != 0) then exit end if
@@ -189,7 +189,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(atom this, atom p_index,
     if (jexc != 0) then return 0 end if
     jv = jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
     if (jexc != 0) then return 0 end if
-    jv = jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+    jv = jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
     if (jexc != 0) then return 0 end if
   else
     l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index)
@@ -202,7 +202,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(atom this, atom p_index,
     if (jexc != 0) then return 0 end if
     jv = jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
     if (jexc != 0) then return 0 end if
-    jv = jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+    jv = jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
     if (jexc != 0) then return 0 end if
   end if
   l_adjustedBorder = 4
@@ -221,7 +221,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(atom this, atom p_index,
     if (jexc != 0) then return 0 end if
     jv = jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
     if (jexc != 0) then return 0 end if
-    jv = jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+    jv = jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
     if (jexc != 0) then return 0 end if
   else
     l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index)
@@ -234,7 +234,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(atom this, atom p_index,
     if (jexc != 0) then return 0 end if
     jv = jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
     if (jexc != 0) then return 0 end if
-    jv = jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+    jv = jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -253,9 +253,9 @@ end function
 function CommandCurrentSelectionForm__m_append_1__pO(atom this, atom p_item)
   atom l_item = 0, l_result = 0
   l_item = p_item
-  l_result = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item)
+  l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
   if (jexc != 0) then return 0 end if
-  jv = jm_addAt_2__hIO(this, l_result, l_item)
+  jv = jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
   if (jexc != 0) then return 0 end if
   return l_result
   return 0
@@ -281,7 +281,7 @@ function CommandCurrentSelectionForm__m_insert_2__pIO(atom this, atom p_itemNum,
   atom l_itemNum = 0, l_item = 0
   l_itemNum = p_itemNum
   l_item = p_item
-  jv = ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+  jv = ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -290,7 +290,7 @@ function CommandCurrentSelectionForm__m_set_2__pIO(atom this, atom p_itemNum, at
   atom l_itemNum = 0, l_item = 0
   l_itemNum = p_itemNum
   l_item = p_item
-  jv = ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+  jv = ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -298,9 +298,9 @@ end function
 function CommandCurrentSelectionForm__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+  jv = ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -312,9 +312,9 @@ function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(atom this, atom p_gr
   l_item = p_item
   l_x = p_x
   l_y = p_y
-  jv = jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+  return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
   return 0
   return 0
 end function
@@ -325,9 +325,9 @@ function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(atom this,
   l_item = p_item
   l_x = p_x
   l_y = p_y
-  jv = jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+  return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
   return 0
   return 0
 end function

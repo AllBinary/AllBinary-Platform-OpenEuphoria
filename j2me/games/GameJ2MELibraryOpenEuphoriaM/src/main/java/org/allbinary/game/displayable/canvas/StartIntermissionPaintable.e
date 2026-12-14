@@ -46,7 +46,7 @@ function StartIntermissionPaintable__init_4(atom this, atom p_gameCanvas, atom p
   jv = StartIntermissionPaintable__uset_stringArray(this, l_stringArray)
   jv = StartIntermissionPaintable__uset_lastWidth(this, jr_newArray(jr_alen(StartIntermissionPaintable__uget_stringArray(this))))
   if (jexc != 0) then return 0 end if
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   jv = StartIntermissionPaintable__uset_color(this, jm_intValue_0(l_basicColor))
   if (jexc != 0) then return 0 end if
@@ -78,9 +78,9 @@ function StartIntermissionPaintable__m_updateMeasurement_1__pO(atom this, atom p
   return 0
 end function
 function StartIntermissionPaintable__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_existingFont = 0, l_displayInfo = 0, l_beginWidth = 0, l_index = 0, jfirst_N83722 = 0
+  atom l_graphics = 0, l_existingFont = 0, l_displayInfo = 0, l_beginWidth = 0, l_index = 0, jfirst_N83800 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_existingFont = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
@@ -92,12 +92,12 @@ function StartIntermissionPaintable__m_paint_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   l_beginWidth = 0
   l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1))
-  jfirst_N83722 = 1
+  jfirst_N83800 = 1
   while 1 do
-    if (not jfirst_N83722) then
+    if (not jfirst_N83800) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N83722 = 0
+    jfirst_N83800 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     if (StartIntermissionPaintable__uget_hasChanged(this) != 0) then
       jv = jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1))
@@ -110,24 +110,24 @@ function StartIntermissionPaintable__m_paint_1__pO(atom this, atom p_graphics)
   end while
   if (jexc != 0) then return 0 end if
   jv = StartIntermissionPaintable__uset_hasChanged(this, 0)
-  jv = jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+  jv = jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function StartIntermissionPaintable__m_update_0(atom this)
-  atom l_level = 0, l_index = 0, jfirst_N84468 = 0
+  atom l_level = 0, l_index = 0, jfirst_N84546 = 0
   l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))))
   if (jexc != 0) then return 0 end if
   jv = jr_aset(StartIntermissionPaintable__uget_stringArray(this), 0, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), StartIntermissionPaintable__uget_BEGIN_LEVEL(this)), l_level)))
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1))
-  jfirst_N84468 = 1
+  jfirst_N84546 = 1
   while 1 do
-    if (not jfirst_N84468) then
+    if (not jfirst_N84546) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N84468 = 0
+    jfirst_N84546 = 0
     if (not ((l_index >= 1) != 0)) then exit end if
     jv = jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this))
     if (jexc != 0) then exit end if

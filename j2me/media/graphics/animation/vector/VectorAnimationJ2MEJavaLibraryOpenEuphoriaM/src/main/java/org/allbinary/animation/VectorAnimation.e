@@ -54,7 +54,7 @@ function VectorAnimation__init_3(atom this, atom p_currentPoints, atom p_basicCo
   jv = VectorAnimation__initFields(this)
   jv = jm_setPoints_1__hA(this, l_currentPoints)
   if (jexc != 0) then return 0 end if
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -79,7 +79,7 @@ function VectorAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   if (jt_0 != 0) then
     l_changed = 1
   end if
-  jv = IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   if (l_changed != 0) then
     jv = jm_updateModifiers_0(this)
@@ -99,7 +99,7 @@ function VectorAnimation__m_changeBasicColor_1__pO(atom this, atom p_basicColor)
   if (jt_0 != 0) then
     l_changed = 1
   end if
-  jv = IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+  jv = IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   if (l_changed != 0) then
     jv = jm_updateModifiers_0(this)
@@ -231,7 +231,7 @@ function VectorAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x
   l_y = p_y
   jv = jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+  jv = jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

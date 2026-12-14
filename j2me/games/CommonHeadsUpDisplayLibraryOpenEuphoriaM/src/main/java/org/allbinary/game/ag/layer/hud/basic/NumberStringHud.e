@@ -54,9 +54,9 @@ function NumberStringHud__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   l_graphics = p_graphics
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font))))
+  jv = NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))))
   if (jexc != 0) then return 0 end if
-  jv = BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -109,7 +109,7 @@ function NumberStringHud__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_charArray = NumberStringHud__uget_PREPEND_STRING(this)
   l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this))

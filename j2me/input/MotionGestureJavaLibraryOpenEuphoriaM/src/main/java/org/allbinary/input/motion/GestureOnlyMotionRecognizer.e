@@ -70,7 +70,7 @@ function GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII(atom th
   if (jexc != 0) then return 0 end if
   jv = jm_setY_1__hI(l_point, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+  jv = jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -87,7 +87,7 @@ function GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII(atom this
   if (jexc != 0) then return 0 end if
   jv = jm_setY_1__hI(l_point, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+  jv = jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -104,7 +104,7 @@ function GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(atom 
   if (jexc != 0) then return 0 end if
   jv = jm_setY_1__hI(l_point, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+  jv = jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -55,7 +55,7 @@ end function
 function PositionWidget__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this))
+  jv = BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

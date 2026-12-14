@@ -66,7 +66,7 @@ function HighScoreTextBox__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -119,9 +119,9 @@ end function
 function HighScoreTextBox__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = CustomTextBox__m_paint_1__hO(this, l_graphics)
+  jv = CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

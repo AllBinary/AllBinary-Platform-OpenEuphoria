@@ -52,7 +52,7 @@ function DisplayChangeEventHandler__m_process_2__pOO(atom this, atom p_eventObje
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_displayChangeEventListener = l_eventListenerInterface
-  jv = jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+  jv = jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

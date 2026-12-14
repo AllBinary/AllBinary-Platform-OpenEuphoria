@@ -41,7 +41,7 @@ function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(atom th
   atom l_gameKeyEvent = 0, jt_0 = 0, l_e = 0
   l_gameKeyEvent = p_gameKeyEvent
   while 1 do
-    jv = CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    jv = CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (jexc != 0) then exit end if
     if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0) then
       jv = jm_processInputList_0(this)
@@ -69,7 +69,7 @@ function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(atom thi
   atom l_gameKeyEvent = 0, jt_0 = 0, l_e = 0
   l_gameKeyEvent = p_gameKeyEvent
   while 1 do
-    jv = CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    jv = CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (jexc != 0) then exit end if
     if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0) then
       jv = jm_processInputList_0(this)
@@ -97,7 +97,7 @@ function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(atom this,
   atom l_gameKeyEvent = 0, jt_0 = 0, l_e = 0
   l_gameKeyEvent = p_gameKeyEvent
   while 1 do
-    jv = CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    jv = CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (jexc != 0) then exit end if
     if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0) then
       jv = jm_processInputList_0(this)
@@ -125,7 +125,7 @@ function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(atom t
   atom l_motionGestureEvent = 0, jt_0 = 0, l_e = 0
   l_motionGestureEvent = p_motionGestureEvent
   while 1 do
-    jv = CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+    jv = CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if (jexc != 0) then exit end if
     if (jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) != 0) then
       jv = jm_processInputList_0(this)

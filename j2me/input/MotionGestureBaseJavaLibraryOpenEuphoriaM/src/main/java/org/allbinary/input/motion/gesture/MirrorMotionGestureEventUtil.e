@@ -60,9 +60,9 @@ function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(atom this, atom p
   if (jexc != 0) then return 0 end if
   l_mirroredCurrentPoint = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)))
   if (jexc != 0) then return 0 end if
-  jv = jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+  jv = jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
   if (jexc != 0) then return 0 end if
-  jv = jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+  jv = jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
   if (jexc != 0) then return 0 end if
   return l_event
   return 0

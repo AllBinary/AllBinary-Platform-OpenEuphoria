@@ -38,7 +38,7 @@ function SingleAnalogControllerVisitor__m_process_2__pOO(atom this, atom p_allbi
   l_analogLocationInputProcessor = p_analogLocationInputProcessor
   l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+  jv = jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

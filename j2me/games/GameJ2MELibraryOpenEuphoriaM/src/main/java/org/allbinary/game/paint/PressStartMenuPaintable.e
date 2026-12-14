@@ -61,7 +61,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(atom this, atom p_gr
   if (jexc != 0) then return 0 end if
   jv = PressStartMenuPaintable__uset_beginWidth(this, jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1))
   if (jexc != 0) then return 0 end if
-  jv = PressStartMenuPaintable__uset_line(this, ji((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font))) + jishr(jm_getHeight_0(l_font), 1))))
+  jv = PressStartMenuPaintable__uset_line(this, ji((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))) + jishr(jm_getHeight_0(l_font), 1))))
   if (jexc != 0) then return 0 end if
   jv = PressStartMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
   if (jexc != 0) then return 0 end if
@@ -81,7 +81,7 @@ function PressStartMenuPaintable__m_paint_1__pO(atom this, atom p_graphics)
     end if
   end if
   if (jm_isFlash_0(this) != 0) then
-    jv = jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
+    jv = jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
     if (jexc != 0) then return 0 end if
     jv = jm_drawString_4__hSIII(l_graphics, PressStartMenuPaintable__uget_startString(this), ji((jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_beginWidth(this))), ji((jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_line(this))), PressStartMenuPaintable__uget_anchor(this))
     if (jexc != 0) then return 0 end if

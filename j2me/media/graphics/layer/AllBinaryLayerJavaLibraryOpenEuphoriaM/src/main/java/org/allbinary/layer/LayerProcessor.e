@@ -58,21 +58,21 @@ function LayerProcessor__m_getLayerManager_0(atom this)
   return 0
 end function
 function LayerProcessor__m_process_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_layerManager = 0, l_size = 0, l_index = 0, jfirst_N69925 = 0
+  atom l_allBinaryLayerManager = 0, l_layerManager = 0, l_size = 0, l_index = 0, jfirst_N69940 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_layerManager = jm_getLayerManager_0(this)
   if (jexc != 0) then return 0 end if
   l_size = jm_getSize_0(l_layerManager)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N69925 = 1
+  jfirst_N69940 = 1
   while 1 do
-    if (not jfirst_N69925) then
+    if (not jfirst_N69940) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69925 = 0
+    jfirst_N69940 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
+    jv = jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

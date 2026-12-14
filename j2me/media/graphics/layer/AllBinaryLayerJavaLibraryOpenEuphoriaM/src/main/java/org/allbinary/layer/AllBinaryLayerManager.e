@@ -50,15 +50,15 @@ function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(atom this, atom p
   return 0
 end function
 function AllBinaryLayerManager__m_log_0(atom this)
-  atom l_size = 0, l_index = 0, jfirst_N70008 = 0, l_layerProcessorInterface = 0
+  atom l_size = 0, l_index = 0, jfirst_N70023 = 0, l_layerProcessorInterface = 0
   l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
   l_index = 0
-  jfirst_N70008 = 1
+  jfirst_N70023 = 1
   while 1 do
-    if (not jfirst_N70008) then
+    if (not jfirst_N70023) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70008 = 0
+    jfirst_N70023 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
     if (jexc != 0) then exit end if
@@ -70,10 +70,10 @@ end function
 function AllBinaryLayerManager__m_append_1__pO(atom this, atom p_layerInterface)
   atom l_layerInterface = 0
   l_layerInterface = p_layerInterface
-  if (((jm_contains_1__hO(this, l_layerInterface) != 0) = 0) != 0) then
-    jv = jm_appendProcessors_1__hO(this, l_layerInterface)
+  if (((jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) != 0) = 0) != 0) then
+    jv = jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
     if (jexc != 0) then return 0 end if
-    jv = LayerManager__m_append_1__hO(this, l_layerInterface)
+    jv = LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -83,33 +83,33 @@ function AllBinaryLayerManager__m_appendAt_2__pOI(atom this, atom p_layerInterfa
   atom l_layerInterface = 0, l_index = 0
   l_layerInterface = p_layerInterface
   l_index = p_index
-  if (((jm_contains_1__hO(this, l_layerInterface) != 0) = 0) != 0) then
-    jv = jm_appendProcessors_1__hO(this, l_layerInterface)
+  if (((jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) != 0) = 0) != 0) then
+    jv = jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
     if (jexc != 0) then return 0 end if
-    jv = LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index)
+    jv = LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
     if (jexc != 0) then return 0 end if
   end if
   return 0
   return 0
 end function
 function AllBinaryLayerManager__m_appendProcessors_1__pO(atom this, atom p_layerInterface)
-  atom l_layerInterface = 0, l_layerProcessorInterface = 0, l_index = 0, jfirst_N70619 = 0
+  atom l_layerInterface = 0, l_layerProcessorInterface = 0, l_index = 0, jfirst_N70634 = 0
   l_layerInterface = p_layerInterface
-  jv = jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
+  jv = jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_fireEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_createLayerManagerEvent(this))
   if (jexc != 0) then return 0 end if
   l_layerProcessorInterface = 0
   l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-  jfirst_N70619 = 1
+  jfirst_N70634 = 1
   while 1 do
-    jfirst_N70619 = 0
+    jfirst_N70634 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
     if (jexc != 0) then exit end if
-    if (jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface) != 0) then
-      jv = jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+    if (jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface) != 0) then
+      jv = jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
       if (jexc != 0) then exit end if
     end if
   end while
@@ -118,41 +118,41 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(atom this, atom p_layer
   return 0
 end function
 function AllBinaryLayerManager__m_remove_1__pO(atom this, atom p_layerInterface)
-  atom l_layerInterface = 0, l_layerProcessorInterface = 0, l_index = 0, jfirst_N70987 = 0
+  atom l_layerInterface = 0, l_layerProcessorInterface = 0, l_index = 0, jfirst_N71002 = 0
   l_layerInterface = p_layerInterface
-  jv = jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
+  jv = jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_fireDeleteEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_deleteLayerManagerEvent(this))
   if (jexc != 0) then return 0 end if
   l_layerProcessorInterface = 0
   l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-  jfirst_N70987 = 1
+  jfirst_N71002 = 1
   while 1 do
-    jfirst_N70987 = 0
+    jfirst_N71002 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+    jv = jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = LayerManager__m_remove_1__hO(this, l_layerInterface)
+  jv = LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function AllBinaryLayerManager__m_process_0(atom this)
-  atom l_layerProcessorInterface = 0, l_size = 0, l_index = 0, jfirst_N71317 = 0
+  atom l_layerProcessorInterface = 0, l_size = 0, l_index = 0, jfirst_N71332 = 0
   l_layerProcessorInterface = 0
   l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
   l_index = 0
-  jfirst_N71317 = 1
+  jfirst_N71332 = 1
   while 1 do
-    if (not jfirst_N71317) then
+    if (not jfirst_N71332) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71317 = 0
+    jfirst_N71332 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
     if (jexc != 0) then exit end if
@@ -164,16 +164,16 @@ function AllBinaryLayerManager__m_process_0(atom this)
   return 0
 end function
 function AllBinaryLayerManager__m_cleanup_0(atom this)
-  atom l_layerProcessorInterface = 0, l_size = 0, l_index = 0, jfirst_N71574 = 0
+  atom l_layerProcessorInterface = 0, l_size = 0, l_index = 0, jfirst_N71589 = 0
   l_layerProcessorInterface = 0
   l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
   l_index = 0
-  jfirst_N71574 = 1
+  jfirst_N71589 = 1
   while 1 do
-    if (not jfirst_N71574) then
+    if (not jfirst_N71589) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71574 = 0
+    jfirst_N71589 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index)
     if (jexc != 0) then exit end if

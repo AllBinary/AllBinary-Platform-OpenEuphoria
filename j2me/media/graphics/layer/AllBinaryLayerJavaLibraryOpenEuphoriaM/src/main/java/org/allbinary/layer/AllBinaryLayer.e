@@ -139,7 +139,7 @@ end function
 function AllBinaryLayer__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = Layer__m_paint_1__hO(this, l_graphics)
+  jv = Layer__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -311,7 +311,7 @@ function AllBinaryLayer__m_toString_0(atom this)
   atom l_stringBuffer = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_toStringAppend_1__hO(this, l_stringBuffer)
+  jv = jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
   if (jexc != 0) then return 0 end if
   return jm_toString_0(l_stringBuffer)
   return 0

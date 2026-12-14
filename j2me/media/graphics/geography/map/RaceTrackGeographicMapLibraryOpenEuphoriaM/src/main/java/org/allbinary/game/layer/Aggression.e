@@ -27,11 +27,11 @@ function Aggression__init_3(atom this, atom p_ram, atom p_projectile, atom p_dro
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = Aggression__initFields(this)
-  jv = jm_setRam_1__hO(this, l_ram)
+  jv = jm_setRam_1__hO__xInteger(this, l_ram)
   if (jexc != 0) then return 0 end if
-  jv = jm_setProjectile_1__hO(this, l_projectile)
+  jv = jm_setProjectile_1__hO__xInteger(this, l_projectile)
   if (jexc != 0) then return 0 end if
-  jv = jm_setDrops_1__hO(this, l_drops)
+  jv = jm_setDrops_1__hO__xInteger(this, l_drops)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

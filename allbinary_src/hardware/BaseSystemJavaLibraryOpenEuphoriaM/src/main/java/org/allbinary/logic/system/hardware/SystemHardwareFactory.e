@@ -59,7 +59,7 @@ function SystemHardwareFactory__m_getInstance_1__pO(atom this, atom p_operatingS
   l_operatingSystemInterface = p_operatingSystemInterface
   while 1 do
     if ((SystemHardwareFactory__uget_hardwareInterface(this) = NoHardware__s_getInstance_0()) != 0) then
-      jv = SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+      jv = SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
       if (jexc != 0) then exit end if
     end if
     jv = jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str(jls_d93cf0ddf0db83b9), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)))

@@ -149,7 +149,7 @@ function BasicTouchInputFactory__m_updateAllFromList_2__pOO(atom this, atom p_li
     if (not ((l_index >= 0) != 0)) then exit end if
     l_touchButtonInput = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+    jv = jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

@@ -41,7 +41,7 @@ end function
 function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(atom this, atom p_motionGestureEvent)
   atom l_motionGestureEvent = 0
   l_motionGestureEvent = p_motionGestureEvent
-  jv = jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
+  jv = jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

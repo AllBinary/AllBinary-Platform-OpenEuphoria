@@ -32,13 +32,13 @@ function BasicRandomAIFactory__m_getInstance_3__pOOO(atom this, atom p_hashtable
   l_hashtable = p_hashtable
   l_ownerLayerInterface = p_ownerLayerInterface
   l_gameInput = p_gameInput
-  l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+  l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
   if (jexc != 0) then return 0 end if
   if ((l_visitor = 0) != 0) then
     jv = jthrow(Exception__new_1(jr_str(jls_cc7d01830aa37496)))
     if (jexc != 0) then return 0 end if
   end if
-  l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+  l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
   if (jexc != 0) then return 0 end if
   return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor)
   return 0

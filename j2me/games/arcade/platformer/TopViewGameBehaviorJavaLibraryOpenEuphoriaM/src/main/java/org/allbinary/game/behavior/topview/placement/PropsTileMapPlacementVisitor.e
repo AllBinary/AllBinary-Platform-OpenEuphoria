@@ -33,7 +33,7 @@ function PropsTileMapPlacementVisitor__new_0()
   return 0
 end function
 function PropsTileMapPlacementVisitor__m_visit_2__pOA(atom this, atom p_lastMap, atom p_mapData)
-  atom l_lastMap = 0, l_mapData = 0, l_layerIndex = 0, l_tileLayer = 0, l_mapArray = 0, l_size = 0, l_size2 = 0, l_index = 0, jfirst_N70340 = 0, l_index2 = 0, jfirst_N70348 = 0, l_randomInt = 0
+  atom l_lastMap = 0, l_mapData = 0, l_layerIndex = 0, l_tileLayer = 0, l_mapArray = 0, l_size = 0, l_size2 = 0, l_index = 0, jfirst_N70367 = 0, l_index2 = 0, jfirst_N70375 = 0, l_randomInt = 0
   l_lastMap = p_lastMap
   l_mapData = p_mapData
   l_layerIndex = 0
@@ -45,20 +45,20 @@ function PropsTileMapPlacementVisitor__m_visit_2__pOA(atom this, atom p_lastMap,
   l_size2 = jr_alen(jr_aget(l_mapData, 0))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N70340 = 1
+  jfirst_N70367 = 1
   while 1 do
-    if (not jfirst_N70340) then
+    if (not jfirst_N70367) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70340 = 0
+    jfirst_N70367 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_index2 = 0
-    jfirst_N70348 = 1
+    jfirst_N70375 = 1
     while 1 do
-      if (not jfirst_N70348) then
+      if (not jfirst_N70375) then
         l_index2 = ji((l_index2 + 1))
       end if
-      jfirst_N70348 = 0
+      jfirst_N70375 = 0
       if (not ((l_index2 < l_size2) != 0)) then exit end if
       if ((jr_aget(jr_aget(l_mapArray, l_index), l_index2) = 14) != 0) then
       else
@@ -137,7 +137,7 @@ function PropsTileMapPlacementVisitor__m_visit_2__pOA(atom this, atom p_lastMap,
   return 0
 end function
 function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(atom this, atom p_mapArray, atom p_mapData, atom p_index, atom p_index2)
-  atom l_mapArray = 0, l_mapData = 0, l_index = 0, l_index2 = 0, l_commonStrings = 0, l_countX = 0, l_countY = 0, l_index3 = 0, l_index4 = 0, jfirst_N71962 = 0, jt_0 = 0, l_index5 = 0, jfirst_N72182 = 0, l_index6 = 0, jfirst_N72190 = 0, jt_1 = 0
+  atom l_mapArray = 0, l_mapData = 0, l_index = 0, l_index2 = 0, l_commonStrings = 0, l_countX = 0, l_countY = 0, l_index3 = 0, l_index4 = 0, jfirst_N71989 = 0, jt_0 = 0, l_index5 = 0, jfirst_N72209 = 0, l_index6 = 0, jfirst_N72217 = 0, jt_1 = 0
   atom l_x = 0, l_y = 0, jt_2 = 0, jt_3 = 0
   l_mapArray = p_mapArray
   l_mapData = p_mapData
@@ -149,12 +149,12 @@ function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(atom this, atom p_mapAr
   l_countY = 0
   l_index3 = ji((l_index - 1))
   l_index4 = ji((l_index2 - 1))
-  jfirst_N71962 = 1
+  jfirst_N71989 = 1
   while 1 do
-    if (not jfirst_N71962) then
+    if (not jfirst_N71989) then
       l_index4 = ji((l_index4 - 1))
     end if
-    jfirst_N71962 = 0
+    jfirst_N71989 = 0
     if (not ((l_index4 > 0) != 0)) then exit end if
     l_index3 = ji((l_index3 - 1))
     if ((((l_index3 < 0) != 0) or ((l_index4 < 0) != 0)) != 0) then return 0 end if
@@ -165,20 +165,20 @@ function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(atom this, atom p_mapAr
     if (jt_0 != 0) then
       if ((((l_countX > 10) != 0) and ((l_countY > 10) != 0)) != 0) then
         l_index5 = ji((l_index3 + 1))
-        jfirst_N72182 = 1
+        jfirst_N72209 = 1
         while 1 do
-          if (not jfirst_N72182) then
+          if (not jfirst_N72209) then
             l_index5 = ji((l_index5 + 1))
           end if
-          jfirst_N72182 = 0
+          jfirst_N72209 = 0
           if (not ((l_index5 < ji((l_index - 1))) != 0)) then exit end if
           l_index6 = ji((l_index4 + 1))
-          jfirst_N72190 = 1
+          jfirst_N72217 = 1
           while 1 do
-            if (not jfirst_N72190) then
+            if (not jfirst_N72217) then
               l_index6 = ji((l_index6 + 1))
             end if
-            jfirst_N72190 = 0
+            jfirst_N72217 = 0
             if (not ((l_index6 < ji((l_index2 - 1))) != 0)) then exit end if
             jt_1 = ((jr_aget(jr_aget(l_mapArray, l_index5), l_index6) != 14) != 0)
             if not jt_1 then

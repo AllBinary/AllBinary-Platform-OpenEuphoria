@@ -47,7 +47,7 @@ function EndGameProcessor__m_process_0(atom this)
         if ((l_highScores != NullHighScoresSingletonFactory__s_getInstance_0()) != 0) then
           jv = jm_selectHighScores_0(l_highScoresBase)
           if (jexc != 0) then return 0 end if
-          jv = jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
+          jv = jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
           if (jexc != 0) then return 0 end if
           jv = jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
           if (jexc != 0) then return 0 end if

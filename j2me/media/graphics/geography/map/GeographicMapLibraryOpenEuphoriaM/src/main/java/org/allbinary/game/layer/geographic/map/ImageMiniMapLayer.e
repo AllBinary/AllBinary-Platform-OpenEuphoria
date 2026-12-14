@@ -52,7 +52,7 @@ function ImageMiniMapLayer__m_paint_1__pO(atom this, atom p_graphics)
   l_graphics = p_graphics
   jv = jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_paintDots_1__hO(this, l_graphics)
+  jv = jm_paintDots_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

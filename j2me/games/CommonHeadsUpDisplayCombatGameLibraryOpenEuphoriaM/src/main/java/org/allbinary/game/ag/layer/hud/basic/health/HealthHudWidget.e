@@ -115,7 +115,7 @@ end function
 function HealthHudWidget__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_index = 0, jfirst_N71174 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_index = 0
   jfirst_N71174 = 1
@@ -126,7 +126,7 @@ function HealthHudWidget__m_paint_1__pO(atom this, atom p_graphics)
     jfirst_N71174 = 0
     if (not ((l_index < HealthHudWidget__uget_max(this)) != 0)) then exit end if
     if (jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))) != 0) then
-      jv = jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+      jv = jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
       if (jexc != 0) then exit end if
     end if
   end while

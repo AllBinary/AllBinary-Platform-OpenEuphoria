@@ -49,9 +49,9 @@ function RaceTrackPickupLayer__m_setTiledLayer_1__pO(atom this, atom p_tiledLaye
   l_tiledLayer = p_tiledLayer
   l_viewPosition = jm_getViewPosition_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+  jv = jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
   if (jexc != 0) then return 0 end if
-  jv = jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this)
+  jv = jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

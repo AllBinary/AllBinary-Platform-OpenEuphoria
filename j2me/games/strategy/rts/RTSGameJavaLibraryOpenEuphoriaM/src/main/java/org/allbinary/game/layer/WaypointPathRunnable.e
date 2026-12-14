@@ -44,7 +44,7 @@ function WaypointPathRunnable__m_run_0(atom this)
       jv = jthrow(Exception__new_1(jr_str(jls_e2e492a3ba733437)))
       if (jexc != 0) then exit end if
     end if
-    jv = jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
+    jv = jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
     if (jexc != 0) then exit end if
     jv = jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this))
     if (jexc != 0) then exit end if

@@ -51,26 +51,26 @@ function CustomMapGenerator__new_1(atom p_raceTrackGeographicMap)
   return 0
 end function
 function CustomMapGenerator__m_copyMapIntoCustomMap_0(atom this)
-  atom l_mapArray = 0, l_startIndex2 = 0, l_index = 0, jfirst_N77438 = 0, l_index2 = 0, jfirst_N77446 = 0
+  atom l_mapArray = 0, l_startIndex2 = 0, l_index = 0, jfirst_N77453 = 0, l_index2 = 0, jfirst_N77461 = 0
   l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)))
   if (jexc != 0) then return 0 end if
   l_startIndex2 = ji((jr_alen(jr_aget(l_mapArray, 0)) - 1))
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(l_mapArray) - 1))
-  jfirst_N77438 = 1
+  jfirst_N77453 = 1
   while 1 do
-    if (not jfirst_N77438) then
+    if (not jfirst_N77453) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N77438 = 0
+    jfirst_N77453 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_index2 = l_startIndex2
-    jfirst_N77446 = 1
+    jfirst_N77461 = 1
     while 1 do
-      if (not jfirst_N77446) then
+      if (not jfirst_N77461) then
         l_index2 = ji((l_index2 - 1))
       end if
-      jfirst_N77446 = 0
+      jfirst_N77461 = 0
       if (not ((l_index2 >= 0) != 0)) then exit end if
       jv = jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
       if (jexc != 0) then exit end if
@@ -92,8 +92,8 @@ function CustomMapGenerator__m_getCustomType_3__pIII(atom this, atom p_column, a
   if (jexc != 0) then return 0 end if
   l_cellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)
   if (jexc != 0) then return 0 end if
-  if (jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) != 0) then
-    l_layer = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
+  if (jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) != 0) then
+    l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
     if (jexc != 0) then return 0 end if
     if ((l_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) != 0) then return l_emptyType end if
     l_rtsLayer = l_layer

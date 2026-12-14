@@ -77,7 +77,7 @@ function BaseGameBehavior__m_unPause_1__pO(atom this, atom p_allBinaryGameCanvas
     if (jexc != 0) then return 0 end if
     jv = jm_setRunnable_1__hU(l_currentDisplayableFactory, jgetf_gameRunnable(l_allBinaryGameCanvas))
     if (jexc != 0) then return 0 end if
-    jv = jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas)
+    jv = jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -147,7 +147,7 @@ function BaseGameBehavior__m_setHighScore_6__pOOSLZZ(atom this, atom p_abeClient
   l_score = p_score
   l_autoSubmit = p_autoSubmit
   l_isLast = p_isLast
-  jv = jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+  jv = jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

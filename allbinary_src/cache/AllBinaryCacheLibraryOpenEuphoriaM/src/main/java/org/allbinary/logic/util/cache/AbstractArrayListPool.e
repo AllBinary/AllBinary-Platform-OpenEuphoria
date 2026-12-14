@@ -53,7 +53,7 @@ end function
 function AbstractArrayListPool__m_add_1__pO(atom this, atom p_cacheableInterface)
   atom l_cacheableInterface = 0
   l_cacheableInterface = p_cacheableInterface
-  jv = jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
+  jv = jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

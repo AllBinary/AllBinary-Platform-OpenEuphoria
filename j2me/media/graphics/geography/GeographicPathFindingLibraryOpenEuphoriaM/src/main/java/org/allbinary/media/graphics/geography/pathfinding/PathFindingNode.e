@@ -25,7 +25,7 @@ function PathFindingNode__init_2(atom this, atom p_parent, atom p_geographicMapC
   if (jexc != 0) then return 0 end if
   jv = PathFindingNode__initFields(this)
   jv = PathFindingNode__uset_parent(this, l_parent)
-  jv = jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition)
+  jv = jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
   if (jexc != 0) then return 0 end if
   if ((PathFindingNode__uget_geographicMapCellPosition(this) = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) != 0) then
     jv = jthrow(Exception__new_1(jr_str(jls_a204dc986b60b31e)))

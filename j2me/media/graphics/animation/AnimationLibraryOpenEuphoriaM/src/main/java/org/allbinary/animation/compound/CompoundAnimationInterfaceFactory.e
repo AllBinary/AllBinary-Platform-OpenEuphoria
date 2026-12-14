@@ -87,7 +87,7 @@ function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(atom this, a
     end if
     jfirst_N67688 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+    jv = jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

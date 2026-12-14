@@ -38,7 +38,7 @@ function ARectangleFilledAnimation__m_paintXY_3__pOII(atom this, atom p_graphics
   l_graphics = p_graphics
   l_unusedX = p_unusedX
   l_unusedY = p_unusedY
-  jv = RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this))
+  jv = RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

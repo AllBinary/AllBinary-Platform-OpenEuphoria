@@ -65,7 +65,7 @@ end function
 function ImageCopyUtil__m_createImageForRotation_1__pO(atom this, atom p_originalImage)
   atom l_originalImage = 0
   l_originalImage = p_originalImage
-  return jm_createImage_1__hO(this, l_originalImage)
+  return jm_createImage_1__hO__xImage(this, l_originalImage)
   return 0
   return 0
 end function
@@ -80,7 +80,7 @@ function ImageCopyUtil__m_createImage_1__pO(atom this, atom p_originalImage)
   l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
   if (jexc != 0) then return 0 end if
   if (jm_isMutable_0(l_image) != 0) then
-    jv = jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+    jv = jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
     if (jexc != 0) then return 0 end if
     return l_image
   else
@@ -121,7 +121,7 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(atom this, atom p_originalIma
     if (jexc != 0) then return 0 end if
     l_graphics = jm_getGraphics_0(l_image)
     if (jexc != 0) then return 0 end if
-    jv = jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+    jv = jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
     if (jexc != 0) then return 0 end if
     return l_image
   else

@@ -108,7 +108,7 @@ function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(atom this, ato
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hO(this, GameInputMappingInstructionsCanvas__sget_CLOSE())
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -116,9 +116,9 @@ end function
 function GameInputMappingInstructionsCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_halfWidth = 0, l_beginWidth = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this))
   if (jexc != 0) then return 0 end if
@@ -130,7 +130,7 @@ function GameInputMappingInstructionsCanvas__m_paint_1__pO(atom this, atom p_gra
   if (jexc != 0) then return 0 end if
   jv = jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this)), GameInputMappingInstructionsCanvas__uget_fontHeight(this), l_halfWidth, ji((3 * GameInputMappingInstructionsCanvas__uget_fontHeight(this))))
   if (jexc != 0) then return 0 end if
-  jv = GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+  jv = GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -120,7 +120,7 @@ function AbFileSystem__m_readAsString_2__pSA(atom this, atom p_fileName, atom p_
   end if
   jsave_N70261 = jexc
   jexc = 0
-  jv = jm_close_1__hO(this, l_closeable)
+  jv = jm_close_1__hO__xAny(this, l_closeable)
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
     jexc = jsave_N70261

@@ -35,18 +35,18 @@ function ArrayAI__new_3(atom p_artificialIntelligenceInterface, atom p_ownerLaye
   return 0
 end function
 function ArrayAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_size = 0, l_index = 0, jfirst_N70194 = 0
+  atom l_allBinaryLayerManager = 0, l_size = 0, l_index = 0, jfirst_N70209 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
   l_index = 0
-  jfirst_N70194 = 1
+  jfirst_N70209 = 1
   while 1 do
-    if (not jfirst_N70194) then
+    if (not jfirst_N70209) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70194 = 0
+    jfirst_N70209 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
+    jv = jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

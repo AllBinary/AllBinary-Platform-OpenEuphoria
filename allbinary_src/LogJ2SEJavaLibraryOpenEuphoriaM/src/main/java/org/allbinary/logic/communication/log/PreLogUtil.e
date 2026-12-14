@@ -65,7 +65,7 @@ function PreLogUtil__s_putOE_4__pSOSO(atom p_specialMessage, atom p_anyType, ato
     l_className = jr_newString1(jr_classNameOf(l_anyType))
     if (jexc != 0) then return 0 end if
   end if
-  l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+  l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
   if (jexc != 0) then return 0 end if
   jv = jr_print(PreLogUtil__sget_LOG_SUCCESS())
   if (jexc != 0) then return 0 end if
@@ -92,7 +92,7 @@ function PreLogUtil__s_putSE_4__pSSSO(atom p_specialMessage, atom p_className, a
   l_className = p_className
   l_functionName = p_functionName
   l_exception = p_exception
-  l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+  l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
   if (jexc != 0) then return 0 end if
   jv = jr_print(PreLogUtil__sget_LOG_SUCCESS())
   if (jexc != 0) then return 0 end if

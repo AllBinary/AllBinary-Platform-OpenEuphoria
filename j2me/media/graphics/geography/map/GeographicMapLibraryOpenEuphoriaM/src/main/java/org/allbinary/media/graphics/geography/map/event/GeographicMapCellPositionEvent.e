@@ -38,7 +38,7 @@ end function
 function GeographicMapCellPositionEvent__m_init_1__pO(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
-  jv = jm_setSource_1__hO(this, l_anyType)
+  jv = jm_setSource_1__hO__xAny(this, l_anyType)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

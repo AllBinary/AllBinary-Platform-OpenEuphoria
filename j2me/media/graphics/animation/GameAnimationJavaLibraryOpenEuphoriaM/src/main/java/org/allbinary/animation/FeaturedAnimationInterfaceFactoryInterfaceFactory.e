@@ -55,7 +55,7 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS
   return 0
 end function
 function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(atom this, atom p_resource, atom p_x, atom p_y)
-  atom l_resource = 0, l_x = 0, l_y = 0, l_pointFactory = 0, l_list = 0, l_scale = 0, l_size = 0, l_index = 0, jfirst_N69182 = 0, l_featureInterface = 0, l_rectangle = 0
+  atom l_resource = 0, l_x = 0, l_y = 0, l_pointFactory = 0, l_list = 0, l_scale = 0, l_size = 0, l_index = 0, jfirst_N69194 = 0, l_featureInterface = 0, l_rectangle = 0
   l_resource = p_resource
   l_x = p_x
   l_y = p_y
@@ -68,12 +68,12 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__
   l_size = jm_size_0(jm_getList_0(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N69182 = 1
+  jfirst_N69194 = 1
   while 1 do
-    if (not jfirst_N69182) then
+    if (not jfirst_N69194) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69182 = 0
+    jfirst_N69194 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
@@ -104,8 +104,8 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS(atom thi
   return 0
 end function
 function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(atom this, atom p_resource)
-  atom l_resource = 0, l_list = 0, l_resourceTypeAvailableList = 0, l_size = 0, l_featureInterface = 0, l_animationInterfaceFactoryInterface = 0, l_index = 0, jfirst_N70174 = 0, l_NO_ANIMATION_AVAILABLE_FROM = 0, l_FOR_FACTORIES = 0, l_FOR_RESOURCE = 0, l_HAS_KEY = 0, l_RESOURCES_LABEL = 0, l_stringBuffer = 0, l_size2 = 0, jfirst_N71419 = 0
-  atom jfirst_N71660 = 0, jfirst_N70538 = 0, l_result = 0
+  atom l_resource = 0, l_list = 0, l_resourceTypeAvailableList = 0, l_size = 0, l_featureInterface = 0, l_animationInterfaceFactoryInterface = 0, l_index = 0, jfirst_N70186 = 0, l_NO_ANIMATION_AVAILABLE_FROM = 0, l_FOR_FACTORIES = 0, l_FOR_RESOURCE = 0, l_HAS_KEY = 0, l_RESOURCES_LABEL = 0, l_stringBuffer = 0, l_size2 = 0, jfirst_N71431 = 0
+  atom jfirst_N71672 = 0, jfirst_N70550 = 0, l_result = 0
   l_resource = p_resource
   l_list = jm_getList_0(this)
   if (jexc != 0) then return 0 end if
@@ -116,17 +116,17 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
   l_featureInterface = 0
   l_animationInterfaceFactoryInterface = 0
   l_index = 0
-  jfirst_N70174 = 1
+  jfirst_N70186 = 1
   while 1 do
-    if (not jfirst_N70174) then
+    if (not jfirst_N70186) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70174 = 0
+    jfirst_N70186 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
     if (jm_isFeature_0(l_featureInterface) != 0) then
-      jv = jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
+      jv = jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
       if (jexc != 0) then exit end if
       l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource)
       if (jexc != 0) then exit end if
@@ -155,12 +155,12 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
     l_size2 = jm_size_0(l_resourceTypeAvailableList)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N71419 = 1
+    jfirst_N71431 = 1
     while 1 do
-      if (not jfirst_N71419) then
+      if (not jfirst_N71431) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71419 = 0
+      jfirst_N71431 = 0
       if (not ((l_index < l_size2) != 0)) then exit end if
       jv = jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)))
       if (jexc != 0) then exit end if
@@ -173,19 +173,19 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
     jv = jm_append_1__hS(l_stringBuffer, l_resource)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N71660 = 1
+    jfirst_N71672 = 1
     while 1 do
-      if (not jfirst_N71660) then
+      if (not jfirst_N71672) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71660 = 0
+      jfirst_N71672 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
       if (jexc != 0) then exit end if
       l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
       if (jexc != 0) then exit end if
       if (jm_isFeature_0(l_featureInterface) != 0) then
-        jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+        jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
         if (jexc != 0) then exit end if
         jv = jm_append_1__hS(l_stringBuffer, l_HAS_KEY)
         if (jexc != 0) then exit end if
@@ -202,12 +202,12 @@ function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
     l_stringBuffer = StringMaker__new_0()
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N70538 = 1
+    jfirst_N70550 = 1
     while 1 do
-      if (not jfirst_N70538) then
+      if (not jfirst_N70550) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N70538 = 0
+      jfirst_N70550 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
       if (jexc != 0) then exit end if

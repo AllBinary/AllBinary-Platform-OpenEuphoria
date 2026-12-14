@@ -86,7 +86,7 @@ function PacePatrolAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager
   return 0
 end function
 function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(atom this)
-  atom l_directionFactory = 0, l_ownerLayerInterface = 0, l_direction = 0, l_lastTrackingEvent = 0, l_lastTrackingLayerInterface = 0, l_directionCompositeInterface = 0, l_size = 0, l_index = 0, jfirst_N79276 = 0, l_x = 0, l_y = 0, l_yDistance = 0, l_xDistance = 0, l_absXDistance = 0, l_absYDistance = 0, jt_0 = 0
+  atom l_directionFactory = 0, l_ownerLayerInterface = 0, l_direction = 0, l_lastTrackingEvent = 0, l_lastTrackingLayerInterface = 0, l_directionCompositeInterface = 0, l_size = 0, l_index = 0, jfirst_N79412 = 0, l_x = 0, l_y = 0, l_yDistance = 0, l_xDistance = 0, l_absXDistance = 0, l_absYDistance = 0, jt_0 = 0
   atom jt_1 = 0
   l_directionFactory = DirectionFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -99,12 +99,12 @@ function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(atom this)
   l_size = jm_size_0(PacePatrolAI__uget_trackingList(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N79276 = 1
+  jfirst_N79412 = 1
   while 1 do
-    if (not jfirst_N79276) then
+    if (not jfirst_N79412) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N79276 = 0
+    jfirst_N79412 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0)
     if (jexc != 0) then exit end if
@@ -166,7 +166,7 @@ function PacePatrolAI__m_onMovement_1__pO(atom this, atom p_trackingEvent)
   l_trackingEvent = p_trackingEvent
   jv = jm_clear_0(PacePatrolAI__uget_trackingList(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+  jv = jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

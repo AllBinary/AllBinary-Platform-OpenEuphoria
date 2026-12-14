@@ -56,7 +56,7 @@ function PathAnimation__m_nextFrame_0(atom this)
   return 0
 end function
 function PathAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, atom p_y)
-  atom l_graphics = 0, l_x = 0, l_y = 0, l_waypointBehaviorBase = 0, l_geographicMapCellHistory = 0, l_list = 0, l_size = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_tiledLayer = 0, l_geographicMapCellPosition = 0, l_nextPoint = 0, l_point = 0, l_start = 0, l_index = 0, jfirst_N76923 = 0
+  atom l_graphics = 0, l_x = 0, l_y = 0, l_waypointBehaviorBase = 0, l_geographicMapCellHistory = 0, l_list = 0, l_size = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_tiledLayer = 0, l_geographicMapCellPosition = 0, l_nextPoint = 0, l_point = 0, l_start = 0, l_index = 0, jfirst_N76938 = 0
   atom jt_0 = 0, l_e = 0
   l_graphics = p_graphics
   l_x = p_x
@@ -82,12 +82,12 @@ function PathAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, 
         l_point = 0
         l_start = ji((l_size - 2))
         l_index = 0
-        jfirst_N76923 = 1
+        jfirst_N76938 = 1
         while 1 do
-          if (not jfirst_N76923) then
+          if (not jfirst_N76938) then
             l_index = ji((l_index + 1))
           end if
-          jfirst_N76923 = 0
+          jfirst_N76938 = 0
           if (not ((l_index < ji((l_size - 1))) != 0)) then exit end if
           if ((l_index = l_start) != 0) then
             jv = jm_setBasicColorP_1__hO(this, PathAnimation__uget_startColor(this))
@@ -95,7 +95,7 @@ function PathAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, 
             jv = jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
             if (jexc != 0) then exit end if
           else
-            if (jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition) != 0) then
+            if (jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition) != 0) then
               jv = jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
               if (jexc != 0) then exit end if
               jv = jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
@@ -115,7 +115,7 @@ function PathAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, 
           if (jexc != 0) then exit end if
           l_nextPoint = jm_getMidPoint_0(l_geographicMapCellPosition)
           if (jexc != 0) then exit end if
-          jv = jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+          jv = jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
           if (jexc != 0) then exit end if
         end while
         if (jexc != 0) then exit end if

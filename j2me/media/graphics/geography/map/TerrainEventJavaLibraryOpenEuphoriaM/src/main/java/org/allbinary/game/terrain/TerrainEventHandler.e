@@ -39,12 +39,12 @@ function TerrainEventHandler__s_getInstance_1__pO(atom p_anyType)
   atom l_anyType = 0, l_eventHandlerCanBeNull = 0
   jv = TerrainEventHandler__clinit()
   l_anyType = p_anyType
-  l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType)
+  l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType)
   if (jexc != 0) then return 0 end if
   if ((l_eventHandlerCanBeNull = 0) != 0) then
     l_eventHandlerCanBeNull = TerrainEventHandler__new_0()
     if (jexc != 0) then return 0 end if
-    jv = jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+    jv = jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
     if (jexc != 0) then return 0 end if
   end if
   return l_eventHandlerCanBeNull
@@ -70,8 +70,8 @@ end function
 function TerrainEventHandler__m_addListener_1__pO(atom this, atom p_terrainEventListener)
   atom l_terrainEventListener = 0
   l_terrainEventListener = p_terrainEventListener
-  if (((jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)
+  if (((jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -88,26 +88,26 @@ end function
 function TerrainEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function TerrainEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObject)
-  atom l_eventObject = 0, l_index = 0, jfirst_N69420 = 0, l_terrainEventListener = 0, jt_0 = 0, l_e = 0
+  atom l_eventObject = 0, l_index = 0, jfirst_N69463 = 0, l_terrainEventListener = 0, jt_0 = 0, l_e = 0
   l_eventObject = p_eventObject
   l_index = jm_size_0(TerrainEventHandler__uget_list(this))
-  jfirst_N69420 = 1
+  jfirst_N69463 = 1
   while 1 do
-    jfirst_N69420 = 0
+    jfirst_N69463 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     while 1 do
       l_terrainEventListener = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
+      jv = jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -124,7 +124,7 @@ function TerrainEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObject)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -134,7 +134,7 @@ function TerrainEventHandler__m_process_2__pOO(atom this, atom p_eventObject, at
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_terrainEventListenerInterface = l_eventListenerInterface
-  jv = jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
+  jv = jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

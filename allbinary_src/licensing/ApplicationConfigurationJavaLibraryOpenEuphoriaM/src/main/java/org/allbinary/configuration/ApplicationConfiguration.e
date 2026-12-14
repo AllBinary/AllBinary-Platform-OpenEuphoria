@@ -142,7 +142,7 @@ function ApplicationConfiguration__m_read_0(atom this)
   return 0
 end function
 function ApplicationConfiguration__m_write_0(atom this)
-  atom l_closeable = 0, l_fileInputStreamFactory = 0, l_fileOutputStream = 0, l_dataOutputStream = 0, jt_0 = 0, l_e = 0, jsave_N73076 = 0
+  atom l_closeable = 0, l_fileInputStreamFactory = 0, l_fileOutputStream = 0, l_dataOutputStream = 0, jt_0 = 0, l_e = 0, jsave_N73196 = 0
   l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
   while 1 do
     jv = jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jls_eb34348b7bac344a), jm_toString_0(this)), this, jr_str(jls_efb2a684e4afb7d5))
@@ -189,12 +189,12 @@ function ApplicationConfiguration__m_write_0(atom this)
     jv = jthrow(l_e)
     if (jexc != 0) then return 0 end if
   end if
-  jsave_N73076 = jexc
+  jsave_N73196 = jexc
   jexc = 0
-  jv = jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+  jv = jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
   if (jexc != 0) then return 0 end if
   if (jexc = 0) then
-    jexc = jsave_N73076
+    jexc = jsave_N73196
   end if
   if (jexc != 0) then return 0 end if
   return 0
@@ -206,7 +206,7 @@ function ApplicationConfiguration__m_update_1__pO(atom this, atom p_gameFeature)
   if ((l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) != 0) then
     l_features = Features__s_getInstance_0()
     if (jexc != 0) then return 0 end if
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
       if (((jm_isFullscreen_0(this) != 0) = 0) != 0) then
         jv = jm_setFullscreen_1__hZ(this, 1)
         if (jexc != 0) then return 0 end if

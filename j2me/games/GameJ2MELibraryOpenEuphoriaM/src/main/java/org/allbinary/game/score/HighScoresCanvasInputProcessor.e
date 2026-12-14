@@ -43,7 +43,7 @@ end function
 function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+  jv = PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   jv = jm_update_0(this)
   if (jexc != 0) then return 0 end if
@@ -53,7 +53,7 @@ end function
 function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+  jv = PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   jv = jm_update_0(this)
   if (jexc != 0) then return 0 end if
@@ -63,7 +63,7 @@ end function
 function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+  jv = PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   jv = jm_update_0(this)
   if (jexc != 0) then return 0 end if

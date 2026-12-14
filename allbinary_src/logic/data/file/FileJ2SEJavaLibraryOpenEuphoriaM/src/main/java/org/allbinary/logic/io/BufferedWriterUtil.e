@@ -85,7 +85,7 @@ function BufferedWriterUtil__m_overwrite_2__pSS(atom this, atom p_path, atom p_d
       if (jexc != 0) then return 0 end if
     end if
   end if
-  jv = jm_write_2__hOS(this, l_abFile, l_data)
+  jv = jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -118,7 +118,7 @@ function BufferedWriterUtil__m_overwrite_2__pOS(atom this, atom p_abFile, atom p
       if (jexc != 0) then return 0 end if
     end if
   end if
-  jv = jm_write_2__hOS(this, l_abFile, l_data)
+  jv = jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -127,7 +127,7 @@ function BufferedWriterUtil__m_write_2__pOS(atom this, atom p_abFile, atom p_dat
   atom l_abFile = 0, l_data = 0, l_fileOut = 0
   l_abFile = p_abFile
   l_data = p_data
-  l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)))
+  l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)))
   if (jexc != 0) then return 0 end if
   jv = jm_write_3__hSII(l_fileOut, l_data, 0, jm_length_0(l_data))
   if (jexc != 0) then return 0 end if

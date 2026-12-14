@@ -59,7 +59,7 @@ function PathGenerator__m_getInstanceNoCache_3__pOOI(atom this, atom p_geographi
   l_geographicMapInterface = p_geographicMapInterface
   l_pathFindingInfo = p_pathFindingInfo
   l_totalPaths = p_totalPaths
-  l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+  l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
   if (jexc != 0) then return 0 end if
   return l_geographicMapCellPositionBasicArrayList
   return 0
@@ -87,7 +87,7 @@ function PathGenerator__m_create_3__pOOI(atom this, atom p_geographicMapInterfac
   if (jexc != 0) then return 0 end if
   l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo)
   if (jexc != 0) then return 0 end if
-  l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+  l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
   if (jexc != 0) then return 0 end if
   return l_geographicMapCellPositionBasicArrayList
   return 0
@@ -105,7 +105,7 @@ function PathGenerator__m_createN_4__pOOIO(atom this, atom p_geographicMapInterf
   if (jexc != 0) then return 0 end if
   l_geographicPathFinderInterface = jm_getPathFinder_0(l_pathFindingInfo)
   if (jexc != 0) then return 0 end if
-  l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+  l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
   if (jexc != 0) then return 0 end if
   return l_geographicMapCellPositionBasicArrayList
   return 0

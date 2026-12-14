@@ -53,8 +53,8 @@ end function
 function ViewPositionEventHandler__m_addListener_1__pO(atom this, atom p_layerInterface)
   atom l_layerInterface = 0
   l_layerInterface = p_layerInterface
-  if (((jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface)
+  if (((jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -71,26 +71,26 @@ end function
 function ViewPositionEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function ViewPositionEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObject)
-  atom l_eventObject = 0, l_index = 0, jfirst_N69686 = 0, l_layerInterface = 0, jt_0 = 0, l_e = 0
+  atom l_eventObject = 0, l_index = 0, jfirst_N69701 = 0, l_layerInterface = 0, jt_0 = 0, l_e = 0
   l_eventObject = p_eventObject
   l_index = jm_size_0(ViewPositionEventHandler__uget_list(this))
-  jfirst_N69686 = 1
+  jfirst_N69701 = 1
   while 1 do
-    jfirst_N69686 = 0
+    jfirst_N69701 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     while 1 do
       l_layerInterface = jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject)
+      jv = jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -107,7 +107,7 @@ function ViewPositionEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObje
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -117,7 +117,7 @@ function ViewPositionEventHandler__m_process_2__pOO(atom this, atom p_eventObjec
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_viewPositionEventListenerInterface = l_eventListenerInterface
-  jv = jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject)
+  jv = jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -80,7 +80,7 @@ function AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(atom this, atom
     if (jexc != 0) then return 0 end if
     jv = jm_setY_1__hI(l_point, l_y)
     if (jexc != 0) then return 0 end if
-    jv = jm_processPressedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+    jv = jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -101,7 +101,7 @@ function AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(atom this, atom p
     if (jexc != 0) then return 0 end if
     jv = jm_setY_1__hI(l_point, l_y)
     if (jexc != 0) then return 0 end if
-    jv = jm_processReleasedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+    jv = jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
     if (jexc != 0) then return 0 end if
   end if
   if (AllMotionRecognizer__uget_touchButtonProcessing(this) != 0) then
@@ -127,7 +127,7 @@ function AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(atom this, at
     if (jexc != 0) then return 0 end if
     jv = jm_setY_1__hI(l_point, l_y)
     if (jexc != 0) then return 0 end if
-    jv = jm_processDraggedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+    jv = jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -152,7 +152,7 @@ function AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(atom this, atom
     if (jexc != 0) then return 0 end if
     jv = jm_setY_1__hI(l_point, l_y)
     if (jexc != 0) then return 0 end if
-    jv = jm_processMovedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+    jv = jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -170,7 +170,7 @@ function AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(atom this, a
   if (jexc != 0) then return 0 end if
   jv = jm_setY_1__hI(l_point, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_processScrolledMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
+  jv = jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

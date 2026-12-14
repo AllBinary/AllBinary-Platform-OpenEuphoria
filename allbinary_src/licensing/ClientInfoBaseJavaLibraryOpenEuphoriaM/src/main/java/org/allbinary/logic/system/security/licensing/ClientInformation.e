@@ -121,7 +121,7 @@ function ClientInformation__m_toHashtable_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem))
   if (jexc != 0) then return 0 end if
-  l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+  l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
   if (jexc != 0) then return 0 end if
   l_hardwareString = jm_toString_0(l_hardwareInterface)
   if (jexc != 0) then return 0 end if
@@ -143,7 +143,7 @@ function ClientInformation__m_isSameId_1__pS(atom this, atom p_alicenseId)
   return 0
 end function
 function ClientInformation__m_isLargerOrDifferentServerList_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_size = 0, l_currentSize = 0, l_index = 0, jfirst_N89900 = 0, l_newServerName = 0, l_index2 = 0, jfirst_N89982 = 0, l_nextOldServerName = 0
+  atom l_list = 0, l_size = 0, l_currentSize = 0, l_index = 0, jfirst_N89949 = 0, l_newServerName = 0, l_index2 = 0, jfirst_N90031 = 0, l_nextOldServerName = 0
   l_list = p_list
   l_size = ji((jm_size_0(l_list) - 1))
   if (jexc != 0) then return 0 end if
@@ -151,22 +151,22 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO(atom this, ato
   if (jexc != 0) then return 0 end if
   if ((l_size > l_currentSize) != 0) then return 1 end if
   l_index = l_size
-  jfirst_N89900 = 1
+  jfirst_N89949 = 1
   while 1 do
-    if (not jfirst_N89900) then
+    if (not jfirst_N89949) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N89900 = 0
+    jfirst_N89949 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_newServerName = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
     l_index2 = l_currentSize
-    jfirst_N89982 = 1
+    jfirst_N90031 = 1
     while 1 do
-      if (not jfirst_N89982) then
+      if (not jfirst_N90031) then
         l_index2 = ji((l_index2 - 1))
       end if
-      jfirst_N89982 = 0
+      jfirst_N90031 = 0
       if (not ((l_index2 >= 0) != 0)) then exit end if
       l_nextOldServerName = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
       if (jexc != 0) then exit end if

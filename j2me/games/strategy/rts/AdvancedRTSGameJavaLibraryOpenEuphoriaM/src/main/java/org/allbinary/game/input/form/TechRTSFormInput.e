@@ -40,7 +40,7 @@ end function
 function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(atom this, atom p_allBinaryGameLayerManager)
   atom l_allBinaryGameLayerManager = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0
   l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-  jv = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+  jv = RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
   if (jexc != 0) then return 0 end if
   l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
   l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -57,7 +57,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(atom this, atom p_ass
   l_layerManager = p_layerManager
   l_item = p_item
   l_itemIndex = p_itemIndex
-  jv = RTSFormInput__m_process_1__hO(this, l_layerManager)
+  jv = RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
   if (jexc != 0) then return 0 end if
   l_commonStrings = CommonStrings__s_getInstance_0()
   if (jexc != 0) then return 0 end if

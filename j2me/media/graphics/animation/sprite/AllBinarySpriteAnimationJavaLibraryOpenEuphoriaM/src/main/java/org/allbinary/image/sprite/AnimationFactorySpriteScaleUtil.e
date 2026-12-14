@@ -72,12 +72,12 @@ function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(atom this, ato
     l_scaleX = jd2f(jd(jr_ddiv(jf(jd2f(jl2d(l_scaleWidth))), jf(jd2f(jl2d(l_width))))))
     l_scaleY = jd2f(jd(jr_ddiv(jf(jd2f(jl2d(l_scaleHeight))), jf(jd2f(jl2d(l_height))))))
     if (((((jr_deq(jf(l_scaleX), jf(4607182418800017408)) != 0) and (jr_deq(jf(l_scaleY), jf(4607182418800017408)) != 0)) != 0) or (((jr_deq(jf(l_scaleX), jf(0)) != 0) or (jr_deq(jf(l_scaleY), jf(0)) != 0)) != 0)) != 0) then
-      l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+      l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
       if (jexc != 0) then return 0 end if
-      l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+      l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
       if (jexc != 0) then return 0 end if
     else
-      if (jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image) != 0) then
+      if (jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image) != 0) then
         l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d(l_scaleWidth))) - jf(4602678819172646912)))))
         if (jexc != 0) then return 0 end if
         l_height2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d(l_scaleHeight))) - jf(4602678819172646912)))))
@@ -97,13 +97,13 @@ function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(atom this, ato
       end if
       l_scaledImage = jm_createImage2_7__hOODDDDZ(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, 4607182418800017408, l_scaleY, 4607182418800017408, 1)
       if (jexc != 0) then return 0 end if
-      l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX))))), jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))
+      l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX))))), jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))
       if (jexc != 0) then return 0 end if
     end if
   else
-    l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+    l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
     if (jexc != 0) then return 0 end if
-    l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+    l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
     if (jexc != 0) then return 0 end if
   end if
   return l_sprite

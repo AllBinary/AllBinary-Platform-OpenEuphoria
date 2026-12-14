@@ -34,7 +34,7 @@ function OptimizedTickableLayerProcessor__m_processAt_3__pOOI(atom this, atom p_
   l_layerInterface = p_layerInterface
   l_index = p_index
   l_tickableInterface = l_layerInterface
-  jv = jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
+  jv = jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

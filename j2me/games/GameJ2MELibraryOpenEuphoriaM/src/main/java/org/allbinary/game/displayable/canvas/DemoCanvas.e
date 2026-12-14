@@ -142,7 +142,7 @@ function DemoCanvas__init_7(atom this, atom p_abeClientInformation, atom p_comma
   if (jexc != 0) then return 0 end if
   jv = DemoCanvas__uset_overlayPaintable(this, l_overlayPaintable)
   jv = DemoCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
-  jv = jm_setDefaultPaintableInterface_1__hO(this, l_paintable)
+  jv = jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable)
   if (jexc != 0) then return 0 end if
   jv = jm_setPaintableInterface_1__hO(this, jm_getDefaultPaintableInterface_0(this))
   if (jexc != 0) then return 0 end if
@@ -191,7 +191,7 @@ function DemoCanvas__m_onDisplayChangeEvent_1__pO(atom this, atom p_displayChang
       if (jexc != 0) then exit end if
       l_rectangle = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this))
       if (jexc != 0) then exit end if
-      jv = jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+      jv = jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
       if (jexc != 0) then exit end if
     end if
     jv = jm_init_0(DemoCanvas__uget_overlayPaintable(this))
@@ -237,7 +237,7 @@ function DemoCanvas__m_getCustomCommands_0(atom this)
       if (jexc != 0) then return 0 end if
       jt_1 = ((jm_size_0(l_list) > 0) != 0)
       if jt_1 then
-        jt_1 = (((jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) != 0) = 0) != 0)
+        jt_1 = (((jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) != 0) = 0) != 0)
       end if
       if (jt_1 != 0) then
         jv = jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
@@ -283,7 +283,7 @@ function DemoCanvas__m_getCustomCommands_0(atom this)
   return 0
 end function
 function DemoCanvas__m_initCommands_1__pO(atom this, atom p_cmdListener)
-  atom l_cmdListener = 0, l_commandArray = 0, l_size = 0, l_index = 0, jfirst_N106225 = 0
+  atom l_cmdListener = 0, l_commandArray = 0, l_size = 0, l_index = 0, jfirst_N106765 = 0
   l_cmdListener = p_cmdListener
   jv = jm_removeAllCommands_0(this)
   if (jexc != 0) then return 0 end if
@@ -291,20 +291,20 @@ function DemoCanvas__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_commandArray)
   l_index = 0
-  jfirst_N106225 = 1
+  jfirst_N106765 = 1
   while 1 do
-    if (not jfirst_N106225) then
+    if (not jfirst_N106765) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N106225 = 0
+    jfirst_N106765 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index))
+    jv = jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
   jv = CustomGameMenuUtil__s_add_1__hO(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -343,16 +343,16 @@ function DemoCanvas__m_initMenu_0(atom this)
   if (jexc != 0) then return 0 end if
   l_scrollSelectionForm = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_setMenuForm_1__hO(this, l_scrollSelectionForm)
+  jv = jm_setMenuForm_1__hO__xScrollSelectionForm(this, l_scrollSelectionForm)
   if (jexc != 0) then return 0 end if
   l_formType2 = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
   if (jexc != 0) then return 0 end if
   l_rectangle2 = jm_createFormRectangle_0(DemoCanvas__uget_formUtil(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hOO(l_scrollSelectionForm, l_rectangle2, l_formType2)
+  jv = jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle2, l_formType2)
   if (jexc != 0) then return 0 end if
   if ((jm_getMenuForm_0(this) != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0) then
-    jv = jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, jm_getMenuForm_0(this)))
+    jv = jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, jm_getMenuForm_0(this)))
     if (jexc != 0) then return 0 end if
   end if
   jv = jm_open_0(this)
@@ -444,7 +444,7 @@ function DemoCanvas__m_addGameKeyEvent_2__pIZ(atom this, atom p_keyCode, atom p_
     if ((l_gameKey != DemoCanvas__uget_NONE(this)) != 0) then
       l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
       if (jexc != 0) then exit end if
     else
       if ((DemoCanvas__uget_lastKeyNotMapped(this) != l_keyCode) != 0) then
@@ -479,7 +479,7 @@ function DemoCanvas__m_removeGameKeyEvent_2__pIZ(atom this, atom p_keyCode, atom
     if ((l_gameKey != DemoCanvas__uget_NONE(this)) != 0) then
       l_gameKeyEvent = jm_getInstanceForInput_2__hOO(DemoCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
       if (jexc != 0) then exit end if
     else
       jv = jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(DemoCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(this)))
@@ -571,19 +571,19 @@ end function
 function DemoCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(DemoCanvas__uget_progressPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -591,9 +591,9 @@ end function
 function DemoCanvas__m_paintThreed_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+  jv = jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
+  jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -619,7 +619,7 @@ function DemoCanvas__m_demoStateChange_0(atom this)
         if ((l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()) != 0) then
           l_newState = 0
         else
-          jv = jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores)
+          jv = jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores)
           if (jexc != 0) then return 0 end if
         end if
       end if
@@ -717,9 +717,9 @@ end function
 function DemoCanvas__m_start_0(atom this)
   atom l_gameCanvas = 0
   l_gameCanvas = DemoCanvas__uget_gameCanvas(this)
-  jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
+  jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
   if (jexc != 0) then return 0 end if
-  jv = DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
+  jv = DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
   if (jexc != 0) then return 0 end if
   jv = jm_setThread_1__hO(DemoCanvas__uget_gameCanvas(this), DemoCanvas__uget_canvasThread(this))
   if (jexc != 0) then return 0 end if
@@ -798,9 +798,9 @@ function DemoCanvas__m_process_0(atom this)
           if (jexc != 0) then return 0 end if
           l_thread = jm_getInstanceForRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this), DemoCanvas__uget_demoGameRunnable(this))
           if (jexc != 0) then return 0 end if
-          jv = jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(this), l_thread)
+          jv = jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(this), l_thread)
           if (jexc != 0) then return 0 end if
-          jv = jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
+          jv = jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
           if (jexc != 0) then return 0 end if
         end if
       end if
@@ -950,7 +950,7 @@ function DemoCanvas__m_run_0(atom this)
       if (jexc != 0) then exit end if
       l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
       if (jexc != 0) then exit end if
-      jv = jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+      jv = jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
       if (jexc != 0) then exit end if
       jv = jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this)
       if (jexc != 0) then exit end if
@@ -966,17 +966,12 @@ function DemoCanvas__m_run_0(atom this)
       if (jexc != 0) then exit end if
       l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
       if (jexc != 0) then exit end if
-      jv = jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+      jv = jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
       if (jexc != 0) then exit end if
       jv = jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this)
       if (jexc != 0) then exit end if
     else
-      while (jm_isRunning_0(this) != 0) do
-        jv = jm_run3_0(this)
-        if (jexc != 0) then exit end if
-      end while
-      if (jexc != 0) then exit end if
-      jv = jm_end_0(this)
+      jv = jm_runCanvasLoop_0(this)
       if (jexc != 0) then exit end if
     end if
     exit
@@ -993,6 +988,17 @@ function DemoCanvas__m_run_0(atom this)
   end if
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)))
+  if (jexc != 0) then return 0 end if
+  return 0
+  return 0
+end function
+function DemoCanvas__m_runCanvasLoop_0(atom this)
+  while (jm_isRunning_0(this) != 0) do
+    jv = jm_run3_0(this)
+    if (jexc != 0) then exit end if
+  end while
+  if (jexc != 0) then return 0 end if
+  jv = jm_end_0(this)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

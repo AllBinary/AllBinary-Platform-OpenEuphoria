@@ -49,21 +49,21 @@ function OpenGLImageCache__m_addListener_1__pO(atom this, atom p_renderer)
   return 0
 end function
 function OpenGLImageCache__m_update_1__pO(atom this, atom p_gl)
-  atom l_gl = 0, l_index = 0, jfirst_N77471 = 0, l_openGLESImage = 0
+  atom l_gl = 0, l_index = 0, jfirst_N77576 = 0, l_openGLESImage = 0
   l_gl = p_gl
   jv = OpenGLImageCache__uset_gl(this, l_gl)
   l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1))
-  jfirst_N77471 = 1
+  jfirst_N77576 = 1
   while 1 do
-    if (not jfirst_N77471) then
+    if (not jfirst_N77576) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N77471 = 0
+    jfirst_N77576 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_openGLESImage = jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index)
     if (jexc != 0) then exit end if
     if ((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE()) != 0) then
-      jv = jm_set_1__hO(l_openGLESImage, l_gl)
+      jv = jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
       if (jexc != 0) then exit end if
     end if
   end while
@@ -87,10 +87,10 @@ function OpenGLImageCache__m_createImage_3__pSII(atom this, atom p_caller, atom 
   l_height = l_textureSize
   l_image2 = jm_get_3__hSII(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height)
   if (jexc != 0) then return 0 end if
-  l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
+  l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
   if (jexc != 0) then return 0 end if
   if ((l_image != NullImage__sget_NULL_IMAGE()) != 0) then
-    jv = jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+    jv = jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
     if (jexc != 0) then return 0 end if
   end if
   return l_image
@@ -101,12 +101,12 @@ function OpenGLImageCache__m_createImageFromInputStream_2__pOO(atom this, atom p
   atom l_key = 0, l_inputStream = 0, l_cachedImage = 0, l_image = 0
   l_key = p_key
   l_inputStream = p_inputStream
-  l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key)
+  l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
   if (jexc != 0) then return 0 end if
-  l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
+  l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
   if (jexc != 0) then return 0 end if
   if ((l_image != NullImage__sget_NULL_IMAGE()) != 0) then
-    jv = jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+    jv = jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
     if (jexc != 0) then return 0 end if
   end if
   return l_image
@@ -122,13 +122,13 @@ function OpenGLImageCache__m_init_1__pO(atom this, atom p_image)
   atom l_image = 0, jt_0 = 0, l_e = 0
   l_image = p_image
   while 1 do
-    if (jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image) != 0) then
+    if (jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) != 0) then
       jv = jthrow(RuntimeException__new_0())
       if (jexc != 0) then exit end if
     end if
-    jv = jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+    jv = jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image)
+    jv = jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image)
     if (jexc != 0) then exit end if
     exit
   end while

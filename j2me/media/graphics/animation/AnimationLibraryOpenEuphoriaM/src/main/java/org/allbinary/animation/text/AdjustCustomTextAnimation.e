@@ -66,7 +66,7 @@ function AdjustCustomTextAnimation__m_paintXY_3__pOII(atom this, atom p_graphics
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = CustomTextAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustCustomTextAnimation__uget_dx(this))), ji((l_y + AdjustCustomTextAnimation__uget_dy(this))))
+  jv = CustomTextAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustCustomTextAnimation__uget_dx(this))), ji((l_y + AdjustCustomTextAnimation__uget_dy(this))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

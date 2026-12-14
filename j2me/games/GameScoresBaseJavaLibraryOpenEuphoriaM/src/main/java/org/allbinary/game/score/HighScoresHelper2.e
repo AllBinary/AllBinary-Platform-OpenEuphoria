@@ -79,7 +79,7 @@ function HighScoresHelper2__m_selectHighScores_0(atom this)
     l_index = ji((l_index + 1))
   end while
   if (jexc != 0) then return 0 end if
-  jv = jm_setSelectedHighScores_1__hO(this, l_highScores)
+  jv = jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -48,16 +48,16 @@ function ImageJ2MEScaleUtil__new_0()
   return 0
 end function
 function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(atom this, atom p_images, atom p_width, atom p_height)
-  atom l_images = 0, l_width = 0, l_height = 0, l_scaledImages = 0, l_index = 0, jfirst_N70315 = 0
+  atom l_images = 0, l_width = 0, l_height = 0, l_scaledImages = 0, l_index = 0, jfirst_N70342 = 0
   l_images = p_images
   l_width = p_width
   l_height = p_height
   l_scaledImages = jr_newArray(jr_alen(l_images))
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(l_images)
-  jfirst_N70315 = 1
+  jfirst_N70342 = 1
   while 1 do
-    jfirst_N70315 = 0
+    jfirst_N70342 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
@@ -69,7 +69,7 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(atom this, atom p_images, atom
   return 0
 end function
 function ImageJ2MEScaleUtil__m_scale_3__pOII(atom this, atom p_image, atom p_width, atom p_height)
-  atom l_image = 0, l_width = 0, l_height = 0, l_sourceWidth = 0, l_sourceHeight = 0, l_originalData = 0, l_scaledData = 0, l_heightRatioFactor = 0, l_widthRatioFactor = 0, l_scaledIndex = 0, l_dx = 0, l_dy = 0, l_index = 0, jfirst_N71158 = 0, l_index2 = 0, jfirst_N71217 = 0
+  atom l_image = 0, l_width = 0, l_height = 0, l_sourceWidth = 0, l_sourceHeight = 0, l_originalData = 0, l_scaledData = 0, l_heightRatioFactor = 0, l_widthRatioFactor = 0, l_scaledIndex = 0, l_dx = 0, l_dy = 0, l_index = 0, jfirst_N71185 = 0, l_index2 = 0, jfirst_N71244 = 0
   atom jt_0 = 0, jt_1 = 0, l_scaledImage = 0
   l_image = p_image
   l_width = p_width
@@ -90,16 +90,16 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(atom this, atom p_image, atom p_wid
   l_dx = 0
   l_dy = 0
   l_index = l_height
-  jfirst_N71158 = 1
+  jfirst_N71185 = 1
   while 1 do
-    jfirst_N71158 = 0
+    jfirst_N71185 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_dy = jishr(ji((l_index * l_heightRatioFactor)), 3)
     l_index2 = l_width
-    jfirst_N71217 = 1
+    jfirst_N71244 = 1
     while 1 do
-      jfirst_N71217 = 0
+      jfirst_N71244 = 0
       l_index2 = ji(l_index2 - 1)
       if (not ((l_index2 >= 0) != 0)) then exit end if
       l_dx = jishr(ji((l_index2 * l_widthRatioFactor)), 3)

@@ -71,7 +71,7 @@ function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_f322c031ff68adb2))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_pathsList))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_pathsList))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jls_e58a9827fde3d3e5))
   if (jexc != 0) then return 0 end if
@@ -91,7 +91,7 @@ function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(atom this, atom p_associ
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_SPACE(RTSLayerSelectedLogHelper__uget_commonSeps(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(RTSLayerSelectedLogHelper__uget_positionStrings(this)))
   if (jexc != 0) then return 0 end if
@@ -272,7 +272,7 @@ function RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(atom this, atom p_assoc
   l_pathList = p_pathList
   l_stringUtil = StringUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  jv = jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jls_940613ce9b30cca8)), jm_toString_1__hO(l_stringUtil, l_pathList))), this, jr_str(jls_eecdda2b12958550))
+  jv = jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jls_940613ce9b30cca8)), jm_toString_1__hO__xBasicArrayList(l_stringUtil, l_pathList))), this, jr_str(jls_eecdda2b12958550))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

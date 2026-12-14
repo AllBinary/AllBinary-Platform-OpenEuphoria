@@ -53,8 +53,8 @@ function PlayerQueue__m_add_1__pO(atom this, atom p_sound)
   atom l_sound = 0, jt_0 = 0, l_e = 0
   l_sound = p_sound
   while 1 do
-    if (((jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound) != 0) = 0) != 0) then
-      jv = jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+    if (((jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound) != 0) = 0) != 0) then
+      jv = jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
       if (jexc != 0) then exit end if
     end if
     exit

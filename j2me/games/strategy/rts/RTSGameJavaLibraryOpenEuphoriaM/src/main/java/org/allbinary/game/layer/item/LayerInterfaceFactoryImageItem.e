@@ -45,19 +45,19 @@ function LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(a
   return 0
 end function
 function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, atom p_y)
-  atom l_graphics = 0, l_x = 0, l_y = 0, l_index = 0, jfirst_N75991 = 0
+  atom l_graphics = 0, l_x = 0, l_y = 0, l_index = 0, jfirst_N76026 = 0
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this))
-  jfirst_N75991 = 1
+  jfirst_N76026 = 1
   while 1 do
-    jfirst_N75991 = 0
+    jfirst_N76026 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

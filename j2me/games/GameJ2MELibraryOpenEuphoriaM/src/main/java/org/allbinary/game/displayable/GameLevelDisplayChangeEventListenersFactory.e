@@ -52,9 +52,9 @@ end function
 function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(atom this, atom p_displayChangeEventListener)
   atom l_displayChangeEventListener = 0
   l_displayChangeEventListener = p_displayChangeEventListener
-  jv = jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
+  jv = jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
   if (jexc != 0) then return 0 end if
-  jv = jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+  jv = jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -72,7 +72,7 @@ function GameLevelDisplayChangeEventListenersFactory__m_clear_0(atom this)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+    jv = jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

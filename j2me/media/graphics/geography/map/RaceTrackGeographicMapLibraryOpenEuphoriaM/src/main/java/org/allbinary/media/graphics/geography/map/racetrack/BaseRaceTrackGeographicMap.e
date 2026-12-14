@@ -130,7 +130,7 @@ end function
 function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(atom this, atom p_cellPosition)
   atom l_cellPosition = 0
   l_cellPosition = p_cellPosition
-  return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+  return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
   return 0
   return 0
 end function

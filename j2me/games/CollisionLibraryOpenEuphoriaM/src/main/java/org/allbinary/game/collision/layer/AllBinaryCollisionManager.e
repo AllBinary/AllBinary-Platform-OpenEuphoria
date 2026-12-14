@@ -48,23 +48,23 @@ function AllBinaryCollisionManager__s_getInstance_0()
   return 0
 end function
 function AllBinaryCollisionManager__m_process_3__pOOI(atom this, atom p_layerManager, atom p_collidableInterfaceCompositeInterface, atom p_startIndex)
-  atom l_layerManager = 0, l_collidableInterfaceCompositeInterface = 0, l_startIndex = 0, l_size = 0, l_index = 0, jfirst_N69963 = 0, l_collidableInterfaceCompositeInterface2 = 0
+  atom l_layerManager = 0, l_collidableInterfaceCompositeInterface = 0, l_startIndex = 0, l_size = 0, l_index = 0, jfirst_N69978 = 0, l_collidableInterfaceCompositeInterface2 = 0
   l_layerManager = p_layerManager
   l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
   l_startIndex = p_startIndex
   l_size = jm_getSize_0(l_layerManager)
   if (jexc != 0) then return 0 end if
   l_index = ji((l_startIndex + 1))
-  jfirst_N69963 = 1
+  jfirst_N69978 = 1
   while 1 do
-    if (not jfirst_N69963) then
+    if (not jfirst_N69978) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69963 = 0
+    jfirst_N69978 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
     if (jexc != 0) then exit end if
-    jv = jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+    jv = jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -80,11 +80,11 @@ function AllBinaryCollisionManager__m_collide_3__pOOO(atom this, atom p_layerMan
   if (jexc != 0) then return 0 end if
   l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface)
   if (jexc != 0) then return 0 end if
-  if (jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0) then
-    if (jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0) then
-      jv = jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+  if (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0) then
+    if (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0) then
+      jv = jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
       if (jexc != 0) then return 0 end if
-      jv = jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+      jv = jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
       if (jexc != 0) then return 0 end if
     end if
   end if

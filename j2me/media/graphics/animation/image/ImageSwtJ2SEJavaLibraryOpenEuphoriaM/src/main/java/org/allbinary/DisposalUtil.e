@@ -55,7 +55,7 @@ function DisposalUtil__m_disposeImage_1__pO(atom this, atom p_image)
   if ((l_image = 0) != 0) then return 0 end if
   if (jm_isMutable_0(l_image) != 0) then
     l_mutableImage = l_image
-    jv = jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage))
+    jv = jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage))
     if (jexc != 0) then return 0 end if
   else
   end if

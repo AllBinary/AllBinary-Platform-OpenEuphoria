@@ -36,7 +36,7 @@ end function
 function WaypointInfoHudPaintable__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_font = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
@@ -72,9 +72,9 @@ end function
 function WaypointInfoHudPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
+  jv = jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
   if (jexc != 0) then return 0 end if
   jv = jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this))
   if (jexc != 0) then return 0 end if

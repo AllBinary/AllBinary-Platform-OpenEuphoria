@@ -53,7 +53,7 @@ function GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO(atom this, a
     l_hasSolidBlock = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
     if (jexc != 0) then return 0 end if
     if (((l_hasSolidBlock != 0) = 0) != 0) then
-      jv = jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this)))
+      jv = jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this)))
       if (jexc != 0) then return 0 end if
       jv = jm_limitXYToForwardAndReverseMaxVelocity_0(l_velocityProperties)
       if (jexc != 0) then return 0 end if

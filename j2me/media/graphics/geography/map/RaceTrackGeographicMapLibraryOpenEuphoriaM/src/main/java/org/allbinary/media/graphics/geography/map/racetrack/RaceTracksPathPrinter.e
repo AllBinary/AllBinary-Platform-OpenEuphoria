@@ -64,7 +64,7 @@ function RaceTracksPathPrinter__m_printPaths_1__pO(atom this, atom p_list)
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8bd1a8bd5e18ab78)), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))))
     if (jexc != 0) then exit end if
-    jv = jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+    jv = jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

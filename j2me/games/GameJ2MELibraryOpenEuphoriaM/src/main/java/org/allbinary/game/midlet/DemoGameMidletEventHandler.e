@@ -52,7 +52,7 @@ function DemoGameMidletEventHandler__m_process_2__pOO(atom this, atom p_eventObj
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_demoGameMidletEventListener = l_eventListenerInterface
-  jv = jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject)
+  jv = jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

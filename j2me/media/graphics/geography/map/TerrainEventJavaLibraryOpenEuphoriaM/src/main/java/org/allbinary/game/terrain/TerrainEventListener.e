@@ -43,7 +43,7 @@ function TerrainEventListener__m_onTerrainEvent_1__pO(atom this, atom p_terrainE
   l_terrainEvent = p_terrainEvent
   jv = jm_clear_0(TerrainEventListener__uget_list(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+  jv = jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -85,7 +85,7 @@ function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(atom this, atom p_c
   l_ALPHA_MASK = (-16777216)
   l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), jr_and(l_colorAsInt, l_ALPHA_MASK), jr_and(l_colorAsInt, 16777215), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(this, l_basicColor)
+  jv = jm_add_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return l_basicColor
   return 0

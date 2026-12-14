@@ -38,9 +38,9 @@ function Driver__init_3(atom this, atom p_turnSpeed, atom p_trackPathSelectionSk
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = Driver__initFields(this)
-  jv = jm_setTurnSpeed_1__hO(this, l_turnSpeed)
+  jv = jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed)
   if (jexc != 0) then return 0 end if
-  jv = jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill)
+  jv = jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill)
   if (jexc != 0) then return 0 end if
   jv = Driver__uset_aggression(this, l_aggression)
   return 0

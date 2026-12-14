@@ -52,7 +52,7 @@ function ScoreHudWidget__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   jv = ScoreHudWidget__uset_updateMaxWidth(this, ji((jm_getSize_0(l_font) * 5)))
   if (jexc != 0) then return 0 end if
-  jv = NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

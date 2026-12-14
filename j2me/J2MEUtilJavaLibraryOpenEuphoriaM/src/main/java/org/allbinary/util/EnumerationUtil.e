@@ -65,8 +65,8 @@ function EnumerationUtil__m_getAsArray_1__pO(atom this, atom p_enumeration)
   l_enumeration = p_enumeration
   l_basicArrayList = BasicArrayListD__new_0()
   if (jexc != 0) then return 0 end if
-  while (jm_hasMoreElements_1__hO(this, l_enumeration) != 0) do
-    jv = jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration))
+  while (jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration) != 0) do
+    jv = jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

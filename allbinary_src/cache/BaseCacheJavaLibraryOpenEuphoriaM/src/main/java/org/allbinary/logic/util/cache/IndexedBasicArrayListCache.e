@@ -84,7 +84,7 @@ end function
 function IndexedBasicArrayListCache__m_addObject_1__pO(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
-  jv = jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType)
+  jv = jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -92,7 +92,7 @@ end function
 function IndexedBasicArrayListCache__m_add_1__pO(atom this, atom p_cacheableInterface)
   atom l_cacheableInterface = 0
   l_cacheableInterface = p_cacheableInterface
-  jv = jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
+  jv = jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

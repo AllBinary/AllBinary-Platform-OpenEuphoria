@@ -49,7 +49,7 @@ end function
 function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(atom this, atom p_file)
   atom l_file = 0, l_idFileOutputStream = 0, l_idOutData = 0
   l_file = p_file
-  l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+  l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
   if (jexc != 0) then return 0 end if
   l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
   if (jexc != 0) then return 0 end if

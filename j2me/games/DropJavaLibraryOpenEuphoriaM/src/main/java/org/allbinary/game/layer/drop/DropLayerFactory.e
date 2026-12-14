@@ -71,7 +71,7 @@ end function
 function DropLayerFactory__m_add_1__pO(atom this, atom p_layerInterfaceFactoryInterface)
   atom l_layerInterfaceFactoryInterface = 0
   l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-  jv = jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+  jv = jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

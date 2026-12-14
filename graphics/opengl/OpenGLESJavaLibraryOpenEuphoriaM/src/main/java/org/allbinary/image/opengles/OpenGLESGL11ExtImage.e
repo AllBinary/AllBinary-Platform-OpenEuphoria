@@ -75,7 +75,7 @@ function OpenGLESGL11ExtImage__m_set_1__pO(atom this, atom p_gl)
   jv = jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
   l_gl11 = l_gl
-  if (OpenGLESImage__m_initTexture_1__hO(this, l_gl11) != 0) then
+  if (OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11) != 0) then
     jv = jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
     if (jexc != 0) then return 0 end if
     jv = jm_glTexParameteriv_4__hIIAI(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0)

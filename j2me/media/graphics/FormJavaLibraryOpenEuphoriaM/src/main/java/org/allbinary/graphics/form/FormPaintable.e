@@ -35,7 +35,7 @@ end function
 function FormPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

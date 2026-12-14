@@ -63,13 +63,13 @@ function GameConfigurationUtil__m_change_2__pOO(atom this, atom p_gameOptionsFor
   atom l_gameOptionsForm = 0, l_gauge = 0, l_gameConfigurationSingleton = 0, l_gameConfiguration = 0
   l_gameOptionsForm = p_gameOptionsForm
   l_gauge = p_gauge
-  jv = jm_update_1__hO(this, l_gauge)
+  jv = jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
   if (jexc != 0) then return 0 end if
   l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_gameConfiguration = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge))
   if (jexc != 0) then return 0 end if
-  jv = jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+  jv = jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -101,7 +101,7 @@ function GameConfigurationUtil__m_update_1__pO(atom this, atom p_gauge)
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_setValue_1__hO(l_gameConfiguration, l_value)
+  jv = jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -133,7 +133,7 @@ function GameConfigurationUtil__m_setDefault_1__pO(atom this, atom p_gauge)
   return 0
 end function
 function GameConfigurationUtil__m_updateChallange_2__pOO(atom this, atom p_gameOptionsForm, atom p_gameConfiguration)
-  atom l_gameOptionsForm = 0, l_gameConfiguration = 0, l_gameConfigurationSingleton = 0, l_gameConfigurationCentral = 0, l_size = 0, l_index = 0, jfirst_N79827 = 0, l_item = 0, l_gauge = 0, l_name = 0, l_nextGameConfiguration = 0
+  atom l_gameOptionsForm = 0, l_gameConfiguration = 0, l_gameConfigurationSingleton = 0, l_gameConfigurationCentral = 0, l_size = 0, l_index = 0, jfirst_N81035 = 0, l_item = 0, l_gauge = 0, l_name = 0, l_nextGameConfiguration = 0
   l_gameOptionsForm = p_gameOptionsForm
   l_gameConfiguration = p_gameConfiguration
   l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -154,12 +154,12 @@ function GameConfigurationUtil__m_updateChallange_2__pOO(atom this, atom p_gameO
     l_size = jm_size_0(l_gameOptionsForm)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N79827 = 1
+    jfirst_N81035 = 1
     while 1 do
-      if (not jfirst_N79827) then
+      if (not jfirst_N81035) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N79827 = 0
+      jfirst_N81035 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_item = jm_get_1__hI(l_gameOptionsForm, l_index)
       if (jexc != 0) then exit end if

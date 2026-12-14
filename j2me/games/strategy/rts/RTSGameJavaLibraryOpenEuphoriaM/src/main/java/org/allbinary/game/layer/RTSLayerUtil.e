@@ -74,7 +74,7 @@ function RTSLayerUtil__m_createWeaponProperties_3__pOII(atom this, atom p_weapon
   return 0
 end function
 function RTSLayerUtil__m_downgrade_1__pO(atom this, atom p_rtsLayer)
-  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_index = 0, jfirst_N80758 = 0
+  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_index = 0, jfirst_N80816 = 0
   l_rtsLayer = p_rtsLayer
   jv = jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1)))
   if (jexc != 0) then return 0 end if
@@ -83,9 +83,9 @@ function RTSLayerUtil__m_downgrade_1__pO(atom this, atom p_rtsLayer)
   l_size = jr_alen(l_partInterfaceArray)
   l_partInterface = 0
   l_index = l_size
-  jfirst_N80758 = 1
+  jfirst_N80816 = 1
   while 1 do
-    jfirst_N80758 = 0
+    jfirst_N80816 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_partInterface = jr_aget(l_partInterfaceArray, l_index)
@@ -100,7 +100,7 @@ function RTSLayerUtil__m_downgrade_1__pO(atom this, atom p_rtsLayer)
   return 0
 end function
 function RTSLayerUtil__m_upgrade_1__pO(atom this, atom p_rtsLayer)
-  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_index = 0, jfirst_N81212 = 0
+  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_index = 0, jfirst_N81270 = 0
   l_rtsLayer = p_rtsLayer
   jv = jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1)))
   if (jexc != 0) then return 0 end if
@@ -109,9 +109,9 @@ function RTSLayerUtil__m_upgrade_1__pO(atom this, atom p_rtsLayer)
   l_size = jr_alen(l_partInterfaceArray)
   l_partInterface = 0
   l_index = l_size
-  jfirst_N81212 = 1
+  jfirst_N81270 = 1
   while 1 do
-    jfirst_N81212 = 0
+    jfirst_N81270 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_partInterface = jr_aget(l_partInterfaceArray, l_index)
@@ -144,7 +144,7 @@ function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(atom this, atom p_weaponP
   return 0
 end function
 function RTSLayerUtil__m_getCost_1__pO(atom this, atom p_rtsLayer)
-  atom l_rtsLayer = 0, l_total = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_weaponProperties = 0, l_index = 0, jfirst_N82102 = 0
+  atom l_rtsLayer = 0, l_total = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_weaponProperties = 0, l_index = 0, jfirst_N82160 = 0
   l_rtsLayer = p_rtsLayer
   l_total = 0
   l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -153,18 +153,18 @@ function RTSLayerUtil__m_getCost_1__pO(atom this, atom p_rtsLayer)
   l_partInterface = 0
   l_weaponProperties = 0
   l_index = ji((l_size - 1))
-  jfirst_N82102 = 1
+  jfirst_N82160 = 1
   while 1 do
-    if (not jfirst_N82102) then
+    if (not jfirst_N82160) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N82102 = 0
+    jfirst_N82160 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_partInterface = jr_aget(l_partInterfaceArray, l_index)
     if (jexc != 0) then exit end if
     l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
     if (jexc != 0) then exit end if
-    l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)))
+    l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -173,7 +173,7 @@ function RTSLayerUtil__m_getCost_1__pO(atom this, atom p_rtsLayer)
   return 0
 end function
 function RTSLayerUtil__m_getDowngradeCost_1__pO(atom this, atom p_rtsLayer)
-  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_downgradeCost = 0, l_partInterface = 0, l_weaponProperties = 0, l_downgradeWeaponCost = 0, l_currentWeaponCost = 0, l_index = 0, jfirst_N82592 = 0
+  atom l_rtsLayer = 0, l_partInterfaceArray = 0, l_size = 0, l_downgradeCost = 0, l_partInterface = 0, l_weaponProperties = 0, l_downgradeWeaponCost = 0, l_currentWeaponCost = 0, l_index = 0, jfirst_N82650 = 0
   l_rtsLayer = p_rtsLayer
   l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
   if (jexc != 0) then return 0 end if
@@ -184,20 +184,20 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(atom this, atom p_rtsLayer)
   l_downgradeWeaponCost = 0
   l_currentWeaponCost = 0
   l_index = ji((l_size - 1))
-  jfirst_N82592 = 1
+  jfirst_N82650 = 1
   while 1 do
-    if (not jfirst_N82592) then
+    if (not jfirst_N82650) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N82592 = 0
+    jfirst_N82650 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_partInterface = jr_aget(l_partInterfaceArray, l_index)
     if (jexc != 0) then exit end if
     l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
     if (jexc != 0) then exit end if
-    l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
+    l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
     if (jexc != 0) then exit end if
-    l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+    l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
     if (jexc != 0) then exit end if
     l_downgradeCost = ji((l_downgradeCost + ji((l_currentWeaponCost - l_downgradeWeaponCost))))
   end while
@@ -210,7 +210,7 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(atom this, atom p_rtsLayer)
   return 0
 end function
 function RTSLayerUtil__m_getUpgradeCost_1__pO(atom this, atom p_rtsLayer)
-  atom l_rtsLayer = 0, l_upgradeCost = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_weaponProperties = 0, l_upgradedWeaponCost = 0, l_currentWeaponCost = 0, l_index = 0, jfirst_N83355 = 0
+  atom l_rtsLayer = 0, l_upgradeCost = 0, l_partInterfaceArray = 0, l_size = 0, l_partInterface = 0, l_weaponProperties = 0, l_upgradedWeaponCost = 0, l_currentWeaponCost = 0, l_index = 0, jfirst_N83413 = 0
   l_rtsLayer = p_rtsLayer
   l_upgradeCost = 0
   l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -221,20 +221,20 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(atom this, atom p_rtsLayer)
   l_upgradedWeaponCost = 0
   l_currentWeaponCost = 0
   l_index = ji((l_size - 1))
-  jfirst_N83355 = 1
+  jfirst_N83413 = 1
   while 1 do
-    if (not jfirst_N83355) then
+    if (not jfirst_N83413) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N83355 = 0
+    jfirst_N83413 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_partInterface = jr_aget(l_partInterfaceArray, l_index)
     if (jexc != 0) then exit end if
     l_weaponProperties = jm_getWeaponProperties_0(l_partInterface)
     if (jexc != 0) then exit end if
-    l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
+    l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
     if (jexc != 0) then exit end if
-    l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+    l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
     if (jexc != 0) then exit end if
     l_upgradeCost = ji((l_upgradeCost + ji((l_upgradedWeaponCost - l_currentWeaponCost))))
   end while
@@ -246,16 +246,16 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(atom this, atom p_rtsLayer)
   return 0
 end function
 function RTSLayerUtil__m_destroyAndClear_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_rtsLayer = 0, l_index = 0, jfirst_N83874 = 0
+  atom l_list = 0, l_rtsLayer = 0, l_index = 0, jfirst_N83932 = 0
   l_list = p_list
   l_rtsLayer = 0
   l_index = ji((jm_size_0(l_list) - 1))
-  jfirst_N83874 = 1
+  jfirst_N83932 = 1
   while 1 do
-    if (not jfirst_N83874) then
+    if (not jfirst_N83932) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N83874 = 0
+    jfirst_N83932 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_rtsLayer = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
@@ -278,7 +278,7 @@ function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(atom this, atom p_bas
   jt_1 = l_layerManager
   jt_0 = jr_newArray(1)
   jv = jr_aput(jt_0, 0, l_baseRaceTrackGeographicMap)
-  jv = jm_setGeographicMapInterface_1__hA(jt_1, jt_0)
+  jv = jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(jt_1, jt_0)
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hUO(l_hashtable, AllBinaryGameLayerManager__sget_ID(), l_layerManager)
   if (jexc != 0) then return 0 end if

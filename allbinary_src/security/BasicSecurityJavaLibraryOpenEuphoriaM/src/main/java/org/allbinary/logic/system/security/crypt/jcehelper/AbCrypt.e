@@ -43,7 +43,7 @@ function AbCrypt__m_init_1__pS(atom this, atom p_keyAsString)
   if (jexc != 0) then return 0 end if
   while 1 do
     while 1 do
-      jv = Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+      jv = Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
       if (jexc != 0) then exit end if
       exit
     end while
@@ -64,7 +64,7 @@ function AbCrypt__m_init_1__pS(atom this, atom p_keyAsString)
     if (jexc != 0) then exit end if
     l_keyFactory = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
     if (jexc != 0) then exit end if
-    l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+    l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
     if (jexc != 0) then exit end if
     l_cipher = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
     if (jexc != 0) then exit end if

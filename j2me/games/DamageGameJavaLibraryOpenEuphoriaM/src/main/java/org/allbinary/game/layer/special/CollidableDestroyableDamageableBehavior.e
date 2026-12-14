@@ -37,7 +37,7 @@ function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(atom this
   atom l_ownerLayer = 0, l_collisionLayer = 0
   l_ownerLayer = p_ownerLayer
   l_collisionLayer = p_collisionLayer
-  if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) != 0) then return CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer) end if
+  if ((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) != 0) then return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) end if
   return 0
   return 0
   return 0

@@ -48,7 +48,7 @@ function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(atom this, atom p
   if (jexc != 0) then return 0 end if
   jv = jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
   if (jexc != 0) then return 0 end if
-  jv = SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+  jv = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -60,7 +60,7 @@ function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(atom this, atom p_g, 
   l_y = p_y
   jv = jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
   if (jexc != 0) then return 0 end if
-  jv = SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+  jv = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -70,7 +70,7 @@ function AdjustedSpriteIndexedAnimation__m_paint_1__pO(atom this, atom p_g)
   l_g = p_g
   jv = jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
   if (jexc != 0) then return 0 end if
-  jv = SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+  jv = SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

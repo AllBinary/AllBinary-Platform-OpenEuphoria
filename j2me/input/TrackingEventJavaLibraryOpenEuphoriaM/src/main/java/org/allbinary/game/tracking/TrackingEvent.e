@@ -22,7 +22,7 @@ function TrackingEvent__init_1(atom this, atom p_allBinaryLayerInterface)
   if (jexc != 0) then return 0 end if
   jv = TrackingEvent__initFields(this)
   if ((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()) != 0) then
-    jv = jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+    jv = jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -40,7 +40,7 @@ end function
 function TrackingEvent__m_init_1__pO(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
-  jv = jm_setSource_1__hO(this, l_anyType)
+  jv = jm_setSource_1__hO__xAny(this, l_anyType)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

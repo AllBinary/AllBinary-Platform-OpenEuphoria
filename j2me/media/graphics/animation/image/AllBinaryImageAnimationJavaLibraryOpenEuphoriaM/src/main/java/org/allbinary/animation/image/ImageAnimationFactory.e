@@ -50,7 +50,7 @@ function ImageAnimationFactory__m_getInstance_1__pI(atom this, atom p_instanceId
   if (jexc != 0) then return 0 end if
   l_openGLUtil = OpenGLUtil__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+  l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
   if (jexc != 0) then return 0 end if
   jt_0 = ((jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0) != 0)
   if not jt_0 then

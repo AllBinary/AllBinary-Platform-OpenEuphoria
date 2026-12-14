@@ -55,9 +55,9 @@ function GameNotification__m_add_3__pSOO(atom this, atom p_string, atom p_second
   if (((jm_contains_1__hS(GameNotification__uget_stringList(this), l_string) != 0) = 0) != 0) then
     jv = jm_add_1__hS(GameNotification__uget_stringList(this), l_string)
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+    jv = jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+    jv = jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
     if (jexc != 0) then return 0 end if
   end if
   return 0

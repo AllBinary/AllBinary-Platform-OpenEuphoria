@@ -24,7 +24,7 @@ function NoZBasicConstantVelocityMovement__init_2(atom this, atom p_basicDecimal
   jv = Movement__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = NoZBasicConstantVelocityMovement__initFields(this)
-  jv = jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+  jv = jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
   if (jexc != 0) then return 0 end if
   jv = NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
   return 0

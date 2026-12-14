@@ -45,7 +45,7 @@ function LockablePaintable__m_paint_4__pOIII(atom this, atom p_graphics, atom p_
     jt_0 = ((l_currentIndex >= jm_getLockedIndex_0(this)) != 0)
   end if
   if (jt_0 != 0) then
-    jv = jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y)
     if (jexc != 0) then return 0 end if
   end if
   return 0

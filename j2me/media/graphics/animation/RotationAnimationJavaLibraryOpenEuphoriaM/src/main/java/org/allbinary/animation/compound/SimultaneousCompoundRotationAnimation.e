@@ -146,7 +146,7 @@ function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(atom this, ato
     jfirst_N70184 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -165,7 +165,7 @@ function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(atom t
     jfirst_N70423 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+    jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -181,7 +181,7 @@ function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(atom
     jfirst_N70690 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
+    jv = jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -197,7 +197,7 @@ function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(atom thi
     jfirst_N70873 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
+    jv = jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -254,7 +254,7 @@ function SimultaneousCompoundRotationAnimation__m_set_1__pO(atom this, atom p_gl
     jfirst_N71547 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+    jv = jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

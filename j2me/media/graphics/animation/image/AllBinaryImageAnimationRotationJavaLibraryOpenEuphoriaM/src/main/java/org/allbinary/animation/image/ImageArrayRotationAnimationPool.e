@@ -52,7 +52,7 @@ end function
 function ImageArrayRotationAnimationPool__m_remove_1__pO(atom this, atom p_key)
   atom l_key = 0, l_cacheableInterface = 0, l_allBinaryImageRotationAnimationInfo = 0, l_imageArrayRotationAnimationCacheable = 0
   l_key = p_key
-  l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key)
+  l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
   if (jexc != 0) then return 0 end if
   l_allBinaryImageRotationAnimationInfo = l_key
   l_imageArrayRotationAnimationCacheable = l_cacheableInterface

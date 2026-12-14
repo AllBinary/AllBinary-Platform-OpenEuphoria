@@ -34,7 +34,7 @@ function GameInputLayerProcessor__m_processAt_3__pOOI(atom this, atom p_allBinar
   l_layerInterface = p_layerInterface
   l_index = p_index
   l_gameInputInterface = l_layerInterface
-  jv = jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager)
+  jv = jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

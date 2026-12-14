@@ -78,7 +78,7 @@ function GameFeatureChoiceGroups__m_add_2__pSO(atom this, atom p_name, atom p_li
   atom l_name = 0, l_list = 0
   l_name = p_name
   l_list = p_list
-  jv = jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+  jv = jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

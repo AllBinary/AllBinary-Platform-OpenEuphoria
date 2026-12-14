@@ -38,7 +38,7 @@ end function
 function CustomGravityConstantVelocityMovement__m_process_1__pO(atom this, atom p_layer)
   atom l_layer = 0, l_velocityProperties = 0
   l_layer = p_layer
-  jv = BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+  jv = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
   if (jexc != 0) then return 0 end if
   jv = jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this))
   if (jexc != 0) then return 0 end if

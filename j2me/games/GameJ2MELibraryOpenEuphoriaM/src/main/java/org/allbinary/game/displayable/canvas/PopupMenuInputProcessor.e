@@ -63,7 +63,7 @@ function PopupMenuInputProcessor__m_processInput_1__pI(atom this, atom p_key)
   return 0
 end function
 function PopupMenuInputProcessor__m_processInputList_0(atom this)
-  atom l_motionInputsIndex = 0, l_list = 0, l_size = 0, l_key = 0, l_gameKeyEvent = 0, l_index = 0, jfirst_N82819 = 0, jt_0 = 0, l_e = 0
+  atom l_motionInputsIndex = 0, l_list = 0, l_size = 0, l_key = 0, l_gameKeyEvent = 0, l_index = 0, jfirst_N82909 = 0, jt_0 = 0, l_e = 0
   while 1 do
     l_motionInputsIndex = jm_processMotionInputs_0(this)
     if (jexc != 0) then exit end if
@@ -74,12 +74,12 @@ function PopupMenuInputProcessor__m_processInputList_0(atom this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N82819 = 1
+    jfirst_N82909 = 1
     while 1 do
-      if (not jfirst_N82819) then
+      if (not jfirst_N82909) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N82819 = 0
+      jfirst_N82909 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
       if (jexc != 0) then exit end if
@@ -121,7 +121,7 @@ function PopupMenuInputProcessor__m_processMotionInputs_0(atom this)
   if ((l_lastIndex >= 0) != 0) then
     l_motionGestureEvent = jr_aget(jgetf_objectArray(PopupMenuInputProcessor__uget_motionGestureEventList(this)), l_lastIndex)
     if (jexc != 0) then return 0 end if
-    jv = jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+    jv = jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if (jexc != 0) then return 0 end if
   end if
   jv = jm_clear_0(PopupMenuInputProcessor__uget_motionGestureEventList(this))

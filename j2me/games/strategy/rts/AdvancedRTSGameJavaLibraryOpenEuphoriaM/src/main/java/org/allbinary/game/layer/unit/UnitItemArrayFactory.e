@@ -60,7 +60,7 @@ function UnitItemArrayFactory__m_createFlagItem_2__pOO(atom this, atom p_flagRes
     l_name = jm_substring_1__hI(l_name, l_index)
     if (jexc != 0) then return 0 end if
   end if
-  return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+  return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
   return 0
   return 0
 end function
@@ -97,15 +97,15 @@ function UnitItemArrayFactory__m_getResources_0(atom this)
   return 0
 end function
 function UnitItemArrayFactory__m_indexOf_1__pO(atom this, atom p_basicGameResources)
-  atom l_basicGameResources = 0, l_index = 0, jfirst_N78789 = 0
+  atom l_basicGameResources = 0, l_index = 0, jfirst_N79033 = 0
   l_basicGameResources = p_basicGameResources
   l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1))
-  jfirst_N78789 = 1
+  jfirst_N79033 = 1
   while 1 do
-    if (not jfirst_N78789) then
+    if (not jfirst_N79033) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N78789 = 0
+    jfirst_N79033 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     if ((jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) = l_basicGameResources) != 0) then return l_index end if
   end while

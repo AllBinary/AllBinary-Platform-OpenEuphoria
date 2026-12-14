@@ -56,7 +56,7 @@ end function
 function TouchButtonsListBuilder__m_add_1__pO(atom this, atom p_baseTouchInput)
   atom l_baseTouchInput = 0
   l_baseTouchInput = p_baseTouchInput
-  jv = jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
+  jv = jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

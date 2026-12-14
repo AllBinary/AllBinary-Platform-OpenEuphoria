@@ -25,7 +25,7 @@ function RectangleFilledAdjustedAnimation__init_5(atom this, atom p_width, atom 
   jv = RectangleFilledAdjustedAnimation__initFields(this)
   jv = RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX)
   jv = RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -50,7 +50,7 @@ function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(atom this, atom p_g
   l_y = p_y
   jv = jm_setBasicColorP3_3__hOOI(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
   if (jexc != 0) then return 0 end if
-  jv = RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
+  jv = RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -77,7 +77,7 @@ end function
 function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   atom l_basicColor = 0
   l_basicColor = p_basicColor
-  jv = RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

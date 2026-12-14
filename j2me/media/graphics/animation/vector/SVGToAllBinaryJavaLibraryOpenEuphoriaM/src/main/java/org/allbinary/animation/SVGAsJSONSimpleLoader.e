@@ -90,7 +90,7 @@ function SVGAsJSONSimpleLoader__s_getInstance_0()
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
-  atom l_svgAsJson = 0, l_root = 0, l_svgValue = 0, jt_0 = 0, l_svg = 0, l_pointVector = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N70519 = 0, l_key = 0, l_value = 0, jt_1 = 0, jt_2 = 0, l_e = 0
+  atom l_svgAsJson = 0, l_root = 0, l_svgValue = 0, jt_0 = 0, l_svg = 0, l_pointVector = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N71140 = 0, l_key = 0, l_value = 0, jt_1 = 0, jt_2 = 0, l_e = 0
   l_svgAsJson = p_svgAsJson
   if ((l_svgAsJson = 0) != 0) then return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end if
   while 1 do
@@ -101,7 +101,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
     if ((l_svgValue = 0) != 0) then
       jt_0 = l_root
     else
-      jt_0 = jm_asObject_2__hOS(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
+      jt_0 = jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
     end if
     l_svg = jt_0
     if (jexc != 0) then exit end if
@@ -111,12 +111,12 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
     if (jexc != 0) then exit end if
     l_size = jr_alen(l_objectArray)
     l_index = 0
-    jfirst_N70519 = 1
+    jfirst_N71140 = 1
     while 1 do
-      if (not jfirst_N70519) then
+      if (not jfirst_N71140) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N70519 = 0
+      jfirst_N71140 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_key = jr_aget(l_objectArray, l_index)
       if (jexc != 0) then exit end if
@@ -142,7 +142,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
       end if
     end while
     if (jexc != 0) then exit end if
-    return jm_toPoints_1__hO(this, l_pointVector)
+    return jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector)
     exit
   end while
   jt_2 = (jexc != 0)
@@ -160,7 +160,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(atom this, atom p_svgAsJson)
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(atom this, atom p_pointVector, atom p_value, atom p_shapeType)
-  atom l_pointVector = 0, l_value = 0, l_shapeType = 0, l_array = 0, l_size = 0, l_index = 0, jfirst_N71414 = 0
+  atom l_pointVector = 0, l_value = 0, l_shapeType = 0, l_array = 0, l_size = 0, l_index = 0, jfirst_N72035 = 0
   l_pointVector = p_pointVector
   l_value = p_value
   l_shapeType = p_shapeType
@@ -169,19 +169,19 @@ function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(atom this, atom p_pointVecto
     l_size = jm_length_0(l_array)
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N71414 = 1
+    jfirst_N72035 = 1
     while 1 do
-      if (not jfirst_N71414) then
+      if (not jfirst_N72035) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71414 = 0
+      jfirst_N72035 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_addShape_3__hOUO(this, l_pointVector, jm_opt_1__hI(l_array, l_index), l_shapeType)
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
   else
-    jv = jm_addShape_3__hOOO(this, l_pointVector, l_value, l_shapeType)
+    jv = jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this, l_pointVector, l_value, l_shapeType)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -192,17 +192,17 @@ function SVGAsJSONSimpleLoader__m_addShape_3__pOOO(atom this, atom p_pointVector
   l_pointVector = p_pointVector
   l_value = p_value
   l_shapeType = p_shapeType
-  l_shape = jm_asObject_2__hOS(this, l_value, jm_getName_0(l_shapeType))
+  l_shape = jm_asObject_2__hOS__xAny_String(this, l_value, jm_getName_0(l_shapeType))
   if (jexc != 0) then return 0 end if
   if ((l_shapeType = jgetf_LINE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this))) != 0) then
-    jv = jm_addLine_2__hOO(this, l_pointVector, l_shape)
+    jv = jm_addLine_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape)
     if (jexc != 0) then return 0 end if
   else
     if ((l_shapeType = jgetf_CIRCLE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this))) != 0) then
-      jv = jm_addCircle_2__hOO(this, l_pointVector, l_shape)
+      jv = jm_addCircle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape)
       if (jexc != 0) then return 0 end if
     else
-      jv = jm_addRectangle_2__hOO(this, l_pointVector, l_shape)
+      jv = jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape)
       if (jexc != 0) then return 0 end if
     end if
   end if
@@ -213,43 +213,43 @@ function SVGAsJSONSimpleLoader__m_addLine_2__pOO(atom this, atom p_pointVector, 
   atom l_pointVector = 0, l_line = 0
   l_pointVector = p_pointVector
   l_line = p_line
-  jv = jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)))
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)))
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addSeparator_1__hO(this, l_pointVector)
+  jv = jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(atom this, atom p_pointVector, atom p_circle)
-  atom l_pointVector = 0, l_circle = 0, l_cx = 0, l_cy = 0, l_radius = 0, l_index = 0, jfirst_N72506 = 0, l_angle = 0, l_x = 0, l_y = 0
+  atom l_pointVector = 0, l_circle = 0, l_cx = 0, l_cy = 0, l_radius = 0, l_index = 0, jfirst_N73127 = 0, l_angle = 0, l_x = 0, l_y = 0
   l_pointVector = p_pointVector
   l_circle = p_circle
-  l_cx = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this))
+  l_cx = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this))
   if (jexc != 0) then return 0 end if
-  l_cy = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this))
+  l_cy = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this))
   if (jexc != 0) then return 0 end if
-  l_radius = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this))
+  l_radius = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N72506 = 1
+  jfirst_N73127 = 1
   while 1 do
-    if (not jfirst_N72506) then
+    if (not jfirst_N73127) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N72506 = 0
+    jfirst_N73127 = 0
     if (not ((l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)) != 0)) then exit end if
     l_angle = jd(jr_ddiv(jf(jd((jf(jd((jf(Math__sget_PI()) * jf(4611686018427387904)))) * jf(jl2d(l_index))))), jf(jl2d(SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)))))
     l_x = ji(Math__s_round_1(jd((jf(jl2d(l_cx)) + jf(jd((jf(Math__s_cos_1(l_angle)) * jf(jl2d(l_radius)))))))))
     if (jexc != 0) then exit end if
     l_y = ji(Math__s_round_1(jd((jf(jl2d(l_cy)) + jf(jd((jf(Math__s_sin_1(l_angle)) * jf(jl2d(l_radius)))))))))
     if (jexc != 0) then exit end if
-    jv = jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y)
+    jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = jm_addSeparator_1__hO(this, l_pointVector)
+  jv = jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -258,25 +258,25 @@ function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(atom this, atom p_pointVec
   atom l_pointVector = 0, l_rectangle = 0, l_x = 0, l_y = 0, l_width = 0, l_height = 0
   l_pointVector = p_pointVector
   l_rectangle = p_rectangle
-  l_x = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0)
+  l_x = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0)
   if (jexc != 0) then return 0 end if
-  l_y = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0)
+  l_y = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0)
   if (jexc != 0) then return 0 end if
-  l_width = jm_readInt_2__hOS(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)))
+  l_width = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)))
   if (jexc != 0) then return 0 end if
-  l_height = jm_readInt_2__hOS(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)))
+  l_height = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y)
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), l_y)
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)))
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, l_x, ji((l_y + l_height)))
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, ji((l_y + l_height)))
   if (jexc != 0) then return 0 end if
-  jv = jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y)
+  jv = jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_addSeparator_1__hO(this, l_pointVector)
+  jv = jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -290,7 +290,7 @@ function SVGAsJSONSimpleLoader__m_addPoint_3__pOII(atom this, atom p_pointVector
   jt_0 = jr_newArray(2)
   jv = jr_aput(jt_0, 0, l_x)
   jv = jr_aput(jt_0, 1, l_y)
-  jv = jm_add_1__hA(jt_1, jt_0)
+  jv = jm_add_1__hA__xintA(jt_1, jt_0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -302,7 +302,7 @@ function SVGAsJSONSimpleLoader__m_addSeparator_1__pO(atom this, atom p_pointVect
   jt_0 = jr_newArray(2)
   jv = jr_aput(jt_0, 0, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0))
   jv = jr_aput(jt_0, 1, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1))
-  jv = jm_add_1__hA(jt_1, jt_0)
+  jv = jm_add_1__hA__xintA(jt_1, jt_0)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -317,7 +317,7 @@ function SVGAsJSONSimpleLoader__m_readInt_2__pOS(atom this, atom p_anyType, atom
     jv = jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_MISSING_KEY_PREFIX(this), l_key)))
     if (jexc != 0) then return 0 end if
   end if
-  return jm_toInt_2__hOS(this, l_value, l_key)
+  return jm_toInt_2__hOS__xAny_String(this, l_value, l_key)
   return 0
   return 0
 end function
@@ -330,7 +330,7 @@ function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(atom this, atom p_anyType, ato
     if (jm_has_1__hS(l_anyType, l_key) != 0) then
       l_value = jm_get_1__hS(l_anyType, l_key)
       if (jexc != 0) then exit end if
-      return jm_toInt_2__hOS(this, l_value, l_key)
+      return jm_toInt_2__hOS__xAny_String(this, l_value, l_key)
     end if
     exit
   end while
@@ -354,7 +354,7 @@ function SVGAsJSONSimpleLoader__m_toInt_2__pOS(atom this, atom p_value, atom p_k
   l_value = p_value
   l_key = p_key
   if (jisa(jclass(l_value), jcid_Number) != 0) then return ji(Math__s_round_1(jm_doubleValue_0(l_value))) end if
-  if (jisa(jclass(l_value), jcid_String) != 0) then return ji(Math__s_round_1(Double__s_parseDouble_1__hO(l_value))) end if
+  if (jisa(jclass(l_value), jcid_String) != 0) then return ji(Math__s_round_1(Double__s_parseDouble_1__hO__xString(l_value))) end if
   jv = jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this), l_key)))
   if (jexc != 0) then return 0 end if
   return 0
@@ -371,18 +371,18 @@ function SVGAsJSONSimpleLoader__m_asObject_2__pOS(atom this, atom p_value, atom 
   return 0
 end function
 function SVGAsJSONSimpleLoader__m_toPoints_1__pO(atom this, atom p_pointVector)
-  atom l_pointVector = 0, l_points = 0, l_index = 0, jfirst_N75136 = 0, l_point = 0
+  atom l_pointVector = 0, l_points = 0, l_index = 0, jfirst_N75757 = 0, l_point = 0
   l_pointVector = p_pointVector
   if ((jm_size_0(l_pointVector) = 0) != 0) then return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end if
   l_points = jr_newArray2(jm_size_0(l_pointVector), 2)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N75136 = 1
+  jfirst_N75757 = 1
   while 1 do
-    if (not jfirst_N75136) then
+    if (not jfirst_N75757) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75136 = 0
+    jfirst_N75757 = 0
     if (not ((l_index < jm_size_0(l_pointVector)) != 0)) then exit end if
     l_point = jm_get_1__hI(l_pointVector, l_index)
     if (jexc != 0) then exit end if
@@ -395,7 +395,7 @@ function SVGAsJSONSimpleLoader__m_toPoints_1__pO(atom this, atom p_pointVector)
   return 0
 end function
 function SVGAsJSONSimpleLoader__s_main_1__pA(atom p_args)
-  atom l_args = 0, l_svgAsJson = 0, l_points = 0, l_stringBuilder = 0, l_size = 0, l_index = 0, jfirst_N75695 = 0, l_size2 = 0, l_index2 = 0, jfirst_N75761 = 0
+  atom l_args = 0, l_svgAsJson = 0, l_points = 0, l_stringBuilder = 0, l_size = 0, l_index = 0, jfirst_N76316 = 0, l_size2 = 0, l_index2 = 0, jfirst_N76382 = 0
   jv = SVGAsJSONSimpleLoader__clinit()
   l_args = p_args
   l_svgAsJson = jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_3cf43a2813aedc9b), jr_str(jls_fc34eddafc717a0b)), jr_str(jls_cfdec9663c68526f)), jr_str(jls_b2c4b9ace47af99f)), jr_str(jls_026a98dc5d9092a3)), jr_str(jls_96543a046db70112)), jr_str(jls_21f53a14ead3d8d1)), jr_str(jls_da3b239ad9a693ee)), jr_str(jls_8286bd7d3962b55b)), jr_str(jls_573b3a0bed59205d))
@@ -405,22 +405,22 @@ function SVGAsJSONSimpleLoader__s_main_1__pA(atom p_args)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_points)
   l_index = 0
-  jfirst_N75695 = 1
+  jfirst_N76316 = 1
   while 1 do
-    if (not jfirst_N75695) then
+    if (not jfirst_N76316) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75695 = 0
+    jfirst_N76316 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_size2 = jr_alen(jr_aget(l_points, l_index))
     if (jexc != 0) then exit end if
     l_index2 = 0
-    jfirst_N75761 = 1
+    jfirst_N76382 = 1
     while 1 do
-      if (not jfirst_N75761) then
+      if (not jfirst_N76382) then
         l_index2 = ji((l_index2 + 1))
       end if
-      jfirst_N75761 = 0
+      jfirst_N76382 = 0
       if (not ((l_index2 < l_size2) != 0)) then exit end if
       jv = jm_appendint_1__hU(l_stringBuilder, ji(jr_aget(jr_aget(l_points, l_index), l_index2)))
       if (jexc != 0) then exit end if

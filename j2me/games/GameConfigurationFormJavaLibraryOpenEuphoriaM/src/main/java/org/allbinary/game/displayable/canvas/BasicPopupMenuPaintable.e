@@ -54,7 +54,7 @@ function BasicPopupMenuPaintable__init_3(atom this, atom p_rectangle, atom p_bac
     jv = BasicPopupMenuPaintable__uset_animationInterface(this, RectangleFilledAnimation__new_3(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this)), jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this)), jgetf_TRANSPARENT_GREY(BasicColorFactory__s_getInstance_0())))
     if (jexc != 0) then return 0 end if
   end if
-  jv = jm_init_1__hO(this, l_rectangle)
+  jv = jm_init_1__hO__xRectangle(this, l_rectangle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -77,11 +77,11 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(atom this, atom p_gr
   if (jexc != 0) then return 0 end if
   l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  jv = jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
+  jv = jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
   if (jexc != 0) then return 0 end if
   l_BORDER = 0
   if (((J2MEUtil__s_isHTML_0() != 0) or (l_isOpenGL != 0)) != 0) then
-    l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2)
+    l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2)
     if (jexc != 0) then return 0 end if
   else
     jt_0 = (AndroidUtil__s_isAndroid_0() != 0)
@@ -93,10 +93,10 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(atom this, atom p_gr
       jt_1 = (SWTUtil__sget_isSWT() != 0)
     end if
     if (jt_1 != 0) then
-      l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font)
+      l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)
       if (jexc != 0) then return 0 end if
     else
-      l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2))
+      l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2))
       if (jexc != 0) then return 0 end if
     end if
   end if
@@ -154,7 +154,7 @@ end function
 function BasicPopupMenuPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_point = 0, l_x = 0, l_y = 0, l_width = 0, l_height = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_point = jm_getPoint_0(BasicPopupMenuPaintable__uget_rectangle(this))
   if (jexc != 0) then return 0 end if
@@ -166,11 +166,11 @@ function BasicPopupMenuPaintable__m_paint_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   l_height = jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0)
+  jv = jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0)
   if (jexc != 0) then return 0 end if
   jv = jm_drawRect_4__hIIII(l_graphics, l_x, l_y, l_width, l_height)
   if (jexc != 0) then return 0 end if

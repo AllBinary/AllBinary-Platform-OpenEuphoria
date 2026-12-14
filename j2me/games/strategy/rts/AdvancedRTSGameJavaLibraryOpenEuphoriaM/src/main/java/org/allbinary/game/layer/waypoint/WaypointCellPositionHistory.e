@@ -55,26 +55,26 @@ function WaypointCellPositionHistory__m_add_2__pOO(atom this, atom p_cellPositio
   atom l_cellPosition = 0, l_layerInterface = 0
   l_cellPosition = p_cellPosition
   l_layerInterface = p_layerInterface
-  jv = jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+  jv = jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
+  jv = jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function WaypointCellPositionHistory__m_addList_2__pOO(atom this, atom p_list, atom p_layerInterface)
-  atom l_list = 0, l_layerInterface = 0, l_index = 0, jfirst_N68961 = 0
+  atom l_list = 0, l_layerInterface = 0, l_index = 0, jfirst_N68976 = 0
   l_list = p_list
   l_layerInterface = p_layerInterface
   l_index = ji((jm_size_0(l_list) - 1))
-  jfirst_N68961 = 1
+  jfirst_N68976 = 1
   while 1 do
-    if (not jfirst_N68961) then
+    if (not jfirst_N68976) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N68961 = 0
+    jfirst_N68976 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
+    jv = jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -84,7 +84,7 @@ end function
 function WaypointCellPositionHistory__m_remove_1__pO(atom this, atom p_cellPosition)
   atom l_cellPosition = 0, l_index = 0
   l_cellPosition = p_cellPosition
-  l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+  l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
   if (jexc != 0) then return 0 end if
   if ((l_index >= 0) != 0) then
     jv = jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this), l_index)
@@ -100,7 +100,7 @@ function WaypointCellPositionHistory__m_removeLayer_1__pO(atom this, atom p_laye
   l_layerInterface = p_layerInterface
   l_index = 0
   while ((l_index != (-1)) != 0) do
-    l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
+    l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
     if (jexc != 0) then exit end if
     if ((l_index >= 0) != 0) then
       jv = jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this), l_index)
@@ -124,22 +124,22 @@ end function
 function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(atom this, atom p_cellPosition)
   atom l_cellPosition = 0
   l_cellPosition = p_cellPosition
-  return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+  return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
   return 0
   return 0
 end function
 function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_index = 0, jfirst_N69772 = 0
+  atom l_list = 0, l_index = 0, jfirst_N69787 = 0
   l_list = p_list
   l_index = ji((jm_size_0(l_list) - 1))
-  jfirst_N69772 = 1
+  jfirst_N69787 = 1
   while 1 do
-    if (not jfirst_N69772) then
+    if (not jfirst_N69787) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N69772 = 0
+    jfirst_N69787 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    if (jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)) != 0) then return 1 end if
+    if (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)) != 0) then return 1 end if
   end while
   if (jexc != 0) then return 0 end if
   return 0
@@ -149,7 +149,7 @@ end function
 function WaypointCellPositionHistory__m_getLayerInterface_1__pO(atom this, atom p_cellPosition)
   atom l_cellPosition = 0, l_index = 0
   l_cellPosition = p_cellPosition
-  l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+  l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
   if (jexc != 0) then return 0 end if
   if ((l_index >= 0) != 0) then
     return jm_get_1__hI(WaypointCellPositionHistory__uget_layerList(this), l_index)

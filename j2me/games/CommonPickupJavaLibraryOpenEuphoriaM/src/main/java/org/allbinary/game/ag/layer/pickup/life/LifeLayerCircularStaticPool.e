@@ -19,7 +19,7 @@ function LifeLayerCircularStaticPool__init_2(atom this, atom p_allbinaryLayerFac
   jv = AllBinaryLayerCircularPool__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = LifeLayerCircularStaticPool__initFields(this)
-  jv = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+  jv = AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -41,7 +41,7 @@ function LifeLayerCircularStaticPool__m_visit_1__pO(atom this, atom p_sourceLaye
   l_lifeInterfaceCompositeInterface = l_sourceLayerInterface
   l_lifeInterface = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
   if (jexc != 0) then return 0 end if
-  jv = jm_visit_1__hO(l_lifeLayer, l_lifeInterface)
+  jv = jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

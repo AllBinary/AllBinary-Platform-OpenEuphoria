@@ -101,7 +101,7 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(atom this, atom p_i
     if (jexc != 0) then exit end if
     l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
     if (jexc != 0) then exit end if
-    jv = jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+    jv = jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
     if (jexc != 0) then exit end if
     exit
   end while
@@ -112,7 +112,7 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(atom this, atom p_i
   if jt_0 then
     l_e = jexc
     jexc = 0
-    jv = jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+    jv = jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
     if (jexc != 0) then return 0 end if
     jv = jm_put_4__hSOSU(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e)
     if (jexc != 0) then return 0 end if
@@ -157,18 +157,18 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(atom this, atom p_i
   return 0
 end function
 function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(atom this, atom p_stringArray)
-  atom l_stringArray = 0, l_stringMaker = 0, l_size = 0, l_index = 0, jfirst_N71858 = 0
+  atom l_stringArray = 0, l_stringMaker = 0, l_size = 0, l_index = 0, jfirst_N73413 = 0
   l_stringArray = p_stringArray
   l_stringMaker = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_stringArray)
   l_index = 0
-  jfirst_N71858 = 1
+  jfirst_N73413 = 1
   while 1 do
-    if (not jfirst_N71858) then
+    if (not jfirst_N73413) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71858 = 0
+    jfirst_N73413 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index))
     if (jexc != 0) then exit end if

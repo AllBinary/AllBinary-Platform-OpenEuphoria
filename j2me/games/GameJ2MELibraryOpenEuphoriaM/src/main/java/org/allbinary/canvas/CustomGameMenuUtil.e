@@ -33,7 +33,7 @@ function CustomGameMenuUtil__s_add_1__pO(atom p_canvas)
   l_canvas = p_canvas
   l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) != 0) then
+  if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas) != 0) then
   else
     if (J2MEUtil__s_isHTML_0() != 0) then
     else

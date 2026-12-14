@@ -53,7 +53,7 @@ function KeyValueDrawCharArray__m_paint_2__pOI(atom this, atom p_graphics, atom 
   atom l_graphics = 0, l_y = 0
   l_graphics = p_graphics
   l_y = p_y
-  jv = jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_drawString_4__hSIII(l_graphics, KeyValueDrawCharArray__uget_LABEL(this), KeyValueDrawCharArray__uget_labelX(this), l_y, 0)
   if (jexc != 0) then return 0 end if

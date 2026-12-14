@@ -65,7 +65,7 @@ end function
 function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+  return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
   return 0
   return 0
 end function
@@ -79,14 +79,14 @@ end function
 function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+  return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
   return 0
   return 0
 end function
 function CurrentlyPressedTouchButtonSingleton__m_add_1__pO(atom this, atom p_touchButtonInput)
   atom l_touchButtonInput = 0
   l_touchButtonInput = p_touchButtonInput
-  jv = jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+  jv = jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

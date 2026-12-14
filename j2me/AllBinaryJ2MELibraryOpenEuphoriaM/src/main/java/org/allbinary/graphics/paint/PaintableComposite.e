@@ -43,7 +43,7 @@ function PaintableComposite__m_paint_1__pO(atom this, atom p_graphics)
     end if
     jfirst_N66519 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+    jv = jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -61,7 +61,7 @@ function PaintableComposite__m_paintThreed_1__pO(atom this, atom p_graphics)
     end if
     jfirst_N66722 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+    jv = jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

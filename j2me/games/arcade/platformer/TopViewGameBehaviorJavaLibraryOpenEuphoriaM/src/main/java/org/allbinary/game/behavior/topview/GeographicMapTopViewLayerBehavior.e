@@ -116,18 +116,18 @@ function GeographicMapTopViewLayerBehavior__m_right_4__pAAOO(atom this, atom p_g
   return 0
 end function
 function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(atom this, atom p_geographicMapInterfaceArray, atom p_geographicMapCellTypeArray)
-  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N72557 = 0
+  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N72572 = 0
   l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
   l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
   l_size = jr_alen(l_geographicMapInterfaceArray)
   l_basicTopViewGeographicMapCellTypeFactory = 0
   l_index = 0
-  jfirst_N72557 = 1
+  jfirst_N72572 = 1
   while 1 do
-    if (not jfirst_N72557) then
+    if (not jfirst_N72572) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N72557 = 0
+    jfirst_N72572 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
     if (jexc != 0) then exit end if
@@ -139,18 +139,18 @@ function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(atom this, at
   return 0
 end function
 function GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(atom this, atom p_geographicMapInterfaceArray, atom p_geographicMapCellTypeArray)
-  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N72922 = 0
+  atom l_geographicMapInterfaceArray = 0, l_geographicMapCellTypeArray = 0, l_size = 0, l_basicTopViewGeographicMapCellTypeFactory = 0, l_index = 0, jfirst_N72937 = 0
   l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
   l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
   l_size = jr_alen(l_geographicMapInterfaceArray)
   l_basicTopViewGeographicMapCellTypeFactory = 0
   l_index = 0
-  jfirst_N72922 = 1
+  jfirst_N72937 = 1
   while 1 do
-    if (not jfirst_N72922) then
+    if (not jfirst_N72937) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N72922 = 0
+    jfirst_N72937 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
     if (jexc != 0) then exit end if

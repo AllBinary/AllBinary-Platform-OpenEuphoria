@@ -87,7 +87,7 @@ end function
 function HelpPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_halfWidth = 0, l_size = 0, l_index = 0, jfirst_N71179 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_halfWidth = jm_getLastHalfWidth_0(HelpPaintable__uget_displayInfo(this))
   if (jexc != 0) then return 0 end if

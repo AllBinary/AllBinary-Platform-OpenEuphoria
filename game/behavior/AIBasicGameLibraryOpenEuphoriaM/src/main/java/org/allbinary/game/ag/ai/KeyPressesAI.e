@@ -16,7 +16,7 @@ function KeyPressesAI__initFields(atom this)
   return 0
 end function
 function KeyPressesAI__init_3(atom this, atom p_hashtable, atom p_ownerLayerInterface, atom p_gameInput)
-  atom l_hashtable = 0, l_ownerLayerInterface = 0, l_gameInput = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N71134 = 0
+  atom l_hashtable = 0, l_ownerLayerInterface = 0, l_gameInput = 0, l_objectArray = 0, l_size = 0, l_index = 0, jfirst_N71192 = 0
   l_hashtable = p_hashtable
   l_ownerLayerInterface = p_ownerLayerInterface
   l_gameInput = p_gameInput
@@ -25,18 +25,18 @@ function KeyPressesAI__init_3(atom this, atom p_hashtable, atom p_ownerLayerInte
   jv = KeyPressesAI__initFields(this)
   jv = KeyPressesAI__uset_keys(this, jr_newArray(jm_size_0(l_hashtable)))
   if (jexc != 0) then return 0 end if
-  l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+  l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(l_objectArray)
   l_index = 0
-  jfirst_N71134 = 1
+  jfirst_N71192 = 1
   while 1 do
-    if (not jfirst_N71134) then
+    if (not jfirst_N71192) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N71134 = 0
+    jfirst_N71192 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+    jv = jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -53,16 +53,16 @@ function KeyPressesAI__new_3(atom p_hashtable, atom p_ownerLayerInterface, atom 
   return 0
 end function
 function KeyPressesAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_index = 0, jfirst_N71417 = 0
+  atom l_allBinaryLayerManager = 0, l_index = 0, jfirst_N71475 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   if (KeyPressesAI__uget_on(this) != 0) then
     l_index = 0
-    jfirst_N71417 = 1
+    jfirst_N71475 = 1
     while 1 do
-      if (not jfirst_N71417) then
+      if (not jfirst_N71475) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71417 = 0
+      jfirst_N71475 = 0
       if (not ((l_index < jr_alen(KeyPressesAI__uget_keys(this))) != 0)) then exit end if
       jv = BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)))
       if (jexc != 0) then exit end if

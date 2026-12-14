@@ -41,7 +41,7 @@ end function
 function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(atom this, atom p_allBinaryGameLayerManager)
   atom l_allBinaryGameLayerManager = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0
   l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-  jv = BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+  jv = BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
   if (jexc != 0) then return 0 end if
   l_geographicMapCompositeInterface = l_allBinaryGameLayerManager
   l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -87,7 +87,7 @@ function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(atom this, a
     end if
     return 0
   end if
-  return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface)
+  return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface)
   return 0
   return 0
 end function
@@ -96,7 +96,7 @@ function BuildingAdvancedRTSFormInput__m_add_3__pOOO(atom this, atom p_rtsPlayer
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   l_layerManager = p_layerManager
   l_layerInterface = p_layerInterface
-  jv = jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
+  jv = jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_fireEvent_1__hO(BuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
   if (jexc != 0) then return 0 end if
@@ -104,7 +104,7 @@ function BuildingAdvancedRTSFormInput__m_add_3__pOOO(atom this, atom p_rtsPlayer
     jv = jm_fireEvent_1__hO(LocalPlayerBuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
     if (jexc != 0) then return 0 end if
   end if
-  jv = BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+  jv = BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -87,7 +87,7 @@ function GameConfigurationTextInput__s_update_1__pO(atom p_textField)
   l_textField = p_textField
   l_anyType = jm_getLabel_0(l_textField)
   if (jexc != 0) then return 0 end if
-  l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+  l_gameConfigurationTextInput = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType)
   if (jexc != 0) then return 0 end if
   jv = jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField))
   if (jexc != 0) then return 0 end if

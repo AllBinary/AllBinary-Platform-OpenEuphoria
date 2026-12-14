@@ -34,9 +34,9 @@ function GameOptionsForm__init_4(atom this, atom p_commandListener, atom p_title
   if (jexc != 0) then return 0 end if
   jv = jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
   if (jexc != 0) then return 0 end if
-  jv = jm_initCommands_1__hO(this, l_commandListener)
+  jv = jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
   if (jexc != 0) then return 0 end if
-  jv = jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this))
+  jv = jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this))
   if (jexc != 0) then return 0 end if
   jv = jm_addTextFieldsIfSimulated_0(this)
   if (jexc != 0) then return 0 end if
@@ -57,7 +57,7 @@ function GameOptionsForm__m_closeClientInformation_1__pO(atom this, atom p_abeCl
   l_abeClientInformation = p_abeClientInformation
   jv = CommandForm__m_close_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_save_1__hO(this, l_abeClientInformation)
+  jv = jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -83,24 +83,24 @@ function GameOptionsForm__m_addTextFieldsIfSimulated_0(atom this)
   return 0
 end function
 function GameOptionsForm__m_addTextFields_0(atom this)
-  atom l_hashtable = 0, l_size = 0, l_objectArray = 0, l_gameConfigurationTextInput = 0, l_textField = 0, l_index = 0, jfirst_N82421 = 0
+  atom l_hashtable = 0, l_size = 0, l_objectArray = 0, l_gameConfigurationTextInput = 0, l_textField = 0, l_index = 0, jfirst_N83527 = 0
   l_hashtable = GameConfigurationTextInput__s_getHashtable_0()
   if (jexc != 0) then return 0 end if
   l_size = jm_size_0(l_hashtable)
   if (jexc != 0) then return 0 end if
-  l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+  l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
   if (jexc != 0) then return 0 end if
   l_gameConfigurationTextInput = 0
   l_textField = 0
   l_index = 0
-  jfirst_N82421 = 1
+  jfirst_N83527 = 1
   while 1 do
-    if (not jfirst_N82421) then
+    if (not jfirst_N83527) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N82421 = 0
+    jfirst_N83527 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index))
+    l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
     if (jexc != 0) then exit end if
     l_textField = TextField__new_4(jm_getLabel_0(l_gameConfigurationTextInput), jm_getText_0(l_gameConfigurationTextInput), 30, TextField__sget_ANY())
     if (jexc != 0) then exit end if
@@ -112,7 +112,7 @@ function GameOptionsForm__m_addTextFields_0(atom this)
   return 0
 end function
 function GameOptionsForm__m_addConfiguration_0(atom this)
-  atom l_METHOD_NAME = 0, l_NAME = 0, l_list = 0, l_GAUGE_CHANGE = 0, l_stringMaker = 0, l_size = 0, l_gameConfiguration = 0, l_gauge = 0, l_index = 0, jfirst_N83059 = 0
+  atom l_METHOD_NAME = 0, l_NAME = 0, l_list = 0, l_GAUGE_CHANGE = 0, l_stringMaker = 0, l_size = 0, l_gameConfiguration = 0, l_gauge = 0, l_index = 0, jfirst_N84165 = 0
   l_METHOD_NAME = jr_str(jls_edb8be92cd5cbd4c)
   l_NAME = jr_str(jls_ade219425cdcce27)
   l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0())
@@ -126,12 +126,12 @@ function GameOptionsForm__m_addConfiguration_0(atom this)
   l_gameConfiguration = 0
   l_gauge = 0
   l_index = 0
-  jfirst_N83059 = 1
+  jfirst_N84165 = 1
   while 1 do
-    if (not jfirst_N83059) then
+    if (not jfirst_N84165) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N83059 = 0
+    jfirst_N84165 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
@@ -141,9 +141,9 @@ function GameOptionsForm__m_addConfiguration_0(atom this)
     if (jexc != 0) then exit end if
     l_gauge = GameConfigurationGauge__new_1(l_gameConfiguration)
     if (jexc != 0) then exit end if
-    jv = jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE)
+    jv = jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE)
     if (jexc != 0) then exit end if
-    jv = jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this))
+    jv = jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this))
     if (jexc != 0) then exit end if
     jv = jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_gauge)
     if (jexc != 0) then exit end if
@@ -163,33 +163,33 @@ function GameOptionsForm__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function GameOptionsForm__m_save_1__pO(atom this, atom p_abeClientInformation)
-  atom l_abeClientInformation = 0, l_size = 0, l_item = 0, l_index = 0, jfirst_N83800 = 0, l_hashtable = 0, l_SCALE = 0, l_keyValuePersistance = 0, l_list = 0, l_size2 = 0, l_integer = 0, jfirst_N84577 = 0
+  atom l_abeClientInformation = 0, l_size = 0, l_item = 0, l_index = 0, jfirst_N84906 = 0, l_hashtable = 0, l_SCALE = 0, l_keyValuePersistance = 0, l_list = 0, l_size2 = 0, l_integer = 0, jfirst_N85683 = 0
   l_abeClientInformation = p_abeClientInformation
   l_size = jm_size_0(this)
   if (jexc != 0) then return 0 end if
   l_item = 0
   l_index = 0
-  jfirst_N83800 = 1
+  jfirst_N84906 = 1
   while 1 do
-    if (not jfirst_N83800) then
+    if (not jfirst_N84906) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N83800 = 0
+    jfirst_N84906 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_item = jm_get_1__hI(this, l_index)
     if (jexc != 0) then exit end if
     if (jisa(jclass(l_item), jcid_GameConfigurationGauge) != 0) then
-      jv = jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+      jv = jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
       if (jexc != 0) then exit end if
     else
       if (jisa(jclass(l_item), jcid_TextField) != 0) then
-        jv = GameConfigurationTextInput__s_update_1__hO(l_item)
+        jv = GameConfigurationTextInput__s_update_1__hO__xTextField(l_item)
         if (jexc != 0) then exit end if
       end if
     end if
@@ -207,26 +207,26 @@ function GameOptionsForm__m_save_1__pO(atom this, atom p_abeClientInformation)
   if (jexc != 0) then return 0 end if
   jv = jm_clear_0(l_keyValuePersistance)
   if (jexc != 0) then return 0 end if
-  jv = jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+  jv = jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
   if (jexc != 0) then return 0 end if
   l_list = jm_getIds_0(l_keyValuePersistance)
   if (jexc != 0) then return 0 end if
-  jv = jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
+  jv = jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
   if (jexc != 0) then return 0 end if
   l_size2 = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_integer = 0
   l_index = 0
-  jfirst_N84577 = 1
+  jfirst_N85683 = 1
   while 1 do
-    if (not jfirst_N84577) then
+    if (not jfirst_N85683) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N84577 = 0
+    jfirst_N85683 = 0
     if (not ((l_index < l_size2) != 0)) then exit end if
     l_integer = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
+    jv = jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

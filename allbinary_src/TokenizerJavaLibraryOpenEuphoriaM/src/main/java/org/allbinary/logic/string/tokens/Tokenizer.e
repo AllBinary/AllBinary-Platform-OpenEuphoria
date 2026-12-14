@@ -108,7 +108,7 @@ function Tokenizer__m_getTokensFromString_2__pSO(atom this, atom p_string, atom 
   return 0
 end function
 function Tokenizer__m_getTokens_1__pO(atom this, atom p_stringVector)
-  atom l_stringVector = 0, l_tokenHashtable = 0, l_string = 0, l_end = 0, l_size = 0, l_index = 0, jfirst_N69647 = 0
+  atom l_stringVector = 0, l_tokenHashtable = 0, l_string = 0, l_end = 0, l_size = 0, l_index = 0, jfirst_N70873 = 0
   l_stringVector = p_stringVector
   l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
   if (jexc != 0) then return 0 end if
@@ -118,12 +118,12 @@ function Tokenizer__m_getTokens_1__pO(atom this, atom p_stringVector)
   l_size = jm_size_0(l_stringVector)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N69647 = 1
+  jfirst_N70873 = 1
   while 1 do
-    if (not jfirst_N69647) then
+    if (not jfirst_N70873) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69647 = 0
+    jfirst_N70873 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)
     if (jexc != 0) then exit end if

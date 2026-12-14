@@ -45,7 +45,7 @@ function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotion
     l_gameKeyCompleteMotionGestureInputEvent = l_completeMotionGestureInputEvent
     l_gameKeyEvent = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent)
     if (jexc != 0) then exit end if
-    jv = jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+    jv = jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
     if (jexc != 0) then exit end if
     exit
   end while

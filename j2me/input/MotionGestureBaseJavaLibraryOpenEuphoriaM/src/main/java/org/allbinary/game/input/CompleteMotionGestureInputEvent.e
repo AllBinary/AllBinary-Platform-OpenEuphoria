@@ -29,7 +29,7 @@ function CompleteMotionGestureInputEvent__init_2(atom this, atom p_name, atom p_
   jv = jm_setName_1__hS(this, l_name)
   if (jexc != 0) then return 0 end if
   while 1 do
-    jv = jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+    jv = jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
     if (jexc != 0) then exit end if
     exit
   end while

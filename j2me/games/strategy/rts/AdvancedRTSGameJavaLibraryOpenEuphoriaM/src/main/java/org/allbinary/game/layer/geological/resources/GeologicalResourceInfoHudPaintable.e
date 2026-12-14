@@ -49,7 +49,7 @@ end function
 function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_font = 0
   l_graphics = p_graphics
-  jv = WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
@@ -59,7 +59,7 @@ function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(atom this
   return 0
 end function
 function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(atom this)
-  atom l_rtsLayer = 0, l_list = 0, l_total = 0, l_index = 0, jfirst_N77123 = 0, l_geographicMapCellPosition = 0
+  atom l_rtsLayer = 0, l_list = 0, l_total = 0, l_index = 0, jfirst_N77138 = 0, l_geographicMapCellPosition = 0
   jv = WaypointInfoHudPaintable__m_updateSelectionInfo_0(this)
   if (jexc != 0) then return 0 end if
   l_rtsLayer = GeologicalResourceInfoHudPaintable__uget_rtsLayerP(this)
@@ -67,9 +67,9 @@ function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(atom this)
   if (jexc != 0) then return 0 end if
   l_total = 0
   l_index = jm_size_0(l_list)
-  jfirst_N77123 = 1
+  jfirst_N77138 = 1
   while 1 do
-    jfirst_N77123 = 0
+    jfirst_N77138 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index)
@@ -86,7 +86,7 @@ end function
 function GeologicalResourceInfoHudPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics)
+  jv = WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_paint_2__hOU(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, ji((GeologicalResourceInfoHudPaintable__uget_y(this) + GeologicalResourceInfoHudPaintable__uget_fontHeight(this))))
   if (jexc != 0) then return 0 end if

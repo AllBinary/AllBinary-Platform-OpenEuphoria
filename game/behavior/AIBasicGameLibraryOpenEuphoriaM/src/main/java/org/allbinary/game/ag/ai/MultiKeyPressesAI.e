@@ -46,19 +46,19 @@ function MultiKeyPressesAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerMa
   return 0
 end function
 function MultiKeyPressesAI__m_update_0(atom this)
-  atom l_gameInput = 0, l_keys = 0, l_size = 0, l_index = 0, jfirst_N71785 = 0, l_key = 0, jfirst_N71564 = 0
+  atom l_gameInput = 0, l_keys = 0, l_size = 0, l_index = 0, jfirst_N71843 = 0, l_key = 0, jfirst_N71622 = 0
   l_gameInput = jm_getGameInput_0(this)
   if (jexc != 0) then return 0 end if
   l_keys = MultiKeyPressesAI__uget_keys(this)
   l_size = jr_alen(l_keys)
   if (jm_isOn_0(this) != 0) then
     l_index = 0
-    jfirst_N71785 = 1
+    jfirst_N71843 = 1
     while 1 do
-      if (not jfirst_N71785) then
+      if (not jfirst_N71843) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71785 = 0
+      jfirst_N71843 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_key = jm_intValue_0(jr_aget(l_keys, l_index))
       if (jexc != 0) then exit end if
@@ -70,12 +70,12 @@ function MultiKeyPressesAI__m_update_0(atom this)
     if (jexc != 0) then return 0 end if
   else
     l_index = 0
-    jfirst_N71564 = 1
+    jfirst_N71622 = 1
     while 1 do
-      if (not jfirst_N71564) then
+      if (not jfirst_N71622) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71564 = 0
+      jfirst_N71622 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_key = jm_intValue_0(jr_aget(l_keys, l_index))
       if (jexc != 0) then exit end if

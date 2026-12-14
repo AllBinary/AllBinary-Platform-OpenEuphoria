@@ -34,7 +34,7 @@ function Special3GameInputProcessor__m_processEvent_2__pOO(atom this, atom p_all
   atom l_allbinaryLayerManager = 0, l_gameKeyEvent = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_special3_2__hOO(Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
+  jv = jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

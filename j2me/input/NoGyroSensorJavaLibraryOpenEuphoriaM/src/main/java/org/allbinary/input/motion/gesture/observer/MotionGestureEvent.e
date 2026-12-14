@@ -56,7 +56,7 @@ function MotionGestureEvent__init_3(atom this, atom p_source, atom p_id, atom p_
   if (jexc != 0) then return 0 end if
   jv = MotionGestureEvent__initFields(this)
   jv = MotionGestureEvent__uset_id(this, l_id)
-  jv = jm_setMotionGesture_1__hO(this, l_motionGesture)
+  jv = jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

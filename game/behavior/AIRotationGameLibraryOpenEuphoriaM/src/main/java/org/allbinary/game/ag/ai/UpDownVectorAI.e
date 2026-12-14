@@ -64,7 +64,7 @@ function UpDownVectorAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManag
       jv = UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)))
     else
       jv = UpDownVectorAI__uset_index(this, 0)
-      jv = jm_processAI_1__hO(this, l_allBinaryLayerManager)
+      jv = jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
       if (jexc != 0) then return 0 end if
     end if
   end if

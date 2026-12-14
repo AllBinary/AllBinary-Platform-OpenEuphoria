@@ -147,7 +147,7 @@ function BasicGeographicMap__m_isOfFourDirections_2__pOO(atom this, atom p_oldGe
     end if
     jfirst_N70866 = 0
     if (not ((l_index < 4) != 0)) then exit end if
-    if ((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)) != 0) then return 1 end if
+    if ((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)) != 0) then return 1 end if
   end while
   if (jexc != 0) then return 0 end if
   return 0
@@ -325,7 +325,7 @@ function BasicGeographicMap__m_getCellTypeAtXY_2__pII(atom this, atom p_x, atom 
   l_y = p_y
   l_cellPosition = jm_getCellPositionAtXY_2__hII(this, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+  return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
   return 0
   return 0
 end function
@@ -375,7 +375,7 @@ end function
 function BasicGeographicMap__m_getCellTypeAt_1__pO(atom this, atom p_cellPosition)
   atom l_cellPosition = 0
   l_cellPosition = p_cellPosition
-  return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+  return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
   return 0
   return 0
 end function

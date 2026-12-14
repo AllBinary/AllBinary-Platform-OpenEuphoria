@@ -41,8 +41,8 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(atom this, atom p_tile
   l_idsWithTypeList = 0
   l_key = 0
   l_basicPlatormGeographicMapCellType = 0
-  while (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) != 0) do
-    l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
+  while (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) != 0) do
+    l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
     if (jexc != 0) then exit end if
     jv = jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings))
     if (jexc != 0) then exit end if

@@ -50,7 +50,7 @@ end function
 function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(atom this, atom p_geographicMapCellPosition)
   atom l_geographicMapCellPosition = 0, l_raceTrackGeographicMapCellType = 0, l_raceTrackGeographicMapCellTypeFactory = 0, jt_0 = 0
   l_geographicMapCellPosition = p_geographicMapCellPosition
-  l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
+  l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
   if (jexc != 0) then return 0 end if
   l_raceTrackGeographicMapCellTypeFactory = RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this)
   jt_0 = ((l_raceTrackGeographicMapCellType = jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(l_raceTrackGeographicMapCellTypeFactory)) != 0)
@@ -93,10 +93,10 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(atom this, atom p_a
     if (jexc != 0) then exit end if
     l_total = 0
     l_ahead = l_index
-    while (jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead)) != 0) do
+    while (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead)) != 0) do
       l_total = ji((l_total + 1))
       if ((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)) != 0) then
-        jv = jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+        jv = jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
         if (jexc != 0) then exit end if
         exit
       end if
@@ -116,7 +116,7 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(atom this, atom p_a
     end if
     jfirst_N73353 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index)
+    jv = jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -129,7 +129,7 @@ function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(atom this, atom
   if (jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
     l_index = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this), RaceTrackDropCellPositionGenerator__uget_list(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index)
+    jv = jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index)
     if (jexc != 0) then return 0 end if
   end if
   return 0

@@ -62,7 +62,7 @@ function SaveGameForm__init_4(atom this, atom p_commandListener, atom p_title, a
   if (jexc != 0) then return 0 end if
   jv = jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jls_ade219425cdcce27), l_timeString, 30, TextField__sget_ANY()))
   if (jexc != 0) then return 0 end if
-  jv = jm_initCommands_1__hO(this, l_commandListener)
+  jv = jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -87,7 +87,7 @@ function SaveGameForm__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -100,7 +100,7 @@ function CustomTextBox__m_keyPressedByDevice_2__pII(atom this, atom p_keyCode, a
     if (jexc != 0) then exit end if
     l_input = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode)
     if (jexc != 0) then exit end if
-    if (jm_isSubmission_1__hO(l_platformKeyFactory, l_input) != 0) then
+    if (jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input) != 0) then
       jv = jm_submit_0(this)
       if (jexc != 0) then exit end if
     else
@@ -143,9 +143,9 @@ function CustomTextBox__m_paint_1__pO(atom this, atom p_graphics)
     jv = jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0)
     if (jexc != 0) then return 0 end if
   end if
-  jv = jm_paintXY_3__hOII(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
   if (jexc != 0) then return 0 end if
-  jv = GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+  jv = GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -155,7 +155,7 @@ function CustomTextBox__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, 
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

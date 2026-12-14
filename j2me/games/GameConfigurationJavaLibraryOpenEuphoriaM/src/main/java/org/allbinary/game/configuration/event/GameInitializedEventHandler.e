@@ -52,7 +52,7 @@ function GameInitializedEventHandler__m_process_2__pOO(atom this, atom p_eventOb
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_gameInitializedListenerInterface = l_eventListenerInterface
-  jv = jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject)
+  jv = jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

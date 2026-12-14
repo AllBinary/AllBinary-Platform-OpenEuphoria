@@ -52,8 +52,8 @@ end function
 function KeyValueFactory__m_get_1__pS(atom this, atom p_key)
   atom l_key = 0
   l_key = p_key
-  if (((jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key) != 0) = 0) != 0) then return l_key end if
-  return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key)
+  if (((jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key) != 0) = 0) != 0) then return l_key end if
+  return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)
   return 0
   return 0
 end function

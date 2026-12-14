@@ -65,7 +65,7 @@ end function
 function LifePickedUpLayerInterfaceFactory__m_process_1__pO(atom this, atom p_sourceLayerInterface)
   atom l_sourceLayerInterface = 0
   l_sourceLayerInterface = p_sourceLayerInterface
-  jv = jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+  jv = jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

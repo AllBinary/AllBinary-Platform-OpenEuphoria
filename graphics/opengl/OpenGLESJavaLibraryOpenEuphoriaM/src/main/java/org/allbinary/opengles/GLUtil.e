@@ -68,7 +68,7 @@ function GLUtil__m_makeFloatBuffer3_3__pDDD(atom this, atom p_p_a, atom p_p_b, a
   if (jexc != 0) then return 0 end if
   jv = jm_put_1__hD(l_buffer, l_p_c)
   if (jexc != 0) then return 0 end if
-  jv = jm_position_2__hOI(this, l_buffer, 0)
+  jv = jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
   if (jexc != 0) then return 0 end if
   return l_buffer
   return 0
@@ -94,7 +94,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(atom this, atom p_p_a, atom p_p_b, 
   if (jexc != 0) then return 0 end if
   jv = jm_put_1__hD(l_buffer, l_p_d)
   if (jexc != 0) then return 0 end if
-  jv = jm_position_2__hOI(this, l_buffer, 0)
+  jv = jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
   if (jexc != 0) then return 0 end if
   return l_buffer
   return 0
@@ -119,7 +119,7 @@ function GLUtil__m_makeFloatBuffer_1__pO(atom this, atom p_byteBuffer)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = jm_position_2__hOI(this, l_buffer, 0)
+  jv = jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
   if (jexc != 0) then return 0 end if
   return l_buffer
   return 0

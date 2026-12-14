@@ -71,7 +71,7 @@ function ExceptionUtil__m_getStackTrace_1__pO(atom this, atom p_e)
     if (jexc != 0) then return 0 end if
     l_printStream = PrintStream__new_1(l_byteArrayOutputStream)
     if (jexc != 0) then return 0 end if
-    jv = jm_printStackTrace_1__hO(l_e, l_printStream)
+    jv = jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
     if (jexc != 0) then return 0 end if
     l_output = jm_toString_0(l_byteArrayOutputStream)
     if (jexc != 0) then return 0 end if

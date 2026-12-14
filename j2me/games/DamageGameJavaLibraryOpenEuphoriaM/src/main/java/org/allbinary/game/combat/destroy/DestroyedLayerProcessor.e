@@ -55,7 +55,7 @@ function DestroyedLayerProcessor__s_getInstance_0()
   return 0
 end function
 function DestroyedLayerProcessor__m_process_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_list = 0, l_size = 0, l_destroyedEventHandler = 0, l_destroyEventCircularStaticPool = 0, l_destroyedEvent = 0, l_layerInterface = 0, l_index = 0, jfirst_N74046 = 0, l_layerInterfaceCanBeNull = 0, l_commonStrings = 0
+  atom l_allBinaryLayerManager = 0, l_list = 0, l_size = 0, l_destroyedEventHandler = 0, l_destroyEventCircularStaticPool = 0, l_destroyedEvent = 0, l_layerInterface = 0, l_index = 0, jfirst_N74061 = 0, l_layerInterfaceCanBeNull = 0, l_commonStrings = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_list = jm_getList_0(this)
   if (jexc != 0) then return 0 end if
@@ -68,22 +68,22 @@ function DestroyedLayerProcessor__m_process_1__pO(atom this, atom p_allBinaryLay
   l_destroyedEvent = 0
   l_layerInterface = 0
   l_index = 0
-  jfirst_N74046 = 1
+  jfirst_N74061 = 1
   while 1 do
-    if (not jfirst_N74046) then
+    if (not jfirst_N74061) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N74046 = 0
+    jfirst_N74061 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerInterfaceCanBeNull = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
     if ((l_layerInterfaceCanBeNull != 0) != 0) then
       l_layerInterface = l_layerInterfaceCanBeNull
-      jv = jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+      jv = jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
       if (jexc != 0) then exit end if
-      l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+      l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+      jv = jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
       if (jexc != 0) then exit end if
     else
       l_commonStrings = CommonStrings__s_getInstance_0()

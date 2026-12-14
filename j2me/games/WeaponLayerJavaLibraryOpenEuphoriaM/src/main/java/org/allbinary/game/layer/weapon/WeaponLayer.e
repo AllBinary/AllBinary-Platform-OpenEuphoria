@@ -39,7 +39,7 @@ function WeaponLayer__init_8(atom this, atom p_name, atom p_remoteInfo, atom p_m
   if (jexc != 0) then return 0 end if
   jv = WeaponLayer__initFields(this)
   jv = WeaponLayer__uset_initAnimationInterface(this, l_animationInterface)
-  jv = jm_setAnimationInterface_1__hO(this, l_animationInterface)
+  jv = jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
   if (jexc != 0) then return 0 end if
   jv = WeaponLayer__uset_destroyedAnimationInterface(this, l_destroyedAnimationInterface)
   jv = WeaponLayer__uset_movement(this, l_movement)
@@ -59,7 +59,7 @@ end function
 function WeaponLayer__m_setCollidableInferface_1__pO(atom this, atom p_collidableInferface)
   atom l_collidableInferface = 0
   l_collidableInferface = p_collidableInferface
-  jv = MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface)
+  jv = MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
   if (jexc != 0) then return 0 end if
   jv = WeaponLayer__uset_collidableWeaponBehavior(this, jm_getCollidableInferface_0(this))
   if (jexc != 0) then return 0 end if
@@ -84,15 +84,15 @@ function WeaponLayer__m_init_5__pOIIOO(atom this, atom p_sourceLayerInterface, a
   l_otherAngle = p_otherAngle
   l_weaponProperties = p_weaponProperties
   l_scoreable = p_scoreable
-  jv = jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties)
+  jv = jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties)
   if (jexc != 0) then return 0 end if
   jv = jm_setReadyForExplosion_1__hZ(this, 0)
   if (jexc != 0) then return 0 end if
   jv = jm_setAnimationInterface_1__hO(this, jm_getInitAnimationInterfaceP_0(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+  jv = jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
   if (jexc != 0) then return 0 end if
-  jv = jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
+  jv = jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_setGroupInterfaces_0(this)
   if (jexc != 0) then return 0 end if
@@ -279,7 +279,7 @@ function WeaponLayer__m_paint_1__pO(atom this, atom p_graphics)
   l_graphics = p_graphics
   l_viewPosition = jm_getViewPosition_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -289,7 +289,7 @@ function WeaponLayer__m_paintThreed_1__pO(atom this, atom p_graphics)
   l_graphics = p_graphics
   l_viewPosition = jm_getViewPosition_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
+  jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -342,7 +342,7 @@ end function
 function WeaponLayer__m_set_1__pO(atom this, atom p_gl)
   atom l_gl = 0
   l_gl = p_gl
-  jv = jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl)
+  jv = jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

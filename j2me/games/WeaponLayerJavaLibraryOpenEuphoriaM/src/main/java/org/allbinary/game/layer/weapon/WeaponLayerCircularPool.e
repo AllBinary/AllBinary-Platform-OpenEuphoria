@@ -42,7 +42,7 @@ function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(atom thi
   if (jexc != 0) then return 0 end if
   jv = jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z)
   if (jexc != 0) then return 0 end if
-  jv = jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+  jv = jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
   if (jexc != 0) then return 0 end if
   return l_weaponLayer
   return 0

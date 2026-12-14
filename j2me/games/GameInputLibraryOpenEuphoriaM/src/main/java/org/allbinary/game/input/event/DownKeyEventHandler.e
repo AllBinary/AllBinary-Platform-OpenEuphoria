@@ -109,7 +109,7 @@ end function
 function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0, l_index = 0, jfirst_N67652 = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+  jv = DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
   jfirst_N67652 = 1
@@ -119,7 +119,7 @@ function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(atom this, at
     end if
     jfirst_N67652 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+    jv = jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -129,7 +129,7 @@ end function
 function DownKeyEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0, l_index = 0, jfirst_N67884 = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
   jfirst_N67884 = 1
@@ -139,7 +139,7 @@ function DownKeyEventHandler__m_removeListener_1__pO(atom this, atom p_eventList
     end if
     jfirst_N67884 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+    jv = jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

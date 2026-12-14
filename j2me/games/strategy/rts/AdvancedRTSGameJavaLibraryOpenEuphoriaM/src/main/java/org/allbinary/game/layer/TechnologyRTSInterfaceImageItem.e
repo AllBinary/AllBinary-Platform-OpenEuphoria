@@ -97,9 +97,9 @@ function TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII(atom this, atom p_gr
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   l_xa = ji((l_x + 2))
   jv = jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_COST(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY(this))), 0)

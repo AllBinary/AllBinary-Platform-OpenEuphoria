@@ -51,7 +51,7 @@ function FeaturedResourceRelativeRelationshipFactory__s_getInstance_0()
   return 0
 end function
 function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(atom this, atom p_resource, atom p_layer)
-  atom l_resource = 0, l_layer = 0, l_featureReleaseList = 0, l_size = 0, l_index = 0, jfirst_N69844 = 0, l_featureInterface = 0, l_list = 0
+  atom l_resource = 0, l_layer = 0, l_featureReleaseList = 0, l_size = 0, l_index = 0, jfirst_N69859 = 0, l_featureInterface = 0, l_list = 0
   l_resource = p_resource
   l_layer = p_layer
   l_featureReleaseList = jm_getList_0(this)
@@ -59,19 +59,19 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
   l_size = jm_size_0(jm_getList_0(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N69844 = 1
+  jfirst_N69859 = 1
   while 1 do
-    if (not jfirst_N69844) then
+    if (not jfirst_N69859) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N69844 = 0
+    jfirst_N69859 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_featureInterface = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index)
     if (jexc != 0) then exit end if
     if (jm_isFeature_0(l_featureInterface) != 0) then
       l_list = jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource)
       if (jexc != 0) then exit end if
-      if ((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))) != 0) then return jm_duplicate_2__hOO(this, l_list, l_layer) end if
+      if ((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))) != 0) then return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer) end if
     end if
   end while
   if (jexc != 0) then return 0 end if
@@ -81,7 +81,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
   return 0
 end function
 function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(atom this, atom p_list, atom p_layer)
-  atom l_list = 0, l_layer = 0, l_pointFactory = 0, l_newList = 0, l_size = 0, l_index = 0, jfirst_N70436 = 0, l_relativeRelationship = 0
+  atom l_list = 0, l_layer = 0, l_pointFactory = 0, l_newList = 0, l_size = 0, l_index = 0, jfirst_N70451 = 0, l_relativeRelationship = 0
   l_list = p_list
   l_layer = p_layer
   l_pointFactory = PointFactory__s_getInstance_0()
@@ -91,16 +91,16 @@ function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(atom th
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N70436 = 1
+  jfirst_N70451 = 1
   while 1 do
-    if (not jfirst_N70436) then
+    if (not jfirst_N70451) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70436 = 0
+    jfirst_N70451 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_relativeRelationship = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+    jv = jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

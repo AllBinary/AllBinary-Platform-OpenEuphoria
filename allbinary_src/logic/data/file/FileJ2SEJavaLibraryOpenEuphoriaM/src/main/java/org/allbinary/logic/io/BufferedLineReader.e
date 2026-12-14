@@ -19,7 +19,7 @@ function BufferedLineReader__init_1(atom this, atom p_file)
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = BufferedLineReader__initFields(this)
-  jv = BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
+  jv = BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -35,7 +35,7 @@ function PCGameInputMapping__m_init_1__pO(atom this, atom p_abeClientInformation
   if (jexc != 0) then return 0 end if
   jv = PCKeyFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
-  jv = PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+  jv = PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
   if (jexc != 0) then return 0 end if
   jt_0 = ((jm_getTotalMapped_0(this) = 0) != 0)
   if not jt_0 then
@@ -44,7 +44,7 @@ function PCGameInputMapping__m_init_1__pO(atom this, atom p_abeClientInformation
   if (jt_0 != 0) then
     jv = jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_save_1__hO(this, l_abeClientInformation)
+    jv = jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (jexc != 0) then return 0 end if
   end if
   return 0

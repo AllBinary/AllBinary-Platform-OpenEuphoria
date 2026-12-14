@@ -73,7 +73,7 @@ function ABTextItem__m_paintXY_3__pOII(atom this, atom p_graphics, atom p_x, ato
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+  jv = CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

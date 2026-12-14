@@ -47,15 +47,15 @@ function CustomTextAnimation__m_paintXY_3__pOII(atom this, atom p_graphics, atom
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_existingFont = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+  jv = TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
   if (jexc != 0) then return 0 end if
-  jv = jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+  jv = jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -78,7 +78,7 @@ function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(atom this, atom p_te
   atom l_text = 0, l_textChangeListener = 0
   l_text = p_text
   l_textChangeListener = p_textChangeListener
-  jv = TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener)
+  jv = TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

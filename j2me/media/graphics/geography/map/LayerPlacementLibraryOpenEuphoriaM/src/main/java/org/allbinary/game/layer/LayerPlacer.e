@@ -37,22 +37,22 @@ function LayerPlacer__new_2(atom p_layerInterfaceVisitor, atom p_dimension)
   return 0
 end function
 function LayerPlacer__m_processList_1__pO(atom this, atom p_list)
-  atom l_list = 0, l_size = 0, l_layerPlacementInterface = 0, l_index = 0, jfirst_N70008 = 0
+  atom l_list = 0, l_size = 0, l_layerPlacementInterface = 0, l_index = 0, jfirst_N70066 = 0
   l_list = p_list
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_layerPlacementInterface = 0
   l_index = 0
-  jfirst_N70008 = 1
+  jfirst_N70066 = 1
   while 1 do
-    if (not jfirst_N70008) then
+    if (not jfirst_N70066) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70008 = 0
+    jfirst_N70066 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_process_1__hO(this, l_layerPlacementInterface)
+    jv = jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -62,7 +62,7 @@ end function
 function LayerPlacer__m_process_1__pO(atom this, atom p_layerPlacementInterface)
   atom l_layerPlacementInterface = 0, l_relativePoint = 0, l_layerInterfaceFactory = 0, l_hashtable = 0, l_enumeration = 0, l_point = 0, l_layerHashtable = 0, l_x = 0, l_y = 0, l_z = 0, l_layerInterface = 0
   l_layerPlacementInterface = p_layerPlacementInterface
-  l_relativePoint = jm_getPoint_1__hO(this, l_layerPlacementInterface)
+  l_relativePoint = jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
   if (jexc != 0) then return 0 end if
   l_layerInterfaceFactory = LayerInterfaceFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -76,10 +76,10 @@ function LayerPlacer__m_process_1__pO(atom this, atom p_layerPlacementInterface)
   l_y = 0
   l_z = 0
   l_layerInterface = 0
-  while (jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration) != 0) do
-    l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
+  while (jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration) != 0) do
+    l_point = jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
     if (jexc != 0) then exit end if
-    l_layerHashtable = jm_get_1__hO(l_hashtable, l_point)
+    l_layerHashtable = jm_get_1__hO__xGPoint(l_hashtable, l_point)
     if (jexc != 0) then exit end if
     l_x = ji((jm_getX_0(l_point) + jm_getX_0(l_relativePoint)))
     if (jexc != 0) then exit end if
@@ -87,9 +87,9 @@ function LayerPlacer__m_process_1__pO(atom this, atom p_layerPlacementInterface)
     if (jexc != 0) then exit end if
     l_z = ji((jm_getZ_0(l_point) + jm_getZ_0(l_relativePoint)))
     if (jexc != 0) then exit end if
-    l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
+    l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
     if (jexc != 0) then exit end if
-    jv = jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
+    jv = jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

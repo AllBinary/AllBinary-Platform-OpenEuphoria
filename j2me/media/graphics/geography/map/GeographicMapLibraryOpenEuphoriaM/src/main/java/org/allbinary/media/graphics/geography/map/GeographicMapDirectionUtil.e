@@ -177,7 +177,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
   end if
   l_stringMaker = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
-  l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jls_00a00d4ea91014b6)), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
+  l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jls_00a00d4ea91014b6)), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
   if (jexc != 0) then return 0 end if
   jv = jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
   if (jexc != 0) then return 0 end if
@@ -239,11 +239,11 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
+  jv = jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_EQUAL(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
+  jv = jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
   if (jexc != 0) then return 0 end if
   jv = jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
   if (jexc != 0) then return 0 end if

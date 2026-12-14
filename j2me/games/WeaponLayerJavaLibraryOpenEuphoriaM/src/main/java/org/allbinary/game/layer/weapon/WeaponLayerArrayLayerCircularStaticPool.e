@@ -58,14 +58,14 @@ function WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0()
   return 0
 end function
 function WeaponLayerArrayLayerCircularStaticPool__m_init_0(atom this)
-  atom l_index = 0, jfirst_N72117 = 0
+  atom l_index = 0, jfirst_N72132 = 0
   l_index = 0
-  jfirst_N72117 = 1
+  jfirst_N72132 = 1
   while 1 do
-    if (not jfirst_N72117) then
+    if (not jfirst_N72132) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N72117 = 0
+    jfirst_N72132 = 0
     if (not ((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)) != 0)) then exit end if
     jv = jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1))
     if (jexc != 0) then exit end if

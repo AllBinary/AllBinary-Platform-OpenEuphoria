@@ -68,7 +68,7 @@ function OpenGLESImage__init_3(atom this, atom p_image, atom p_bitmapFactory, at
   jv = Image__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = OpenGLESImage__initFields(this)
-  jv = OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+  jv = OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
   if (jexc != 0) then return 0 end if
   jv = OpenGLESImage__uset_textureFactory(this, l_textureFactory)
   return 0

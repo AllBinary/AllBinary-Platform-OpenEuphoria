@@ -118,7 +118,7 @@ function GameInputMappingCanvas__m_initCommands_1__pO(atom this, atom p_cmdListe
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, GameInputMappingInstructionsCanvas__sget_DISPLAY())
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -169,7 +169,7 @@ function GameInputMappingCanvas__m_addGameKey_2__pIZ(atom this, atom p_keyCode, 
     if (jexc != 0) then exit end if
     l_input = jm_getInstanceById_1__hI(GameInputMappingCanvas__uget_inputFactory(this), l_keyCode)
     if (jexc != 0) then exit end if
-    jv = jm_processInputMapping_2__hOO(this, l_gameKey, l_input)
+    jv = jm_processInputMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
     if (jexc != 0) then exit end if
     exit
   end while
@@ -195,19 +195,19 @@ function GameInputMappingCanvas__m_processInputMapping_2__pOO(atom this, atom p_
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_fa6e169f0246dec4))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_41e4a282d4feb48d))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input))
+  jv = jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_PROCESS(GameInputMappingCanvas__uget_commonStrings(this)))
   if (jexc != 0) then return 0 end if
   if ((GameInputMappingCanvas__uget_selectedGameKey(this) != GameInputMappingCanvas__uget_NONE(this)) != 0) then
-    jv = jm_gameActionCrud_2__hOO(this, l_gameKey, l_input)
+    jv = jm_gameActionCrud_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
     if (jexc != 0) then return 0 end if
   else
-    jv = jm_setSelectedAction_1__hO(this, l_gameKey)
+    jv = jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -216,7 +216,7 @@ end function
 function GameInputMappingCanvas__m_setSelectedAction_1__pO(atom this, atom p_gameKey)
   atom l_gameKey = 0
   l_gameKey = p_gameKey
-  jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_4616ce0de0707fe6)), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jls_f63befd1537b6275))
+  jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_4616ce0de0707fe6)), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jls_f63befd1537b6275))
   if (jexc != 0) then return 0 end if
   jv = GameInputMappingCanvas__uset_selectedGameKey(this, l_gameKey)
   jv = GameInputMappingCanvas__uset_selectedInput(this, GameInputMappingCanvas__uget_NONE(this))
@@ -246,10 +246,10 @@ function GameInputMappingCanvas__m_gameActionCrud_2__pOO(atom this, atom p_gameK
   if ((GameInputMappingCanvas__uget_selectedInput(this) = GameInputMappingCanvas__uget_NONE(this)) != 0) then
     l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this))
     if (jexc != 0) then return 0 end if
-    l_isInputAlreadyMappedToSelectedAction = jm_contains_1__hO(l_list, l_input)
+    l_isInputAlreadyMappedToSelectedAction = jm_contains_1__hO__xInput(l_list, l_input)
     if (jexc != 0) then return 0 end if
     if (l_isInputAlreadyMappedToSelectedAction != 0) then
-      jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_b9dc8fe1f55f84d7)), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jls_ba3dad1f72d8d9ca))
+      jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_b9dc8fe1f55f84d7)), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jls_ba3dad1f72d8d9ca))
       if (jexc != 0) then return 0 end if
       jv = GameInputMappingCanvas__uset_selectedInput(this, l_input)
       jv = jm_update_2__hOO(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this))
@@ -257,15 +257,15 @@ function GameInputMappingCanvas__m_gameActionCrud_2__pOO(atom this, atom p_gameK
       jv = jm_onChangeRepaint_1__hO(GameInputMappingCanvas__uget_repaintBehavior(this), this)
       if (jexc != 0) then return 0 end if
     else
-      jv = jm_addNewMapping_2__hOO(this, l_gameKey, l_input)
+      jv = jm_addNewMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
       if (jexc != 0) then return 0 end if
     end if
   else
-    if (jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input) != 0) then
+    if (jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input) != 0) then
       jv = jm_deleteCurrentMapping_0(this)
       if (jexc != 0) then return 0 end if
     else
-      jv = jm_setSelectedAction_1__hO(this, l_gameKey)
+      jv = jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
       if (jexc != 0) then return 0 end if
     end if
   end if
@@ -279,11 +279,11 @@ function GameInputMappingCanvas__m_addNewMapping_2__pOO(atom this, atom p_gameKe
   l_METHOD_NAME = jr_str(jls_bba912fb04890e7b)
   jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, l_METHOD_NAME)
   if (jexc != 0) then return 0 end if
-  l_isInputAlreadyMapped = jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input)
+  l_isInputAlreadyMapped = jm_isMapped_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input)
   if (jexc != 0) then return 0 end if
   jt_0 = (((l_isInputAlreadyMapped != 0) = 0) != 0)
   if jt_0 then
-    jt_0 = (((jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input) != 0) = 0) != 0)
+    jt_0 = (((jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input) != 0) = 0) != 0)
   end if
   if (jt_0 != 0) then
     l_stringBuffer = StringMaker__new_0()
@@ -306,7 +306,7 @@ function GameInputMappingCanvas__m_addNewMapping_2__pOO(atom this, atom p_gameKe
   else
     jv = jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jr_str(jls_98e1ae840651ae46), this, l_METHOD_NAME)
     if (jexc != 0) then return 0 end if
-    jv = jm_setSelectedAction_1__hO(this, l_gameKey)
+    jv = jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -367,13 +367,13 @@ end function
 function GameInputMappingCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(GameInputMappingCanvas__uget_paintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+  jv = GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

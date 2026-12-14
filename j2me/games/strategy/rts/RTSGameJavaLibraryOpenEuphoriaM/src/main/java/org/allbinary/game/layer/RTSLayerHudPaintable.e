@@ -55,7 +55,7 @@ end function
 function RTSLayerHudPaintable__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_font = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
@@ -83,18 +83,18 @@ function RTSLayerHudPaintable__m_updateSelectionInfo_0(atom this)
   return 0
 end function
 function RTSLayerHudPaintable__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_size = 0, l_index = 0, jfirst_N77858 = 0
+  atom l_graphics = 0, l_size = 0, l_index = 0, jfirst_N77873 = 0
   l_graphics = p_graphics
-  jv = SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+  jv = SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
   l_index = 0
-  jfirst_N77858 = 1
+  jfirst_N77873 = 1
   while 1 do
-    if (not jfirst_N77858) then
+    if (not jfirst_N77873) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N77858 = 0
+    jfirst_N77873 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + ji((ji((l_index + 1)) * RTSLayerHudPaintable__uget_fontHeight(this))))), 0)
     if (jexc != 0) then exit end if

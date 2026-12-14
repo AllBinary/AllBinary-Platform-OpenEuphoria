@@ -53,8 +53,8 @@ end function
 function DestroyedEventHandler__m_addListener_1__pO(atom this, atom p_collidableDestroyableDamageableLayer)
   atom l_collidableDestroyableDamageableLayer = 0
   l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-  if (((jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) != 0) = 0) != 0) then
-    jv = jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+  if (((jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) != 0) = 0) != 0) then
+    jv = jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -71,26 +71,26 @@ end function
 function DestroyedEventHandler__m_removeListener_1__pO(atom this, atom p_eventListenerInterface)
   atom l_eventListenerInterface = 0
   l_eventListenerInterface = p_eventListenerInterface
-  jv = jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+  jv = jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+  jv = BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function DestroyedEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObject)
-  atom l_eventObject = 0, l_index = 0, jfirst_N74330 = 0, l_collidableDestroyableDamageableLayer = 0, jt_0 = 0, l_e = 0
+  atom l_eventObject = 0, l_index = 0, jfirst_N74345 = 0, l_collidableDestroyableDamageableLayer = 0, jt_0 = 0, l_e = 0
   l_eventObject = p_eventObject
   l_index = jm_size_0(DestroyedEventHandler__uget_list(this))
-  jfirst_N74330 = 1
+  jfirst_N74345 = 1
   while 1 do
-    jfirst_N74330 = 0
+    jfirst_N74345 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
     while 1 do
       l_collidableDestroyableDamageableLayer = jr_aget(jgetf_objectArray(DestroyedEventHandler__uget_list(this)), l_index)
       if (jexc != 0) then exit end if
-      jv = jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
+      jv = jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
       if (jexc != 0) then exit end if
       exit
     end while
@@ -107,7 +107,7 @@ function DestroyedEventHandler__m_fireEvent_1__pO(atom this, atom p_eventObject)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
-  jv = BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+  jv = BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -117,7 +117,7 @@ function DestroyedEventHandler__m_process_2__pOO(atom this, atom p_eventObject, 
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_destroyedEventListenerInterface = l_eventListenerInterface
-  jv = jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
+  jv = jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

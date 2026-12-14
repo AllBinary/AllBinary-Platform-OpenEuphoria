@@ -53,7 +53,7 @@ function MyFontProcessor__s_defaultStringWidth_2__pOI(atom p_font, atom p_size)
   jv = MyFontProcessor__clinit()
   l_font = p_font
   l_size = p_size
-  return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size))
+  return ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size))
   return 0
   return 0
 end function

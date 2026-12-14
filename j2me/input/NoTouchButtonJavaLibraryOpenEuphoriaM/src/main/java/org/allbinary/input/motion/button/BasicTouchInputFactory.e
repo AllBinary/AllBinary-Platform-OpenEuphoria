@@ -92,17 +92,17 @@ function BasicTouchInputFactory__m_init_1__pO(atom this, atom p_inputToGameKeyMa
     if (jexc != 0) then return 0 end if
     jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
+    jv = jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this))
     if (jexc != 0) then return 0 end if
     jv = jm_updateAllList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping)
     if (jexc != 0) then return 0 end if
@@ -134,7 +134,7 @@ function BasicTouchInputFactory__m_updateAllList_2__pOO(atom this, atom p_list, 
     if (not ((l_index >= 0) != 0)) then exit end if
     l_touchButtonInput = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
-    jv = jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+    jv = jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

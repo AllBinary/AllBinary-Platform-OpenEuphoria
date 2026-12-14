@@ -91,17 +91,17 @@ end function
 function MyCanvas__m_isCommand_1__pO(atom this, atom p_command)
   atom l_command = 0
   l_command = p_command
-  return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+  return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
   return 0
   return 0
 end function
 function MyCanvas__m_addCommand_1__pO(atom this, atom p_command)
   atom l_command = 0
   l_command = p_command
-  if (((jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command) != 0) = 0) != 0) then
-    jv = jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+  if (((jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) != 0) = 0) != 0) then
+    jv = jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     if (jexc != 0) then return 0 end if
-    jv = Canvas__m_addCommand_1__hO(this, l_command)
+    jv = Canvas__m_addCommand_1__hO__xCommand(this, l_command)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -110,26 +110,26 @@ end function
 function MyCanvas__m_removeCommand_1__pO(atom this, atom p_command)
   atom l_command = 0
   l_command = p_command
-  jv = jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+  jv = jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
   if (jexc != 0) then return 0 end if
-  jv = Canvas__m_removeCommand_1__hO(this, l_command)
+  jv = Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
 function MyCanvas__m_removeAllCommands_0(atom this)
-  atom l_size = 0, l_index = 0, jfirst_N80596 = 0
+  atom l_size = 0, l_index = 0, jfirst_N80708 = 0
   l_size = jm_size_0(MyCanvas__uget_commandStack(this))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N80596 = 1
+  jfirst_N80708 = 1
   while 1 do
-    if (not jfirst_N80596) then
+    if (not jfirst_N80708) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N80596 = 0
+    jfirst_N80708 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
-    jv = Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+    jv = Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -139,7 +139,7 @@ end function
 function MyCanvas__m_setCommandListener_1__pO(atom this, atom p_l)
   atom l_l = 0
   l_l = p_l
-  jv = Canvas__m_setCommandListener_1__hO(this, l_l)
+  jv = Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
   if (jexc != 0) then return 0 end if
   jv = MyCanvas__uset_commandListener(this, l_l)
   return 0

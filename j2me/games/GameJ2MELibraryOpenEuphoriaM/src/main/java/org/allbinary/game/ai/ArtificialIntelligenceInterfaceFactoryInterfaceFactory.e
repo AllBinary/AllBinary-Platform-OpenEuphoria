@@ -58,7 +58,7 @@ end function
 function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(atom this, atom p_hashtable)
   atom l_hashtable = 0, l_typeInteger = 0, l_type = 0, l_artificialIntelligenceInterfaceFactoryInterface = 0
   l_hashtable = p_hashtable
-  l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
+  l_typeInteger = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
   if (jexc != 0) then return 0 end if
   l_type = jm_intValue_0(l_typeInteger)
   if (jexc != 0) then return 0 end if
@@ -71,7 +71,7 @@ end function
 function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(atom this, atom p_artificialIntelligenceInterfaceFactoryInterface)
   atom l_artificialIntelligenceInterfaceFactoryInterface = 0
   l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface
-  jv = jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
+  jv = jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -46,7 +46,7 @@ end function
 function LivesHudWidget__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_maxLives = 0, l_index = 0, jfirst_N69809 = 0
   l_graphics = p_graphics
-  jv = BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+  jv = BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
   if (jexc != 0) then return 0 end if
   l_maxLives = jm_getMaxlives_0(jm_getLifeInterface_0(this))
   if (jexc != 0) then return 0 end if
@@ -68,7 +68,7 @@ end function
 function LivesHudWidget__m_onDisplayChangeEvent_1__pO(atom this, atom p_displayChangeEvent)
   atom l_displayChangeEvent = 0
   l_displayChangeEvent = p_displayChangeEvent
-  jv = BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent)
+  jv = BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
   if (jexc != 0) then return 0 end if
   jv = LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this))
   return 0
@@ -86,7 +86,7 @@ end function
 function LivesHudWidget__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_index = 0, jfirst_N70275 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_index = jm_get_0(jm_getLifeInterface_0(this))
   jfirst_N70275 = 1
@@ -94,7 +94,7 @@ function LivesHudWidget__m_paint_1__pO(atom this, atom p_graphics)
     jfirst_N70275 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

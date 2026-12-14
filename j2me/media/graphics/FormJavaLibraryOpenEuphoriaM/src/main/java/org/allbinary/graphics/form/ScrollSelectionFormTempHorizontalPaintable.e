@@ -39,7 +39,7 @@ function ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(atom this
   l_item = p_item
   l_dx = p_dx
   l_dy = p_dy
-  return jm_paintItemTempHorizontal_5__hOIOII(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
+  return jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
   return 0
   return 0
 end function

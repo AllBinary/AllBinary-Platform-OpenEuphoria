@@ -106,7 +106,7 @@ function OperatingSystemFactory__m_getOperatingSystemInstance_0(atom this)
       if (jexc != 0) then exit end if
       jv = jr_println(jm_toString_0(l_log))
       if (jexc != 0) then exit end if
-      jv = jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log)
+      jv = jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log)
       if (jexc != 0) then exit end if
     end if
     return OperatingSystemFactory__uget_genericOperatingSystem(this)

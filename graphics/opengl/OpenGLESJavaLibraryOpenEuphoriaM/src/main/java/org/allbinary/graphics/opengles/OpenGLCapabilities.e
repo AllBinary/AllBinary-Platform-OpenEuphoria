@@ -231,7 +231,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(atom this, atom p_gl)
     if (jexc != 0) then exit end if
     if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) != 0) then
       if (OpenGLCapabilities__uget_vertexBufferObjectSupport(this) != 0) then
-        jv = jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+        jv = jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
         if (jexc != 0) then exit end if
       else
         jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_d58a4cfaebf57f80))
@@ -242,7 +242,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(atom this, atom p_gl)
         if (jexc != 0) then exit end if
         jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
         if (jexc != 0) then exit end if
-        jv = jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+        jv = jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
         if (jexc != 0) then exit end if
       end if
     else
@@ -252,7 +252,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(atom this, atom p_gl)
       if (jexc != 0) then exit end if
       jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
       if (jexc != 0) then exit end if
-      jv = jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+      jv = jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
       if (jexc != 0) then exit end if
     end if
     l_maxTextureSizeArray = jr_newArray(1)
@@ -365,7 +365,7 @@ function OpenGLCapabilities__m_isTextureSizeValid_1__pI(atom this, atom p_widthA
   return 0
 end function
 function OpenGLCapabilities__m_toString_0(atom this)
-  atom l_commonSeps = 0, l_stringBuffer = 0, l_tokenizer = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N79144 = 0, jt_0 = 0, l_e = 0, l_commonStrings = 0
+  atom l_commonSeps = 0, l_stringBuffer = 0, l_tokenizer = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N80327 = 0, jt_0 = 0, l_e = 0, l_commonStrings = 0
   l_commonSeps = CommonSeps__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_stringBuffer = StringMaker__new_0()
@@ -411,17 +411,17 @@ function OpenGLCapabilities__m_toString_0(atom this)
   while 1 do
     l_tokenizer = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
     if (jexc != 0) then exit end if
-    l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+    l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
     if (jexc != 0) then exit end if
     l_size = jm_size_0(l_list)
     if (jexc != 0) then exit end if
     l_index = 0
-    jfirst_N79144 = 1
+    jfirst_N80327 = 1
     while 1 do
-      if (not jfirst_N79144) then
+      if (not jfirst_N80327) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N79144 = 0
+      jfirst_N80327 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       jv = jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
       if (jexc != 0) then exit end if

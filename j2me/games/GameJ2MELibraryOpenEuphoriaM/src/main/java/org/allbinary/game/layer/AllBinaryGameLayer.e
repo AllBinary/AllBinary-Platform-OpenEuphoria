@@ -113,7 +113,7 @@ end function
 function AllBinaryGameLayer__m_paintFirst_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

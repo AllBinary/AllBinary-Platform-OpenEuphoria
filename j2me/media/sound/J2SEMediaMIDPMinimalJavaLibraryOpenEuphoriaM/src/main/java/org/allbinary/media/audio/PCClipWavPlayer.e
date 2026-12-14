@@ -26,9 +26,9 @@ function PCClipWavPlayer__init_1(atom this, atom p_inputStream)
   l_clip = NullClip__new_0()
   if (jexc != 0) then return 0 end if
   while 1 do
-    l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+    l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
     if (jexc != 0) then exit end if
-    l_clip = jm_create_1__hO(this, l_audioInputStream)
+    l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream)
     if (jexc != 0) then exit end if
     if ((l_clip = 0) != 0) then
       jv = jm_put_4__hSOSO(PCClipWavPlayer__uget_logUtil(this), jr_str(jls_aee6c7ba30321d73), this, jgetf_CONSTRUCTOR(PCClipWavPlayer__uget_commonStrings(this)), Exception__new_0())
@@ -64,7 +64,7 @@ function PCClipWavPlayer__new_1(atom p_inputStream)
   return 0
 end function
 function PCClipWavPlayer__m_close_0(atom this)
-  jv = jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
+  jv = jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -85,7 +85,7 @@ function PCClipWavPlayer__m_getContentType_0(atom this)
   return 0
 end function
 function PCClipWavPlayer__m_start_0(atom this)
-  jv = jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
+  jv = jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -109,14 +109,14 @@ function PCClipWavPlayer__m_create_1__pO(atom this, atom p_audioInputStream)
   if (jexc != 0) then return 0 end if
   jv = jm_addLineListener_1__hO(l_clip, this)
   if (jexc != 0) then return 0 end if
-  jv = jm_open_1__hO(l_clip, l_audioInputStream)
+  jv = jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream)
   if (jexc != 0) then return 0 end if
   return l_clip
   return 0
   return 0
 end function
 function PCClipWavPlayer__m_stop_0(atom this)
-  jv = jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
+  jv = jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -178,18 +178,18 @@ function PCClipWavPlayer__m_getDuration_0(atom this)
   return 0
 end function
 function PCClipWavPlayer__m_update_1__pO(atom this, atom p_event)
-  atom l_event = 0, l_size = 0, l_index = 0, jfirst_N85687 = 0, l_listener = 0
+  atom l_event = 0, l_size = 0, l_index = 0, jfirst_N85747 = 0, l_listener = 0
   l_event = p_event
   if (jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type())) != 0) then
     l_size = jm_size_0(PCClipWavPlayer__uget_listenersList(this))
     if (jexc != 0) then return 0 end if
     l_index = 0
-    jfirst_N85687 = 1
+    jfirst_N85747 = 1
     while 1 do
-      if (not jfirst_N85687) then
+      if (not jfirst_N85747) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N85687 = 0
+      jfirst_N85747 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_listener = jm_get_1__hI(PCClipWavPlayer__uget_listenersList(this), l_size)
       if (jexc != 0) then exit end if

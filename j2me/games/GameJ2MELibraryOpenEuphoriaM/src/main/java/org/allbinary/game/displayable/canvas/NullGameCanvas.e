@@ -155,7 +155,7 @@ function NullGameCanvas__m_initCommands_1__pO(atom this, atom p_cmdListener)
   l_cmdListener = p_cmdListener
   jv = jm_removeAllCommands_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

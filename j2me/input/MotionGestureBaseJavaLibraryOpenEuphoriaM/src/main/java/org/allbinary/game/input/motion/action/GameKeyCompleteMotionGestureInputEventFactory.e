@@ -54,7 +54,7 @@ end function
 function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(atom this, atom p_gameKeyCompleteMotionGestureInputEvent)
   atom l_gameKeyCompleteMotionGestureInputEvent = 0
   l_gameKeyCompleteMotionGestureInputEvent = p_gameKeyCompleteMotionGestureInputEvent
-  jv = jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+  jv = jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

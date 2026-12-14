@@ -101,7 +101,7 @@ function GameGraphicsResourceUtil__m_getString_0(atom this)
       end if
     end if
   end if
-  return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+  return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
   return 0
   return 0
 end function

@@ -71,7 +71,7 @@ function MyFormUtil__m_updateMeasurement_1__pO(atom this, atom p_graphics)
   end if
   l_TOTAL_CHAR_WIDTH = jt_0
   if (jexc != 0) then return 0 end if
-  l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+  l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
   if (jexc != 0) then return 0 end if
   l_pointFactory = PointFactory__s_getInstance_0()
   if (jexc != 0) then return 0 end if

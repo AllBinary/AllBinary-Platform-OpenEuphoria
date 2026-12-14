@@ -206,7 +206,7 @@ end function
 function AbFile__m_listWithFilter_1__pO(atom this, atom p_filter)
   atom l_filter = 0
   l_filter = p_filter
-  return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+  return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
   return 0
   return 0
 end function
@@ -218,14 +218,14 @@ end function
 function AbFile__m_listFilesFileNameFilter_1__pO(atom this, atom p_filter)
   atom l_filter = 0
   l_filter = p_filter
-  return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+  return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
   return 0
   return 0
 end function
 function AbFile__m_listFilesFileFilter_1__pO(atom this, atom p_filter)
   atom l_filter = 0
   l_filter = p_filter
-  return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+  return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
   return 0
   return 0
 end function
@@ -326,7 +326,7 @@ end function
 function AbFile__m_compareTo_1__pO(atom this, atom p_pathname)
   atom l_pathname = 0
   l_pathname = p_pathname
-  return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+  return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
   return 0
   return 0
 end function

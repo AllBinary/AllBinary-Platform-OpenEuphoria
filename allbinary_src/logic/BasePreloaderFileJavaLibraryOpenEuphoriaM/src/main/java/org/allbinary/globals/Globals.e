@@ -60,9 +60,9 @@ function Globals__m_init_2__pOS(atom this, atom p_classLoader, atom p_pathString
   if (jexc != 0) then return 0 end if
   jv = jm_setWebappPath_1__hS(l_appUrlGlobals, l_pathString)
   if (jexc != 0) then return 0 end if
-  jv = URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+  jv = URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
   if (jexc != 0) then return 0 end if
-  jv = WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+  jv = WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
   if (jexc != 0) then return 0 end if
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if

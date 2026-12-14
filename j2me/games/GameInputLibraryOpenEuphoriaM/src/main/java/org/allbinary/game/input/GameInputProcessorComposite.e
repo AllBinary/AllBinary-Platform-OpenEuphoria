@@ -41,7 +41,7 @@ function GameInputProcessorComposite__m_update_0(atom this)
   while 1 do
     l_list = jm_getGameKeyEventList_0(this)
     if (jexc != 0) then exit end if
-    jv = jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
+    jv = jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
     if (jexc != 0) then exit end if
     exit
   end while

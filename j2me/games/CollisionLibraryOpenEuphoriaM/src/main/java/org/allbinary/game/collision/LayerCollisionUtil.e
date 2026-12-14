@@ -68,7 +68,7 @@ function LayerCollisionUtil__m_isCollision_2__pOO(atom this, atom p_myLayer, ato
   atom l_myLayer = 0, l_myLayer2 = 0
   l_myLayer = p_myLayer
   l_myLayer2 = p_myLayer2
-  return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
+  return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
   return 0
   return 0
 end function

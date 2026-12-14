@@ -407,7 +407,7 @@ end function
 function BasicArrayList__m_contains_1__pO(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
-  return (jm_indexOf_1__hO(this, l_anyType) >= 0)
+  return (jm_indexOf_1__hO__xAny(this, l_anyType) >= 0)
   return 0
   return 0
 end function
@@ -447,7 +447,7 @@ function BasicArrayList__m_clone_0(atom this)
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(l_list, l_anyType)
+    jv = jm_add_1__hO__xAny(l_list, l_anyType)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

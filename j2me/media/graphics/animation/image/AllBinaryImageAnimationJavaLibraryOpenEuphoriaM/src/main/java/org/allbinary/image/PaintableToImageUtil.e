@@ -50,7 +50,7 @@ function PaintableToImageUtil__s_getImage_3__pOII(atom p_paintableInterface, ato
   if (jexc != 0) then return 0 end if
   l_graphics = jm_getGraphics_0(l_image)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(l_paintableInterface, l_graphics)
+  jv = jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
   if (jexc != 0) then return 0 end if
   return l_image
   return 0

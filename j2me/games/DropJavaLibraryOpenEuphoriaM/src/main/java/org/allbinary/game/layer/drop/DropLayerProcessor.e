@@ -48,7 +48,7 @@ function DropLayerProcessor__s_getInstance_0()
   return 0
 end function
 function DropLayerProcessor__m_process_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_list = 0, l_size = 0, l_layerInterface = 0, l_dropLayerInterface = 0, l_index = 0, jfirst_N70131 = 0
+  atom l_allBinaryLayerManager = 0, l_list = 0, l_size = 0, l_layerInterface = 0, l_dropLayerInterface = 0, l_index = 0, jfirst_N70146 = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_list = jm_getList_0(this)
   if (jexc != 0) then return 0 end if
@@ -57,12 +57,12 @@ function DropLayerProcessor__m_process_1__pO(atom this, atom p_allBinaryLayerMan
   l_layerInterface = 0
   l_dropLayerInterface = 0
   l_index = 0
-  jfirst_N70131 = 1
+  jfirst_N70146 = 1
   while 1 do
-    if (not jfirst_N70131) then
+    if (not jfirst_N70146) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N70131 = 0
+    jfirst_N70146 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if

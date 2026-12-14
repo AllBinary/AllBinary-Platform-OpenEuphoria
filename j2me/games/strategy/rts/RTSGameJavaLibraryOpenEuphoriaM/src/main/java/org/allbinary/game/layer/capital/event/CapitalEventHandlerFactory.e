@@ -14,18 +14,18 @@ function CapitalEventHandlerFactory__sset_capitalEventHandlerArray(atom v)
   return 0
 end function
 function CapitalEventHandlerFactory__clinit()
-  atom l_index = 0, jfirst_N67645 = 0
+  atom l_index = 0, jfirst_N68855 = 0
   if (CapitalEventHandlerFactory__sinit != 0) then return 0 end if
   CapitalEventHandlerFactory__sinit = 1
   jv = Object__clinit()
   CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10)
   l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-  jfirst_N67645 = 1
+  jfirst_N68855 = 1
   while 1 do
-    if (not jfirst_N67645) then
+    if (not jfirst_N68855) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N67645 = 0
+    jfirst_N68855 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0())
     if (jexc != 0) then exit end if
@@ -64,15 +64,15 @@ function CapitalEventHandlerFactory__s_getInstance_1__pO(atom p_groupInterface)
   return 0
 end function
 function CapitalEventHandlerFactory__s_removeAll_0()
-  atom l_index = 0, jfirst_N67944 = 0
+  atom l_index = 0, jfirst_N69154 = 0
   jv = CapitalEventHandlerFactory__clinit()
   l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-  jfirst_N67944 = 1
+  jfirst_N69154 = 1
   while 1 do
-    if (not jfirst_N67944) then
+    if (not jfirst_N69154) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N67944 = 0
+    jfirst_N69154 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index))
     if (jexc != 0) then exit end if

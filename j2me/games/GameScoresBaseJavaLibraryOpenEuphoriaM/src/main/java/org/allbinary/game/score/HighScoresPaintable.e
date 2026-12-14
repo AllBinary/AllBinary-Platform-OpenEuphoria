@@ -63,7 +63,7 @@ end function
 function HighScoresPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_width = 0, l_height = 0, l_heading = 0, l_topScoresWidth = 0, l_charHeight = 0, l_columnTwoHeading = 0, l_columnTwoHeadingWidth = 0, l_index = 0, l_largestSecondColumnWidth = 0, l_list = 0, l_size = 0, l_vectorIndex = 0, l_highScore = 0, l_nextScoreWidth = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   l_width = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this))
   if (jexc != 0) then return 0 end if

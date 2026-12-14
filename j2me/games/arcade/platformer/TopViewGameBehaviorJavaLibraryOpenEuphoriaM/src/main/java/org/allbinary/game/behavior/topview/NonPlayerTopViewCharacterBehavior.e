@@ -67,7 +67,7 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(atom this
     if (((l_hasSolidBlock != 0) = 0) != 0) then
       l_terrainEvent = jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), NonPlayerTopViewCharacterBehavior__uget_CLIFF(this))
       if (jexc != 0) then return 0 end if
-      jv = jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent)
+      jv = jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent)
       if (jexc != 0) then return 0 end if
     end if
   end if

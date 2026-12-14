@@ -108,7 +108,7 @@ function CommandFormInputProcessor__m_processCommand_0(atom this)
     jv = jm_run_0(CommandRunnable__new_2(this, l_command))
     if (jexc != 0) then return 0 end if
   else
-    jv = jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+    jv = jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
     if (jexc != 0) then return 0 end if
   end if
   if ((l_command = jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0) then
@@ -120,7 +120,7 @@ function CommandFormInputProcessor__m_processCommand_0(atom this)
   return 0
 end function
 function CommandFormInputProcessor__m_processInputList_0(atom this)
-  atom l_motionInputsIndex = 0, l_list = 0, l_size = 0, l_key = 0, l_gameKeyEvent = 0, l_index = 0, jfirst_N83522 = 0, jt_0 = 0, l_e = 0
+  atom l_motionInputsIndex = 0, l_list = 0, l_size = 0, l_key = 0, l_gameKeyEvent = 0, l_index = 0, jfirst_N83635 = 0, jt_0 = 0, l_e = 0
   while 1 do
     l_motionInputsIndex = jm_processMotionInputs_0(this)
     if (jexc != 0) then exit end if
@@ -131,12 +131,12 @@ function CommandFormInputProcessor__m_processInputList_0(atom this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N83522 = 1
+    jfirst_N83635 = 1
     while 1 do
-      if (not jfirst_N83522) then
+      if (not jfirst_N83635) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N83522 = 0
+      jfirst_N83635 = 0
       if (not ((l_index < l_size) != 0)) then exit end if
       l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
       if (jexc != 0) then exit end if
@@ -178,7 +178,7 @@ function CommandFormInputProcessor__m_processMotionInputs_0(atom this)
   if ((l_lastIndex >= 0) != 0) then
     l_motionGestureEvent = jr_aget(jgetf_objectArray(CommandFormInputProcessor__uget_motionGestureEventList(this)), l_lastIndex)
     if (jexc != 0) then return 0 end if
-    jv = jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+    jv = jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if (jexc != 0) then return 0 end if
   end if
   jv = jm_clear_0(CommandFormInputProcessor__uget_motionGestureEventList(this))
@@ -197,8 +197,8 @@ function CommandFormInputProcessor__m_processMotionInput_1__pO(atom this, atom p
   if ((l_motionGestureInput = jgetf_RELEASED(l_touchMotionGestureFactory)) != 0) then
     l_point = jm_getCurrentPoint_0(l_motionGestureEvent)
     if (jexc != 0) then return 0 end if
-    if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point) != 0) then
-      l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point)
+    if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) != 0) then
+      l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
       if (jexc != 0) then return 0 end if
       if ((l_index != (-1)) != 0) then
         jv = jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())

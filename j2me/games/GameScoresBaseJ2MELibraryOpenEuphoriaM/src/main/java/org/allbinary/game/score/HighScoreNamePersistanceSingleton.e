@@ -83,7 +83,7 @@ function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(atom this, atom p
     if (not ((l_index < l_size) != 0)) then exit end if
     l_integer = jr_aget(jgetf_objectArray(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+    jv = jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -95,7 +95,7 @@ end function
 function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(atom this, atom p_abeClientInformation)
   atom l_abeClientInformation = 0
   l_abeClientInformation = p_abeClientInformation
-  return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
+  return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
   return 0
   return 0
 end function
@@ -108,7 +108,7 @@ function HighScoreNamePersistanceSingleton__m_delete_3__pOOI(atom this, atom p_a
   while 1 do
     jv = jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_c81301ad8d9c1398)), l_deleteId)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
     if (jexc != 0) then exit end if
-    l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     if (jexc != 0) then exit end if
     jv = jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
     if (jexc != 0) then exit end if
@@ -152,7 +152,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO(atom this, atom p_abeC
   while 1 do
     if ((HighScoreNamePersistanceSingleton__uget_name(this) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0) then
       l_LOADING_ID = jr_str(jls_abdba8b3292c7f9a)
-      l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+      l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
       if (jexc != 0) then exit end if
       l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
       if (jexc != 0) then exit end if
@@ -166,7 +166,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO(atom this, atom p_abeC
         if (jexc != 0) then exit end if
         jv = jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_LOADING_ID), l_id)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
         if (jexc != 0) then exit end if
-        l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
+        l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
         if (jexc != 0) then exit end if
         l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes)
         if (jexc != 0) then exit end if
@@ -191,7 +191,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO(atom this, atom p_abeC
   if jt_0 then
     l_e = jexc
     jexc = 0
-    jv = jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
+    jv = jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
     if (jexc != 0) then return 0 end if
     jv = jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(HighScoreNamePersistanceSingleton__uget_commonStrings(this))), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
     if (jexc != 0) then return 0 end if
@@ -235,7 +235,7 @@ function HighScoreNamePersistanceSingleton__m_save_3__pOOS(atom this, atom p_abe
   while 1 do
     jv = jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_d352e8ff2d7b9764)), l_name)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
     if (jexc != 0) then exit end if
-    l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     if (jexc != 0) then exit end if
     l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
     if (jexc != 0) then exit end if

@@ -71,7 +71,7 @@ function GameCommandCanvas__init_4(atom this, atom p_cmdListener, atom p_name, a
   if (jexc != 0) then return 0 end if
   jv = GameCommandCanvas__uset_backgroundColor(this, jm_intValue_0(GameCommandCanvas__uget_backgroundBasicColor(this)))
   if (jexc != 0) then return 0 end if
-  jv = jm_initCommands_1__hO(this, l_cmdListener)
+  jv = jm_initCommands_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   if ((l_cmdListener != NullCommandListener__sget_NULL_COMMAND_LISTENER()) != 0) then
     while 1 do
@@ -111,7 +111,7 @@ function GameCommandCanvas__m_updateMeasurement_1__pO(atom this, atom p_graphics
   while 1 do
     l_font = jm_getFont_0(l_graphics)
     if (jexc != 0) then exit end if
-    jv = jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
+    jv = jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
     if (jexc != 0) then exit end if
     jv = GameCommandCanvas__uset_fontHeight(this, jm_getHeight_0(l_font))
     if (jexc != 0) then exit end if
@@ -163,7 +163,7 @@ function GameCommandCanvas__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -174,7 +174,7 @@ function GameCommandCanvas__m_initMenu_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = GameCommandCanvas__uset_menuForm(this, l_form)
   if ((l_form != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0) then
-    jv = jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
+    jv = jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
     if (jexc != 0) then return 0 end if
     jv = GameCommandCanvas__uset_menuPaintable(this, FormPaintable__new_1(l_form))
     if (jexc != 0) then return 0 end if
@@ -309,9 +309,9 @@ function GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(atom this, atom p_keyCode,
     if ((l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this))) != 0) then
       l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
       if (jexc != 0) then exit end if
     else
       jv = jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)))
@@ -344,9 +344,9 @@ function GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(atom this, atom p_keyCo
     if ((l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this))) != 0) then
       l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
       if (jexc != 0) then exit end if
-      jv = jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+      jv = jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
       if (jexc != 0) then exit end if
     else
       jv = jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)))
@@ -371,9 +371,9 @@ end function
 function GameCommandCanvas__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_repaint_1__hO(GameCommandCanvas__uget_repaintBehavior(this), this)
   if (jexc != 0) then return 0 end if

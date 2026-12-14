@@ -61,7 +61,7 @@ function BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII(atom this, 
       end if
       jfirst_N66640 = 0
       if (not ((l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this)) != 0)) then exit end if
-      jv = jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
+      jv = jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then return 0 end if
@@ -91,13 +91,13 @@ function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(atom this
     end if
     jfirst_N67035 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
+    jv = jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
   jv = jm_clear_0(l_list)
   if (jexc != 0) then return 0 end if
-  jv = jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list)
+  jv = jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

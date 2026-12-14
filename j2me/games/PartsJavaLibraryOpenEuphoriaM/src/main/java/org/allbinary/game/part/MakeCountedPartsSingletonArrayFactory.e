@@ -83,7 +83,7 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(atom this, at
     if (not ((l_index < l_size) != 0)) then exit end if
     l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+    jv = jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

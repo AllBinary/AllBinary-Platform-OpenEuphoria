@@ -104,11 +104,19 @@ function AllBinaryMediaManager__s_shutdown_1__pO(atom p_soundsFactoryInterface)
   return 0
 end function
 function AllBinaryMediaManager__s_createPlayer_1__pS(atom p_resource)
-  atom l_resource = 0, l_inputStream = 0, l_bufferedInputStream = 0, jt_0 = 0, l_e = 0, l_logUtil = 0, l_commonString = 0
+  atom l_resource = 0, jt_0 = 0, jt_1 = 0, l_inputStream = 0, l_bufferedInputStream = 0, jt_2 = 0, l_e = 0, l_logUtil = 0, l_commonString = 0
   jv = AllBinaryMediaManager__clinit()
   l_resource = p_resource
-  if (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0) then
-    return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
+  jt_0 = ((l_resource != 0) != 0)
+  if jt_0 then
+    jt_0 = ((Manager__sget_TONE_DEVICE_LOCATOR() != 0) != 0)
+  end if
+  jt_1 = (jt_0 != 0)
+  if jt_1 then
+    jt_1 = (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0)
+  end if
+  if (jt_1 != 0) then
+    return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
   else
     if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
       while 1 do
@@ -119,11 +127,11 @@ function AllBinaryMediaManager__s_createPlayer_1__pS(atom p_resource)
         return PCClipWavPlayer__new_1(l_bufferedInputStream)
         exit
       end while
-      jt_0 = (jexc != 0)
-      if jt_0 then
-        jt_0 = jr_catch(jcid_Exception)
+      jt_2 = (jexc != 0)
+      if jt_2 then
+        jt_2 = jr_catch(jcid_Exception)
       end if
-      if jt_0 then
+      if jt_2 then
         l_e = jexc
         jexc = 0
         l_logUtil = LogUtil__s_getInstance_0()

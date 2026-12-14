@@ -80,7 +80,7 @@ end function
 function OwnershipPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_halfWidth = 0, l_height = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setColor_1__hI(l_graphics, OwnershipPaintable__uget_color(this))
   if (jexc != 0) then return 0 end if

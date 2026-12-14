@@ -34,9 +34,9 @@ function BufferedIOUtil__s_copy_2__pOO(atom p_backupFile, atom p_backupFileBak)
   l_backupFileBak = p_backupFileBak
   l_line = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
   if (jexc != 0) then return 0 end if
-  l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
+  l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)))
   if (jexc != 0) then return 0 end if
-  l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
+  l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)))
   if (jexc != 0) then return 0 end if
   while (jm_ready_0(l_tmpIn) != 0) do
     l_line = jm_readLine_0(l_tmpIn)

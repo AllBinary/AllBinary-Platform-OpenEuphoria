@@ -61,7 +61,7 @@ function AnalogLocationInputFactory__m_addPlayer_1__pI(atom this, atom p_playerI
   if ((l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()) != 0) then
     l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId)
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
+    jv = jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
     if (jexc != 0) then return 0 end if
   end if
   return 0

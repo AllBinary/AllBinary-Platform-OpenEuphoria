@@ -45,7 +45,7 @@ function PtsDamageFloaters__initFields(atom this)
   return 0
 end function
 function PtsDamageFloaters__init_1(atom this, atom p_layerInterface)
-  atom l_layerInterface = 0, l_CHAR_ARRAY = 0, l_index = 0, jfirst_N70656 = 0
+  atom l_layerInterface = 0, l_CHAR_ARRAY = 0, l_index = 0, jfirst_N70671 = 0
   l_layerInterface = p_layerInterface
   jv = DamageFloaters__init_0(this)
   if (jexc != 0) then return 0 end if
@@ -56,12 +56,12 @@ function PtsDamageFloaters__init_1(atom this, atom p_layerInterface)
   l_CHAR_ARRAY = jm_getZeroCharArray_0(CharArrayFactory__s_getInstance_0())
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1))
-  jfirst_N70656 = 1
+  jfirst_N70671 = 1
   while 1 do
-    if (not jfirst_N70656) then
+    if (not jfirst_N70671) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N70656 = 0
+    jfirst_N70671 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY)
     if (jexc != 0) then exit end if
@@ -96,7 +96,7 @@ function PtsDamageFloaters__m_add_1__pI(atom this, atom p_damage)
   return 0
 end function
 function PtsDamageFloaters__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_viewPosition = 0, l_x = 0, l_y = 0, l_index = 0, jfirst_N71316 = 0, l_delta = 0
+  atom l_graphics = 0, l_viewPosition = 0, l_x = 0, l_y = 0, l_index = 0, jfirst_N71331 = 0, l_delta = 0
   l_graphics = p_graphics
   l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this))
   if (jexc != 0) then return 0 end if
@@ -105,12 +105,12 @@ function PtsDamageFloaters__m_paint_1__pO(atom this, atom p_graphics)
   l_y = jm_getY_0(l_viewPosition)
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1))
-  jfirst_N71316 = 1
+  jfirst_N71331 = 1
   while 1 do
-    if (not jfirst_N71316) then
+    if (not jfirst_N71331) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N71316 = 0
+    jfirst_N71331 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     if ((jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0) != 0) then
       l_delta = ji((10 * ji((l_index + 2))))

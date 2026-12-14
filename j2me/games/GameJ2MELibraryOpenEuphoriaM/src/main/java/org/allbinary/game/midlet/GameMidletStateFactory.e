@@ -60,7 +60,7 @@ end function
 function GameMidletStateFactory__m_setCurrentGameState_1__pO(atom this, atom p_currentGameState)
   atom l_currentGameState = 0
   l_currentGameState = p_currentGameState
-  jv = jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_546d49effc3a47ee)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jls_5a58c799fb7f78b4))
+  jv = jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_546d49effc3a47ee)), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jls_5a58c799fb7f78b4))
   if (jexc != 0) then return 0 end if
   jv = GameMidletStateFactory__uset_currentGameState(this, l_currentGameState)
   return 0

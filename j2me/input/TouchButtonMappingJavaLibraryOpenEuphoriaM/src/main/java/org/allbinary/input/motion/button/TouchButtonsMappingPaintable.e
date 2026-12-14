@@ -65,7 +65,7 @@ function TouchButtonsMappingPaintable__m_init_0(atom this)
   return 0
 end function
 function TouchButtonsMappingPaintable__m_createPaintableTable_0(atom this)
-  atom l_totalColumns = 0, l_totalRows = 0, l_paintableTable = 0, l_cellPositionFactory = 0, l_commonButtons = 0, l_index = 0, jfirst_N70377 = 0, l_rowIndex = 0, jfirst_N70385 = 0
+  atom l_totalColumns = 0, l_totalRows = 0, l_paintableTable = 0, l_cellPositionFactory = 0, l_commonButtons = 0, l_index = 0, jfirst_N70404 = 0, l_rowIndex = 0, jfirst_N70412 = 0
   l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
   if (jexc != 0) then return 0 end if
   l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
@@ -77,20 +77,20 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(atom this)
   l_commonButtons = CommonButtons__s_getInstance_0()
   if (jexc != 0) then return 0 end if
   l_index = ji((l_totalColumns - 1))
-  jfirst_N70377 = 1
+  jfirst_N70404 = 1
   while 1 do
-    if (not jfirst_N70377) then
+    if (not jfirst_N70404) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N70377 = 0
+    jfirst_N70404 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_rowIndex = ji((l_totalRows - 1))
-    jfirst_N70385 = 1
+    jfirst_N70412 = 1
     while 1 do
-      if (not jfirst_N70385) then
+      if (not jfirst_N70412) then
         l_rowIndex = ji((l_rowIndex - 1))
       end if
-      jfirst_N70385 = 0
+      jfirst_N70412 = 0
       if (not ((l_rowIndex >= 0) != 0)) then exit end if
       jv = jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))))
       if (jexc != 0) then exit end if
@@ -103,29 +103,29 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(atom this)
   return 0
 end function
 function TouchButtonsMappingPaintable__m_paint_1__pO(atom this, atom p_graphics)
-  atom l_graphics = 0, l_totalColumns = 0, l_totalRows = 0, l_index = 0, jfirst_N70882 = 0, l_rowIndex = 0, jfirst_N70890 = 0
+  atom l_graphics = 0, l_totalColumns = 0, l_totalRows = 0, l_index = 0, jfirst_N70909 = 0, l_rowIndex = 0, jfirst_N70917 = 0
   l_graphics = p_graphics
   l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
   if (jexc != 0) then return 0 end if
   l_totalRows = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
   if (jexc != 0) then return 0 end if
   l_index = ji((l_totalColumns - 1))
-  jfirst_N70882 = 1
+  jfirst_N70909 = 1
   while 1 do
-    if (not jfirst_N70882) then
+    if (not jfirst_N70909) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N70882 = 0
+    jfirst_N70909 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_rowIndex = ji((l_totalRows - 1))
-    jfirst_N70890 = 1
+    jfirst_N70917 = 1
     while 1 do
-      if (not jfirst_N70890) then
+      if (not jfirst_N70917) then
         l_rowIndex = ji((l_rowIndex - 1))
       end if
-      jfirst_N70890 = 0
+      jfirst_N70917 = 0
       if (not ((l_rowIndex >= 0) != 0)) then exit end if
-      jv = jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+      jv = jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then exit end if

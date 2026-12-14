@@ -44,7 +44,7 @@ end function
 function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(atom this, atom p_motionGestureEvent)
   atom l_motionGestureEvent = 0
   l_motionGestureEvent = p_motionGestureEvent
-  jv = CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent)
+  jv = CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

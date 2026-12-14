@@ -34,29 +34,29 @@ function ImageCacheBase__initFields(atom this)
   return 0
 end function
 function ImageCacheBase__init_0(atom this)
-  atom l_index = 0, jfirst_N74824 = 0, jfirst_N74966 = 0
+  atom l_index = 0, jfirst_N74894 = 0, jfirst_N75036 = 0
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = ImageCacheBase__initFields(this)
   l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-  jfirst_N74824 = 1
+  jfirst_N74894 = 1
   while 1 do
-    if (not jfirst_N74824) then
+    if (not jfirst_N74894) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N74824 = 0
+    jfirst_N74894 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(ImageCacheBase__uget_listOfList(this), l_index, BasicArrayListD__new_0())
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
   l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
-  jfirst_N74966 = 1
+  jfirst_N75036 = 1
   while 1 do
-    if (not jfirst_N74966) then
+    if (not jfirst_N75036) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N74966 = 0
+    jfirst_N75036 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0())
     if (jexc != 0) then exit end if
@@ -77,7 +77,7 @@ end function
 function ImageCacheBase__m_getImage_1__pO(atom this, atom p_resourceId)
   atom l_resourceId = 0, l_imageCanBeNull = 0
   l_resourceId = p_resourceId
-  l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+  l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
   if (jexc != 0) then return 0 end if
   if ((l_imageCanBeNull = 0) != 0) then return NullImage__sget_NULL_IMAGE() end if
   return l_imageCanBeNull
@@ -85,14 +85,14 @@ function ImageCacheBase__m_getImage_1__pO(atom this, atom p_resourceId)
   return 0
 end function
 function ImageCacheBase__m_releaseAll_0(atom this)
-  atom l_index = 0, jfirst_N75322 = 0
+  atom l_index = 0, jfirst_N75392 = 0
   l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-  jfirst_N75322 = 1
+  jfirst_N75392 = 1
   while 1 do
-    if (not jfirst_N75322) then
+    if (not jfirst_N75392) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N75322 = 0
+    jfirst_N75392 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     jv = jm_clear_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index))
     if (jexc != 0) then exit end if
@@ -106,18 +106,18 @@ function ImageCacheBase__m_releaseAll_0(atom this)
   return 0
 end function
 function ImageCacheBase__m_getIndexWH_2__pII(atom this, atom p_width, atom p_height)
-  atom l_width = 0, l_height = 0, l_foundIndex = 0, l_size = 0, l_index = 0, jfirst_N75701 = 0, jt_0 = 0
+  atom l_width = 0, l_height = 0, l_foundIndex = 0, l_size = 0, l_index = 0, jfirst_N75771 = 0, jt_0 = 0
   l_width = p_width
   l_height = p_height
   l_foundIndex = (-1)
   l_size = jr_alen(ImageCacheBase__uget_widths(this))
   l_index = 0
-  jfirst_N75701 = 1
+  jfirst_N75771 = 1
   while 1 do
-    if (not jfirst_N75701) then
+    if (not jfirst_N75771) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N75701 = 0
+    jfirst_N75771 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jt_0 = ((jr_aget(ImageCacheBase__uget_widths(this), l_index) = l_width) != 0)
     if jt_0 then
@@ -180,21 +180,21 @@ function ImageCacheBase__m_createImageFromInputStream_2__pOO(atom this, atom p_k
   atom l_key = 0, l_inputStream = 0
   l_key = p_key
   l_inputStream = p_inputStream
-  return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+  return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
   return 0
   return 0
 end function
 function ImageCacheBase__m_toString_0(atom this)
-  atom l_stringBuffer = 0, l_index = 0, jfirst_N76842 = 0, l_width = 0, l_height = 0, l_total = 0, l_totalAvailable = 0
+  atom l_stringBuffer = 0, l_index = 0, jfirst_N76912 = 0, l_width = 0, l_height = 0, l_total = 0, l_totalAvailable = 0
   l_stringBuffer = StringMaker__new_0()
   if (jexc != 0) then return 0 end if
   l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1))
-  jfirst_N76842 = 1
+  jfirst_N76912 = 1
   while 1 do
-    if (not jfirst_N76842) then
+    if (not jfirst_N76912) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N76842 = 0
+    jfirst_N76912 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_width = jr_aget(ImageCacheBase__uget_widths(this), l_index)
     if (jexc != 0) then exit end if

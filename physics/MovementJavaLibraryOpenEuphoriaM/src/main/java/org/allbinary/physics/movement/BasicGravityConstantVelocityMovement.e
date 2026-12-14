@@ -36,7 +36,7 @@ end function
 function BasicGravityConstantVelocityMovement__m_process_1__pO(atom this, atom p_layer)
   atom l_layer = 0
   l_layer = p_layer
-  jv = BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+  jv = BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
   if (jexc != 0) then return 0 end if
   jv = jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
   if (jexc != 0) then return 0 end if

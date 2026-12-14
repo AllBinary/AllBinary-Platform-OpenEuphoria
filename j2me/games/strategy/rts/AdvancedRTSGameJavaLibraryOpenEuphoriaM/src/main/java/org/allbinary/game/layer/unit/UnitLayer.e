@@ -117,7 +117,7 @@ function UnitLayer__init_25(atom this, atom p_remoteInfo, atom p_parentLayer, at
   jv = AdvancedRTSGameLayer__init_18(this, l_remoteInfo, l_parentLayer, l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_healthInterface, WaypointRTSFormInput__new_2(l_groupInterface, 1), l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, l_viewPosition)
   if (jexc != 0) then return 0 end if
   jv = UnitLayer__initFields(this)
-  jv = jm_setCollidableInferface_1__hO(this, CollidableUnitBehavior__new_1(1))
+  jv = jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this, CollidableUnitBehavior__new_1(1))
   if (jexc != 0) then return 0 end if
   jv = UnitLayer__uset_waypointLayerInterfaceFactoryInterface(this, l_waypointLayerInterfaceFactoryInterface)
   jv = UnitLayer__uset_maxResourceLoad(this, jm_shortValue_0(l_maxResourceLoad))
@@ -144,12 +144,12 @@ function UnitLayer__init_25(atom this, atom p_remoteInfo, atom p_parentLayer, at
   if (jexc != 0) then return 0 end if
   jv = UnitLayer__uset_initResourceAnimation(this, jm_getInstance_1__hI(l_resourceAnimationInterfaceFactoryInterface, 0))
   if (jexc != 0) then return 0 end if
-  jv = jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(this), l_direction)
+  jv = jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(this), l_direction)
   if (jexc != 0) then return 0 end if
-  jv = jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(this), l_direction)
+  jv = jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(this), l_direction)
   if (jexc != 0) then return 0 end if
   jv = UnitLayer__uset_rotationAnimationInterfaceP(this, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
-  jv = jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction)
+  jv = jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction)
   if (jexc != 0) then return 0 end if
   jv = jm_setMaxLevel_1__hI(this, 12)
   if (jexc != 0) then return 0 end if
@@ -173,9 +173,9 @@ end function
 function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(atom this, atom p_allBinaryGameLayerManager)
   atom l_allBinaryGameLayerManager = 0
   l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-  jv = AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+  jv = AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
   if (jexc != 0) then return 0 end if
-  jv = jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager)
+  jv = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -191,7 +191,7 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(atom this, atom p_geographicM
   if (jexc != 0) then return 0 end if
   jv = jm_put_2__hUU(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_setWaypointBehavior_1__hO(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
+  jv = jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
   if (jexc != 0) then return 0 end if
   l_features = Features__s_getInstance_0()
   if (jexc != 0) then return 0 end if
@@ -202,9 +202,9 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(atom this, atom p_geographicM
   end if
   l_waypoint = jt_0
   if (jexc != 0) then return 0 end if
-  jv = jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), l_waypoint)
+  jv = jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this), l_waypoint)
   if (jexc != 0) then return 0 end if
-  jv = AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+  jv = AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_initRangeHack_0(this)
   if (jexc != 0) then return 0 end if
@@ -214,7 +214,7 @@ end function
 function UnitLayer__m_construct_1__pO(atom this, atom p_rtsPlayerLayerInterface)
   atom l_rtsPlayerLayerInterface = 0
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-  jv = AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+  jv = AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
   if (jexc != 0) then return 0 end if
   jv = jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this)
   if (jexc != 0) then return 0 end if
@@ -232,14 +232,14 @@ function UnitLayer__m_construct_1__pO(atom this, atom p_rtsPlayerLayerInterface)
   return 0
 end function
 function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(atom this)
-  atom l_currentGeographicMapCellPosition = 0, l_sensorRange = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_tiledLayer = 0, l_totalCells = 0, l_geographicMapCellPositionFactory = 0, l_column = 0, l_row = 0, l_lastColumn = 0, l_lastRow = 0, l_firstColumn = 0, l_firstRow = 0, l_index = 0, jfirst_N105285 = 0, l_index2 = 0
-  atom jfirst_N105293 = 0, l_geographicMapCellPosition = 0
+  atom l_currentGeographicMapCellPosition = 0, l_sensorRange = 0, l_geographicMapCompositeInterface = 0, l_geographicMapInterface = 0, l_tiledLayer = 0, l_totalCells = 0, l_geographicMapCellPositionFactory = 0, l_column = 0, l_row = 0, l_lastColumn = 0, l_lastRow = 0, l_firstColumn = 0, l_firstRow = 0, l_index = 0, jfirst_N106235 = 0, l_index2 = 0
+  atom jfirst_N106243 = 0, l_geographicMapCellPosition = 0
   if (jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0()) != 0) then
     l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this)
     if (jexc != 0) then return 0 end if
     jv = jm_clear_0(UnitLayer__uget_sensorGeographicMapCellPositionList(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition)
+    jv = jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition)
     if (jexc != 0) then return 0 end if
     l_sensorRange = ji((UnitLayer__uget_weaponRange(this) * UnitLayer__sget_SENSOR_RANGE_MULTIPLIER()))
     l_geographicMapCompositeInterface = UnitLayer__uget_allBinaryGameLayerManagerP(this)
@@ -274,25 +274,25 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(atom this)
       l_firstRow = 0
     end if
     l_index = ji((l_lastColumn - 1))
-    jfirst_N105285 = 1
+    jfirst_N106235 = 1
     while 1 do
-      if (not jfirst_N105285) then
+      if (not jfirst_N106235) then
         l_index = ji((l_index - 1))
       end if
-      jfirst_N105285 = 0
+      jfirst_N106235 = 0
       if (not ((l_index >= l_firstColumn) != 0)) then exit end if
       l_index2 = ji((l_lastRow - 1))
-      jfirst_N105293 = 1
+      jfirst_N106243 = 1
       while 1 do
-        if (not jfirst_N105293) then
+        if (not jfirst_N106243) then
           l_index2 = ji((l_index2 - 1))
         end if
-        jfirst_N105293 = 0
+        jfirst_N106243 = 0
         if (not ((l_index2 >= l_firstRow) != 0)) then exit end if
         l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2)
         if (jexc != 0) then exit end if
-        if (((jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) != 0) = 0) != 0) then
-          jv = jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition)
+        if (((jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) != 0) = 0) != 0) then
+          jv = jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition)
           if (jexc != 0) then exit end if
         end if
       end while
@@ -347,7 +347,7 @@ function UnitLayer__m_setSelected_1__pZ(atom this, atom p_selected)
   return 0
 end function
 function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(atom this, atom p_pathsList)
-  atom l_pathsList = 0, l_closestIndex = 0, l_shortestDistance = 0, l_currentDistance = 0, l_index = 0, jfirst_N106319 = 0, l_geographicMapCellPositionBasicArrayList = 0, l_geographicMapCellPosition = 0
+  atom l_pathsList = 0, l_closestIndex = 0, l_shortestDistance = 0, l_currentDistance = 0, l_index = 0, jfirst_N107269 = 0, l_geographicMapCellPositionBasicArrayList = 0, l_geographicMapCellPosition = 0
   l_pathsList = p_pathsList
   jv = jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList)
   if (jexc != 0) then return 0 end if
@@ -355,12 +355,12 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(atom this, atom p
   l_shortestDistance = Integer__sget_MAX_VALUE()
   l_currentDistance = Integer__sget_MAX_VALUE()
   l_index = ji((jm_size_0(l_pathsList) - 1))
-  jfirst_N106319 = 1
+  jfirst_N107269 = 1
   while 1 do
-    if (not jfirst_N106319) then
+    if (not jfirst_N107269) then
       l_index = ji((l_index - 1))
     end if
-    jfirst_N106319 = 0
+    jfirst_N107269 = 0
     if (not ((l_index >= 0) != 0)) then exit end if
     l_geographicMapCellPositionBasicArrayList = jm_get_1__hI(l_pathsList, l_index)
     if (jexc != 0) then exit end if
@@ -379,7 +379,7 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(atom this, atom p
     if (jexc != 0) then return 0 end if
     l_geographicMapCellPosition = jm_get_1__hI(l_geographicMapCellPositionBasicArrayList, 0)
     if (jexc != 0) then return 0 end if
-    jv = jm_teleportTo_1__hO(this, l_geographicMapCellPosition)
+    jv = jm_teleportTo_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -389,7 +389,7 @@ function UnitLayer__m_init_2__pOO(atom this, atom p_geographicMapCellHistory, at
   atom l_geographicMapCellHistory = 0, l_geographicMapCellPositionBasicArrayList = 0
   l_geographicMapCellHistory = p_geographicMapCellHistory
   l_geographicMapCellPositionBasicArrayList = p_geographicMapCellPositionBasicArrayList
-  jv = jm_trackAll_1__hO(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
+  jv = jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -401,7 +401,7 @@ function UnitLayer__m_onMovement_1__pO(atom this, atom p_trackingEvent)
     l_layerInterface = jm_getLayerInterface_0(l_trackingEvent)
     if (jexc != 0) then exit end if
     if ((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)) != 0) then
-      jv = jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
+      jv = jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
       if (jexc != 0) then exit end if
       jv = jm_onMovementFound_1__hO(l_layerInterface, jm_getTrackingEvent_0(this))
       if (jexc != 0) then exit end if
@@ -428,7 +428,7 @@ function UnitLayer__m_onMovementFound_1__pO(atom this, atom p_trackingEvent)
   l_layerInterface = jm_getLayerInterface_0(l_trackingEvent)
   if (jexc != 0) then return 0 end if
   if ((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)) != 0) then
-    jv = jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
+    jv = jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -485,12 +485,12 @@ function UnitLayer__m_processBuiltTick_1__pO(atom this, atom p_allBinaryLayerMan
       if (jexc != 0) then return 0 end if
     end if
   else
-    jv = AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+    jv = AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if (jexc != 0) then return 0 end if
   end if
   jv = jm_tick_0(UnitLayer__uget_captionAnimationHelper(this))
   if (jexc != 0) then return 0 end if
-  jv = jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager)
+  jv = jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -513,7 +513,7 @@ function UnitLayer__m_getCurrentGeographicMapCellPosition_0(atom this)
   l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hUU(l_geographicMapInterface, ji((UnitLayer__uget_x(this) + jm_getHalfWidth_0(this))), ji((UnitLayer__uget_y(this) + jm_getHalfHeight_0(this))))
   if (jexc != 0) then return 0 end if
   l_raceTrackGeographicMap = l_geographicMapInterface
-  if (((jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition) != 0) = 0) != 0) then
+  if (((jm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap, l_geographicMapCellPosition) != 0) = 0) != 0) then
     jv = jthrow(Exception__new_1(jr_concat(jr_str(jls_8b5e691c3115ec0e), jr_strOf(l_geographicMapCellPosition))))
     if (jexc != 0) then return 0 end if
   end if
@@ -526,7 +526,7 @@ function UnitLayer__m_fire_2__pOO(atom this, atom p_layerManager, atom p_gameKey
   l_layerManager = p_layerManager
   l_gameKeyEvent = p_gameKeyEvent
   if (jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this)) != 0) then
-    jv = jm_fireAll_1__hO(this, l_layerManager)
+    jv = jm_fireAll_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     if (jexc != 0) then return 0 end if
   else
     jv = jm_reload_0(this)
@@ -596,23 +596,23 @@ function UnitLayer__m_initInputProcessors_0(atom this)
   return 0
 end function
 function UnitLayer__m_processInput_1__pO(atom this, atom p_layerManager)
-  atom l_layerManager = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N110784 = 0, l_anyType = 0, l_key = 0
+  atom l_layerManager = 0, l_list = 0, l_size = 0, l_index = 0, jfirst_N111734 = 0, l_anyType = 0, l_key = 0
   l_layerManager = p_layerManager
   l_list = jm_getGameKeyEventList_0(this)
   if (jexc != 0) then return 0 end if
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N110784 = 1
+  jfirst_N111734 = 1
   while 1 do
-    if (not jfirst_N110784) then
+    if (not jfirst_N111734) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N110784 = 0
+    jfirst_N111734 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
-    l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+    l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
     if (jexc != 0) then exit end if
     jv = jm_processEvent_2__hOU(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE())
     if (jexc != 0) then exit end if
@@ -646,7 +646,7 @@ function UnitLayer__m_fireAll_1__pO(atom this, atom p_layerManager)
   if (jexc != 0) then return 0 end if
   l_salvoInterface = jr_aget(jm_getPartInterfaceArray_0(this), 0)
   if (jexc != 0) then return 0 end if
-  jv = jm_process_3__hOII(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
+  jv = jm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -869,7 +869,7 @@ function UnitLayer__m_handleDeltalY_2__pII(atom this, atom p_dx, atom p_dy)
   return 0
 end function
 function UnitLayer__m_trackToDXYTargetAngle_3__pIII(atom this, atom p_dx, atom p_dy, atom p_targetAngle)
-  atom l_dx = 0, l_dy = 0, l_targetAngle = 0, l_list = 0, l_index = 0, jfirst_N115749 = 0, l_steeringVisitor = 0, l_anyType = 0
+  atom l_dx = 0, l_dy = 0, l_targetAngle = 0, l_list = 0, l_index = 0, jfirst_N116699 = 0, l_steeringVisitor = 0, l_anyType = 0
   l_dx = p_dx
   l_dy = p_dy
   l_targetAngle = p_targetAngle
@@ -877,12 +877,12 @@ function UnitLayer__m_trackToDXYTargetAngle_3__pIII(atom this, atom p_dx, atom p
   if (jexc != 0) then return 0 end if
   if ((jm_size_0(l_list) > 0) != 0) then
     l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N115749 = 1
+    jfirst_N116699 = 1
     while 1 do
-      if (not jfirst_N115749) then
+      if (not jfirst_N116699) then
         l_index = ji((l_index - 1))
       end if
-      jfirst_N115749 = 0
+      jfirst_N116699 = 0
       if (not ((l_index >= 0) != 0)) then exit end if
       l_steeringVisitor = jm_get_1__hI(l_list, l_index)
       if (jexc != 0) then exit end if
@@ -965,18 +965,18 @@ function UnitLayer__m_move_0(atom this)
         if (jexc != 0) then exit end if
         l_x = ji((UnitLayer__uget_x(this) + ji(l_velocityXScaled)))
         l_y = ji((UnitLayer__uget_y(this) + ji(l_velocityYScaled)))
-        l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this))
+        l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this))
         if (jexc != 0) then exit end if
-        l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this))
+        l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this))
         if (jexc != 0) then exit end if
         jv = jm_setPosition_3__hIIU(this, l_x, l_y, UnitLayer__uget_z(this))
         if (jexc != 0) then exit end if
       else
-        l_allbinaryLayer = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
+        l_allbinaryLayer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
         if (jexc != 0) then exit end if
         jv = jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0)
         if (jexc != 0) then exit end if
-        jv = jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition)
+        jv = jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition)
         if (jexc != 0) then exit end if
       end if
     end if
@@ -1026,7 +1026,7 @@ function UnitLayer__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_viewPosition = 0, l_viewX = 0, l_viewY = 0
   l_graphics = p_graphics
   if (jm_isVisible_0(this) != 0) then
-    jv = AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+    jv = AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     if (jexc != 0) then return 0 end if
     l_viewPosition = jm_getViewPosition_0(this)
     if (jexc != 0) then return 0 end if
@@ -1034,21 +1034,21 @@ function UnitLayer__m_paint_1__pO(atom this, atom p_graphics)
     if (jexc != 0) then return 0 end if
     l_viewY = jm_getY_0(l_viewPosition)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
-    jv = jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+    jv = jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
     if (jexc != 0) then return 0 end if
-    jv = jm_paint_1__hO(UnitLayer__uget_healthBar(this), l_graphics)
+    jv = jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(this), l_graphics)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
-    jv = jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY)
     if (jexc != 0) then return 0 end if
   end if
   return 0
@@ -1059,7 +1059,7 @@ function UnitLayer__m_onBuildingEvent_1__pO(atom this, atom p_event)
   l_event = p_event
   l_buildingLayer = jm_getRtsLayer_0(l_event)
   if (jexc != 0) then return 0 end if
-  jv = jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(this), l_buildingLayer)
+  jv = jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(this), l_buildingLayer)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

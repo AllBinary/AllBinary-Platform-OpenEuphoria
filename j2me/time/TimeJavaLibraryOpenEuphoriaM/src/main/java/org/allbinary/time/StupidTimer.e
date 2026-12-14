@@ -53,10 +53,10 @@ function StupidTimer__m_visit_2__pOO(atom this, atom p_visitorInterface, atom p_
   l_timeDelayHelper = p_timeDelayHelper
   l_tookTooLong = 0
   l_WAITING_FOR = jr_str(jls_bea38e181c1253c6)
-  jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
+  jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
   if (jexc != 0) then return 0 end if
   l_index = 0
-  while (jm_visitBool_1__hO(this, l_visitorInterface) != 0) do
+  while (jm_visitBool_1__hO__xVisitor(this, l_visitorInterface) != 0) do
     if ((jirem(l_index, 10) = 0) != 0) then
       jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
       if (jexc != 0) then exit end if
@@ -71,7 +71,7 @@ function StupidTimer__m_visit_2__pOO(atom this, atom p_visitorInterface, atom p_
   end while
   if (jexc != 0) then return 0 end if
   if (l_tookTooLong != 0) then
-    jv = jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0907142e20a92179)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))))
+    jv = jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0907142e20a92179)), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface)))))
     if (jexc != 0) then return 0 end if
   else
     jv = PreLogUtil__s_put_3__hSOS(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))

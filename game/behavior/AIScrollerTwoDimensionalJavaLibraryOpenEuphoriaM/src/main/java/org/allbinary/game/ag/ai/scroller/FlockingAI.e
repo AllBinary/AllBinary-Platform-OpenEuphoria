@@ -38,7 +38,7 @@ function FlockingAI__new_3(atom p_hashtable, atom p_ownerLayerInterface, atom p_
   return 0
 end function
 function FlockingAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
-  atom l_allBinaryLayerManager = 0, l_maxDistance = 0, l_farAllbinaryLayer = 0, l_groupLayerManagerListener = 0, l_list = 0, l_size = 0, l_allBinaryLayer = 0, l_ownerLayerInterface = 0, l_index = 0, jfirst_N80771 = 0, l_distance = 0
+  atom l_allBinaryLayerManager = 0, l_maxDistance = 0, l_farAllbinaryLayer = 0, l_groupLayerManagerListener = 0, l_list = 0, l_size = 0, l_allBinaryLayer = 0, l_ownerLayerInterface = 0, l_index = 0, jfirst_N80907 = 0, l_distance = 0
   l_allBinaryLayerManager = p_allBinaryLayerManager
   l_maxDistance = 0
   l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -51,17 +51,17 @@ function FlockingAI__m_processAI_1__pO(atom this, atom p_allBinaryLayerManager)
   l_allBinaryLayer = 0
   l_ownerLayerInterface = 0
   l_index = 0
-  jfirst_N80771 = 1
+  jfirst_N80907 = 1
   while 1 do
-    if (not jfirst_N80771) then
+    if (not jfirst_N80907) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N80771 = 0
+    jfirst_N80907 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_allBinaryLayer = jm_get_1__hI(l_list, l_index)
     if (jexc != 0) then exit end if
     if ((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()) != 0) then
-      l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+      l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
       if (jexc != 0) then exit end if
       if ((l_distance > l_maxDistance) != 0) then
         l_maxDistance = l_distance

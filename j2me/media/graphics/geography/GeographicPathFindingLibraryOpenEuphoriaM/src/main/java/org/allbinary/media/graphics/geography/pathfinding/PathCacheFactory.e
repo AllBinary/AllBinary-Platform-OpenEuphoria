@@ -61,7 +61,7 @@ function PathCacheFactory__m_add_2__pOO(atom this, atom p_pathId, atom p_list)
   atom l_pathId = 0, l_list = 0
   l_pathId = p_pathId
   l_list = p_list
-  jv = jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
+  jv = jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -69,7 +69,7 @@ end function
 function PathCacheFactory__m_remove_1__pO(atom this, atom p_pathId)
   atom l_pathId = 0
   l_pathId = p_pathId
-  jv = jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId)
+  jv = jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -87,7 +87,7 @@ end function
 function PathCacheFactory__m_getOrCreate_1__pO(atom this, atom p_pathIdInteger)
   atom l_pathIdInteger = 0, l_listCanBeNull = 0
   l_pathIdInteger = p_pathIdInteger
-  l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
+  l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
   if (jexc != 0) then return 0 end if
   if ((l_listCanBeNull = 0) != 0) then
     l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this))

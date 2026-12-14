@@ -54,7 +54,7 @@ function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(atom this
   l_graphics = p_graphics
   l_font = jm_getFont_0(l_graphics)
   if (jexc != 0) then return 0 end if
-  jv = GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
+  jv = GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
   if (jexc != 0) then return 0 end if
   jv = GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
   if (jexc != 0) then return 0 end if
@@ -74,7 +74,7 @@ end function
 function GamePerformanceInitUpdatePaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0, l_charArray = 0, l_charArray2 = 0, l_size2 = 0, l_size3 = 0, l_size = 0, l_index = 0, jfirst_N71240 = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this))
   if (jexc != 0) then return 0 end if

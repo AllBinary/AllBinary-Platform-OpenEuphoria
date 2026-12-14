@@ -55,7 +55,7 @@ function HighScoreRunnable__m_run_0(atom this)
     if (jexc != 0) then exit end if
     jv = jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jls_8c1175fc89c96bcc)), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
     if (jexc != 0) then exit end if
-    jv = jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
+    jv = jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
     if (jexc != 0) then exit end if
     if (((l_isHTML != 0) = 0) != 0) then
       while (((jgetf_hasPainted(l_highScoresCanvas) != 0) = 0) != 0) do

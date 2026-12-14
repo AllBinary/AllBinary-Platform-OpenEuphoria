@@ -82,9 +82,9 @@ end function
 function RotationAnimation__m_setFrameByDirection_1__pO(atom this, atom p_direction)
   atom l_direction = 0, l_angle = 0
   l_direction = p_direction
-  l_angle = jm_getFrameAngle_1__hO(RotationAnimation__uget_directionUtil(this), l_direction)
+  l_angle = jm_getFrameAngle_1__hO__xDirection(RotationAnimation__uget_directionUtil(this), l_direction)
   if (jexc != 0) then return 0 end if
-  jv = jm_adjustFrameToAngle_1__hO(this, l_angle)
+  jv = jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -92,7 +92,7 @@ end function
 function RotationAnimation__m_setFrameToAngle_1__pO(atom this, atom p_angle)
   atom l_angle = 0
   l_angle = p_angle
-  jv = jm_adjustFrameToAngle_1__hO(this, l_angle)
+  jv = jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -35,7 +35,7 @@ function PickupLayer__init_7(atom this, atom p_name, atom p_remoteInfo, atom p_t
   if (jexc != 0) then return 0 end if
   jv = jm_setLayerHeight_1__hI(this, 10)
   if (jexc != 0) then return 0 end if
-  jv = jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+  jv = jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -79,7 +79,7 @@ function PickupLayer__m_paint_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   l_viewY = jm_getY_0(l_viewPosition)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+  jv = jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -93,7 +93,7 @@ function PickupLayer__m_paintThreed_1__pO(atom this, atom p_graphics)
   if (jexc != 0) then return 0 end if
   l_viewY = jm_getY_0(l_viewPosition)
   if (jexc != 0) then return 0 end if
-  jv = jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
+  jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -143,7 +143,7 @@ function PickupLayer__m_set_1__pO(atom this, atom p_gl)
   atom l_gl = 0, l_openGLSurfaceChangedInterface = 0
   l_gl = p_gl
   l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this)
-  jv = jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+  jv = jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

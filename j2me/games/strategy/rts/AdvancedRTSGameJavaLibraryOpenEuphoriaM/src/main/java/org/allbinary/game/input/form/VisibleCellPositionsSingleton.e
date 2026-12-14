@@ -79,7 +79,7 @@ function VisibleCellPositionsSingleton__m_init_1__pO(atom this, atom p_simpleTil
   if (jexc != 0) then return 0 end if
   jv = VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, jr_newArray2(l_rows, l_columns))
   if (jexc != 0) then return 0 end if
-  jv = jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer)
+  jv = jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

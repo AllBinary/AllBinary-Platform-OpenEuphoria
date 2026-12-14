@@ -26,19 +26,19 @@ function RTSFormInput__initFields(atom this)
   return 0
 end function
 function RTSFormInput__init_1(atom this, atom p_groupInterfaceArray)
-  atom l_groupInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N83598 = 0
+  atom l_groupInterfaceArray = 0, l_size = 0, l_index = 0, jfirst_N84405 = 0
   l_groupInterfaceArray = p_groupInterfaceArray
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = RTSFormInput__initFields(this)
   l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this))
   l_index = 0
-  jfirst_N83598 = 1
+  jfirst_N84405 = 1
   while 1 do
-    if (not jfirst_N83598) then
+    if (not jfirst_N84405) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N83598 = 0
+    jfirst_N84405 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
     if (jexc != 0) then exit end if
@@ -75,7 +75,7 @@ function RTSFormInput__m_processAtPoint_4__pOOOO(atom this, atom p_associatedRts
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   l_layerManager = p_layerManager
   l_point = p_point
-  l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+  l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
   if (jexc != 0) then return 0 end if
   if ((l_index < 0) != 0) then return 0 end if
   l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
@@ -83,7 +83,7 @@ function RTSFormInput__m_processAtPoint_4__pOOOO(atom this, atom p_associatedRts
   l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)
   if (jexc != 0) then return 0 end if
   if ((l_item = 0) != 0) then return 0 end if
-  jv = jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+  jv = jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -91,7 +91,7 @@ end function
 function RTSFormInput__m_process_1__pO(atom this, atom p_layerManager)
   atom l_layerManager = 0
   l_layerManager = p_layerManager
-  jv = jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager)
+  jv = jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -112,7 +112,7 @@ function RTSFormInput__m_processSticky_4__pOOOO(atom this, atom p_associatedRtsL
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   l_layerManager = p_layerManager
   l_point = p_point
-  l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+  l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
   if (jexc != 0) then return 0 end if
   if ((l_index < 0) != 0) then return 0 end if
   l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
@@ -120,7 +120,7 @@ function RTSFormInput__m_processSticky_4__pOOOO(atom this, atom p_associatedRtsL
   l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)
   if (jexc != 0) then return 0 end if
   if ((l_item = 0) != 0) then return 0 end if
-  jv = jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+  jv = jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
   if (jexc != 0) then return 0 end if
   return 1
   return 0
@@ -140,11 +140,11 @@ function RTSFormInput__m_getItemAt_2__pOO(atom this, atom p_rtsPlayerLayerInterf
   atom l_rtsPlayerLayerInterface = 0, l_point = 0, l_scrollSelectionForm = 0
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   l_point = p_point
-  jv = jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
+  jv = jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
   if (jexc != 0) then return 0 end if
   l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
   if (jexc != 0) then return 0 end if
-  return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point)
+  return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point)
   return 0
   return 0
 end function
@@ -152,11 +152,11 @@ function RTSFormInput__m_getIndexAt_2__pOO(atom this, atom p_rtsPlayerLayerInter
   atom l_rtsPlayerLayerInterface = 0, l_point = 0, l_scrollSelectionForm = 0
   l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
   l_point = p_point
-  jv = jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
+  jv = jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041))
   if (jexc != 0) then return 0 end if
   l_scrollSelectionForm = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface)
   if (jexc != 0) then return 0 end if
-  return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point)
+  return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point)
   return 0
   return 0
 end function

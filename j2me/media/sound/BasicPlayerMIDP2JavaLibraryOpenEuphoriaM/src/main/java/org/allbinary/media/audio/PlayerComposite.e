@@ -45,7 +45,7 @@ end function
 function PlayerComposite__m_addPlayerListener_1__pO(atom this, atom p_playerListener)
   atom l_playerListener = 0
   l_playerListener = p_playerListener
-  jv = jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+  jv = jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -53,7 +53,7 @@ end function
 function PlayerComposite__m_removePlayerListener_1__pO(atom this, atom p_playerListener)
   atom l_playerListener = 0
   l_playerListener = p_playerListener
-  jv = jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+  jv = jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -93,7 +93,7 @@ end function
 function PlayerComposite__m_setTimeBase_1__pO(atom this, atom p_timeBase)
   atom l_timeBase = 0
   l_timeBase = p_timeBase
-  jv = jm_setTimeBase_1__hO(PlayerComposite__uget_player(this), l_timeBase)
+  jv = jm_setTimeBase_1__hO__xTimeBase(PlayerComposite__uget_player(this), l_timeBase)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

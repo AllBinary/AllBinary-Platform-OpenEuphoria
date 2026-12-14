@@ -169,7 +169,7 @@ end function
 function SelectionHudPaintable__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setColor_1__hI(l_graphics, SelectionHudPaintable__uget_backgroundColor(this))
   if (jexc != 0) then return 0 end if

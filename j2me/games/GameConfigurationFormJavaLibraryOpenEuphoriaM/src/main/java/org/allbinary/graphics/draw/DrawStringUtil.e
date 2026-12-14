@@ -141,7 +141,7 @@ function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(atom this, atom p_graphi
         jt_2 = l_index
         jt_1 = l_extraLines
         l_extraLines = ji(l_extraLines + 1)
-        jv = jm_drawCenterString_6__hOSIIII(jt_4, jt_5, jt_6, jt_7, jt_8, jt_9, ji((jt_3 + ji((ji((jt_2 + jt_1)) * l_charHeight)))))
+        jv = jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(jt_4, jt_5, jt_6, jt_7, jt_8, jt_9, ji((jt_3 + ji((ji((jt_2 + jt_1)) * l_charHeight)))))
         if (jexc != 0) then exit end if
         l_offset = ji((l_offset + l_currentLength))
         l_currentLength = l_linePortion

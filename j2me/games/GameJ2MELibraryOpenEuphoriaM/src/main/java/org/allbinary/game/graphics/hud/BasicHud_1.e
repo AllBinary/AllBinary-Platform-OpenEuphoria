@@ -48,7 +48,7 @@ function BasicHud_1__init_4(atom this, atom p_location, atom p_direction, atom p
   if (jexc != 0) then return 0 end if
   jv = jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
   if (jexc != 0) then return 0 end if
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   jv = BasicHud_1__uset_color(this, jm_intValue_0(l_basicColor))
   if (jexc != 0) then return 0 end if
@@ -261,7 +261,7 @@ function BasicHud_1__m_paintSSO_4__pOSSI(atom this, atom p_graphics, atom p_stri
   l_string = p_string
   l_string2 = p_string2
   l_offset = p_offset
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
   if (jexc != 0) then return 0 end if
@@ -279,7 +279,7 @@ function BasicHud_1__m_paintSSOO_5__pOSSII(atom this, atom p_graphics, atom p_st
   l_string2 = p_string2
   l_offset = p_offset
   l_offset2 = p_offset2
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setColor_1__hI(l_graphics, jm_getColor_0(this))
   if (jexc != 0) then return 0 end if
@@ -301,7 +301,7 @@ function BasicHud_1__m_paintDXY_9__pOAIIAIIII(atom this, atom p_graphics, atom p
   l_len2 = p_len2
   l_xOffset = p_xOffset
   l_xOffset2 = p_xOffset2
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
   if (jexc != 0) then return 0 end if
@@ -324,7 +324,7 @@ function BasicHud_1__m_paintDX_8__pOAIIAIII(atom this, atom p_graphics, atom p_c
   l_offset2 = p_offset2
   l_len2 = p_len2
   l_xOffset = p_xOffset
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
   if (jexc != 0) then return 0 end if
@@ -343,7 +343,7 @@ function BasicHud_1__m_paintOffsetAndLength_4__pOAII(atom this, atom p_graphics,
   l_charArray = p_charArray
   l_offset = p_offset
   l_len = p_len
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
   if (jexc != 0) then return 0 end if
@@ -358,7 +358,7 @@ function BasicHud_1__m_paintString_2__pOS(atom this, atom p_graphics, atom p_str
   atom l_graphics = 0, l_string = 0, l_y = 0
   l_graphics = p_graphics
   l_string = p_string
-  jv = jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+  jv = jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
   if (jexc != 0) then return 0 end if
   jv = jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
   if (jexc != 0) then return 0 end if

@@ -48,7 +48,7 @@ function FillAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   if (jt_0 != 0) then
     l_changed = 1
   end if
-  jv = IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   if (l_changed != 0) then
     jv = jm_updateModifiers_0(this)
@@ -68,7 +68,7 @@ function FillAnimation__m_changeBasicColor_1__pO(atom this, atom p_basicColor)
   if (jt_0 != 0) then
     l_changed = 1
   end if
-  jv = IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+  jv = IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   if (l_changed != 0) then
     jv = jm_updateModifiers_0(this)

@@ -60,8 +60,8 @@ function AnyRandomDropCellPositionGenerator__m_update_2__pOO(atom this, atom p_a
     if (jexc != 0) then exit end if
     l_geographicMapCellPosition = jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow)
     if (jexc != 0) then exit end if
-    if (jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition) != 0) then
-      jv = jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+    if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) != 0) then
+      jv = jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
       if (jexc != 0) then exit end if
     end if
   end while

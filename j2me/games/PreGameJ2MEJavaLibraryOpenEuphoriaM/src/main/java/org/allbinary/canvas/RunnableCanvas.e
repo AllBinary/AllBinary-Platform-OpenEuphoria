@@ -66,7 +66,7 @@ function RunnableCanvas__init_3(atom this, atom p_commandListener, atom p_childN
   jv = RunnableCanvas__uset_runnableCanvasRefreshHelper(this, RunnableCanvasRefreshHelper__new_1(this))
   if (jexc != 0) then return 0 end if
   if ((l_commandListener != 0) != 0) then
-    jv = jm_initCommands_1__hO(this, l_commandListener)
+    jv = jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if (jexc != 0) then return 0 end if
   else
     if (l_hasParam != 0) then

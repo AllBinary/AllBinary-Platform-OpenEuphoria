@@ -28,7 +28,7 @@ function LoadGameForm__init_4(atom this, atom p_commandListener, atom p_title, a
   if (jexc != 0) then return 0 end if
   jv = jm_update_0(this)
   if (jexc != 0) then return 0 end if
-  jv = jm_initCommands_1__hO(this, l_commandListener)
+  jv = jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -55,7 +55,7 @@ function LoadGameForm__m_initCommands_1__pO(atom this, atom p_cmdListener)
   if (jexc != 0) then return 0 end if
   jv = jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
   if (jexc != 0) then return 0 end if
-  jv = jm_setCommandListener_1__hO(this, l_cmdListener)
+  jv = jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -67,7 +67,7 @@ function LoadGameForm__m_update_0(atom this)
   jv = jm_deleteAll_0(this)
   if (jexc != 0) then return 0 end if
   if ((jm_size_0(l_list) > 0) != 0) then
-    jv = jm_add_3__hOSI(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE())
+    jv = jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE())
     if (jexc != 0) then return 0 end if
     jv = LoadGameForm__uset_areChoices(this, 1)
   else
@@ -85,7 +85,7 @@ function LoadGameForm__m_add_3__pOSI(atom this, atom p_list, atom p_name, atom p
   l_list = p_list
   l_name = p_name
   l_option = p_option
-  l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+  l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
   if (jexc != 0) then return 0 end if
   if ((jm_size_0(l_list) > 0) != 0) then
     jv = jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
@@ -97,7 +97,7 @@ function LoadGameForm__m_add_3__pOSI(atom this, atom p_list, atom p_name, atom p
   return 0
 end function
 function LoadGameForm__m_getChoiceGroup_3__pOSI(atom this, atom p_list, atom p_name, atom p_option)
-  atom l_list = 0, l_name = 0, l_option = 0, l_METHOD_NAME = 0, l_ADDING_CHOICE = 0, l_choiceGroup = 0, l_size = 0, l_index = 0, jfirst_N80747 = 0, l_anyType = 0
+  atom l_list = 0, l_name = 0, l_option = 0, l_METHOD_NAME = 0, l_ADDING_CHOICE = 0, l_choiceGroup = 0, l_size = 0, l_index = 0, jfirst_N81226 = 0, l_anyType = 0
   l_list = p_list
   l_name = p_name
   l_option = p_option
@@ -108,12 +108,12 @@ function LoadGameForm__m_getChoiceGroup_3__pOSI(atom this, atom p_list, atom p_n
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N80747 = 1
+  jfirst_N81226 = 1
   while 1 do
-    if (not jfirst_N80747) then
+    if (not jfirst_N81226) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N80747 = 0
+    jfirst_N81226 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if

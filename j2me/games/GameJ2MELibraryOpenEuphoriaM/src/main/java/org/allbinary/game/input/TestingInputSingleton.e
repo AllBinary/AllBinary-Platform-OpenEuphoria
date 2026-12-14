@@ -81,7 +81,7 @@ function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(atom thi
   return 0
 end function
 function TestingInputSingleton__m_processInputList_2__pOO(atom this, atom p_allbinaryLayerManager, atom p_list)
-  atom l_allbinaryLayerManager = 0, l_list = 0, l_key = 0, l_gameKeyEvent = 0, l_size = 0, l_index = 0, jfirst_N79115 = 0
+  atom l_allbinaryLayerManager = 0, l_list = 0, l_key = 0, l_gameKeyEvent = 0, l_size = 0, l_index = 0, jfirst_N79235 = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_list = p_list
   l_key = 0
@@ -89,12 +89,12 @@ function TestingInputSingleton__m_processInputList_2__pOO(atom this, atom p_allb
   l_size = jm_size_0(l_list)
   if (jexc != 0) then return 0 end if
   l_index = 0
-  jfirst_N79115 = 1
+  jfirst_N79235 = 1
   while 1 do
-    if (not jfirst_N79115) then
+    if (not jfirst_N79235) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N79115 = 0
+    jfirst_N79235 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
     if (jexc != 0) then exit end if
@@ -120,7 +120,7 @@ end function
 function TestingInputSingleton__m_paint_1__pO(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
-  jv = jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
+  jv = jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -64,7 +64,7 @@ function WebCommandProcessor__m_process_3__pOOO(atom this, atom p_midletCommandL
       jt_0 = (jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())) != 0)
     end if
     if (jt_0 != 0) then
-      jv = jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
+      jv = jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
       if (jexc != 0) then exit end if
     end if
     exit

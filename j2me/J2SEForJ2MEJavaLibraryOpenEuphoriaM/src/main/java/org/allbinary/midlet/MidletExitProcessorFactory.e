@@ -49,7 +49,7 @@ end function
 function MidletExitProcessorFactory__m_getExitInstance_1__pO(atom this, atom p_midlet)
   atom l_midlet = 0, jt_0 = 0
   l_midlet = p_midlet
-  jt_0 = (AppletUtil__s_isAppletLoader_1__hO(l_midlet) != 0)
+  jt_0 = (AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) != 0)
   if not jt_0 then
     jt_0 = (J2MEUtil__s_isJ2ME_0() != 0)
   end if

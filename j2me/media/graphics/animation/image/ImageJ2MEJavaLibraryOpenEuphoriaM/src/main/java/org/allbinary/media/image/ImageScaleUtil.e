@@ -56,7 +56,7 @@ function ImageScaleUtil__m_createImage2_7__pOODDDDZ(atom this, atom p_imageCache
   l_scaleNominatorY = p_scaleNominatorY
   l_scaleDenominatorY = p_scaleDenominatorY
   l_cached = p_cached
-  return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+  return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
   return 0
   return 0
 end function

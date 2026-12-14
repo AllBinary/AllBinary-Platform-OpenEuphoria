@@ -45,11 +45,11 @@ function GameInput__m_add_1__pO(atom this, atom p_gameKeyEvent)
   l_gameKeyEvent = p_gameKeyEvent
   jt_0 = (GameInput__uget_isRemoveDuplicateKeyPresses(this) != 0)
   if jt_0 then
-    jt_0 = (jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0)
+    jt_0 = (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0)
   end if
   if (jt_0 != 0) then return 0 end if
   if ((l_gameKeyEvent != 0) != 0) then
-    jv = jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+    jv = jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
     if (jexc != 0) then return 0 end if
   else
     jv = jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str(jls_12690b6014b2fdb6), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
@@ -61,7 +61,7 @@ end function
 function GameInput__m_addForRemoval_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  jv = jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+  jv = jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -69,7 +69,7 @@ end function
 function GameInput__m_isForRemoval_1__pO(atom this, atom p_gameKeyEvent)
   atom l_gameKeyEvent = 0
   l_gameKeyEvent = p_gameKeyEvent
-  return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+  return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
   return 0
   return 0
 end function

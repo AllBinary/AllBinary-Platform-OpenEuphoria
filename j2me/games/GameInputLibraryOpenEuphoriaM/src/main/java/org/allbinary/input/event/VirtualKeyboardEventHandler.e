@@ -57,7 +57,7 @@ function VirtualKeyboardEventHandler__m_process_2__pOO(atom this, atom p_eventOb
   l_eventObject = p_eventObject
   l_eventListenerInterface = p_eventListenerInterface
   l_virtualKeyboardEventListenerInterface = l_eventListenerInterface
-  jv = jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+  jv = jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

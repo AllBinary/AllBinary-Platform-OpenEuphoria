@@ -38,7 +38,7 @@ function TileLayerPositionIntoViewPositionUtil__s_init_2__pOO(atom p_gameCanvasI
   if (jexc != 0) then return 0 end if
   l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
   if (jexc != 0) then return 0 end if
-  jv = jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+  jv = jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

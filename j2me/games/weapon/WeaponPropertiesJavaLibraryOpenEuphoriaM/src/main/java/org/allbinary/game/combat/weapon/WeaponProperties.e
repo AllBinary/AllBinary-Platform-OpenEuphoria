@@ -114,7 +114,7 @@ function WeaponProperties__init_5(atom this, atom p_reloadTime, atom p_targeting
   if (jexc != 0) then return 0 end if
   jv = jm_setDissipation_1__hI(this, l_dissipation)
   if (jexc != 0) then return 0 end if
-  jv = jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+  jv = jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
   if (jexc != 0) then return 0 end if
   if ((l_dissipation != WeaponProperties__uget_ZERO(this)) != 0) then
     l_unscaledDamage = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this)), l_damage)

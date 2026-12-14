@@ -36,7 +36,7 @@ end function
 function UpgradableWideRTSLayerPaintable__m_update_1__pO(atom this, atom p_rtsLayer)
   atom l_rtsLayer = 0
   l_rtsLayer = p_rtsLayer
-  jv = RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer)
+  jv = RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer)
   if (jexc != 0) then return 0 end if
   jv = jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))))
   if (jexc != 0) then return 0 end if

@@ -69,7 +69,7 @@ function ImageScaleUtil__m_createImage2_7__pOODDDDZ(atom this, atom p_imageCache
   l_scaleNominatorY = p_scaleNominatorY
   l_scaleDenominatorY = p_scaleDenominatorY
   l_cached = p_cached
-  return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+  return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
   return 0
   return 0
 end function
@@ -94,7 +94,7 @@ function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(atom this, atom p_imageCach
   if (jexc != 0) then return 0 end if
   l_scaleX = jd2f(jd(jr_ddiv(jf(l_scaleNominatorX), jf(l_scaleDenominatorX))))
   l_scaleY = jd2f(jd(jr_ddiv(jf(l_scaleNominatorY), jf(l_scaleDenominatorY))))
-  l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i(jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i(jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable)
+  l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i(jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i(jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable)
   if (jexc != 0) then return 0 end if
   return l_scaledImage
   return 0
@@ -130,7 +130,7 @@ function ImageScaleUtil__m_scale_9__pOAAIDDDDZ(atom this, atom p_originalImage, 
   if (jexc != 0) then return 0 end if
   l_height = jm_getHeight_0(l_originalImage)
   if (jexc != 0) then return 0 end if
-  l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i(jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i(jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable)
+  l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i(jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i(jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable)
   if (jexc != 0) then return 0 end if
   jv = jr_aset(l_originalImageArray, 0, l_scaledImage)
   if (jexc != 0) then return 0 end if

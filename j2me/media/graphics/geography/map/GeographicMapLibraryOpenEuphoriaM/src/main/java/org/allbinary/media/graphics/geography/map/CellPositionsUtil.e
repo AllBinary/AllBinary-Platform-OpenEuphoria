@@ -124,7 +124,7 @@ function CellPositionsUtil__m_getAll_5__pOOIIO(atom this, atom p_geographicMapIn
       if (not ((l_columnIndex < l_columns) != 0)) then exit end if
       l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji((jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex)), ji((jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex)))
       if (jexc != 0) then exit end if
-      jv = jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+      jv = jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
       if (jexc != 0) then exit end if
     end while
     if (jexc != 0) then exit end if
@@ -163,12 +163,12 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(atom this, atom p_geogra
       if (not ((l_index2 >= 0) != 0)) then exit end if
       l_geographicMapCellPosition = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2)
       if (jexc != 0) then exit end if
-      jt_0 = (((jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition) != 0) = 0) != 0)
+      jt_0 = (((jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition) != 0) = 0) != 0)
       if jt_0 then
-        jt_0 = (((jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition) != 0) = 0) != 0)
+        jt_0 = (((jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition) != 0) = 0) != 0)
       end if
       if (jt_0 != 0) then
-        jv = jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+        jv = jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
         if (jexc != 0) then exit end if
       end if
     end while
@@ -207,7 +207,7 @@ function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(atom this, atom p_geog
     if (jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row) != 0) then
       l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)
       if (jexc != 0) then exit end if
-      jv = jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition)
+      jv = jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition)
       if (jexc != 0) then exit end if
     end if
   end while

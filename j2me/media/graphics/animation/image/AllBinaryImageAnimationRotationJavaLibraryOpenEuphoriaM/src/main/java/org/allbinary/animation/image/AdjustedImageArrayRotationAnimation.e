@@ -75,7 +75,7 @@ function AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII(atom this, atom 
   l_graphics = p_graphics
   l_x = p_x
   l_y = p_y
-  jv = ImageArrayRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))))
+  jv = ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0

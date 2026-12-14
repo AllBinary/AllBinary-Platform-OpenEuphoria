@@ -47,9 +47,9 @@ function BuildingScrollTouchButtonsBuilder__m_getList_0(atom this)
     if (jexc != 0) then exit end if
     l_RIGHT = TouchButton__s_createButton_6__hUUUUII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(l_list, l_LEFT)
+    jv = jm_add_1__hO__xTouchButton(l_list, l_LEFT)
     if (jexc != 0) then exit end if
-    jv = jm_add_1__hO(l_list, l_RIGHT)
+    jv = jm_add_1__hO__xTouchButton(l_list, l_RIGHT)
     if (jexc != 0) then exit end if
     return l_list
     exit

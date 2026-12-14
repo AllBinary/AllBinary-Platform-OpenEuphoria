@@ -44,7 +44,7 @@ function WorkWaypoint__new_1(atom p_ownerLayer)
   return 0
 end function
 function WorkWaypoint__m_visit_1__pO(atom this, atom p_unitLayer)
-  atom l_unitLayer = 0, l_size = 0, l_occupyList = 0, l_outOfResources = 0, l_geologicalGeographicMapCellPosition = 0, l_geologicalResource = 0, l_index = 0, jfirst_N79331 = 0, l_maxResourceLoad = 0, l_waypointInfoHudPaintable = 0, l_unitWaypointBehavior = 0, l_rtsLayer = 0
+  atom l_unitLayer = 0, l_size = 0, l_occupyList = 0, l_outOfResources = 0, l_geologicalGeographicMapCellPosition = 0, l_geologicalResource = 0, l_index = 0, jfirst_N79346 = 0, l_maxResourceLoad = 0, l_waypointInfoHudPaintable = 0, l_unitWaypointBehavior = 0, l_rtsLayer = 0
   l_unitLayer = p_unitLayer
   if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)) != 0) then return 0 end if
   l_size = jm_size_0(jm_getConnectedWaypointList_0(this))
@@ -56,9 +56,9 @@ function WorkWaypoint__m_visit_1__pO(atom this, atom p_unitLayer)
     l_geologicalGeographicMapCellPosition = 0
     l_geologicalResource = 0
     l_index = jm_size_0(l_occupyList)
-    jfirst_N79331 = 1
+    jfirst_N79346 = 1
     while 1 do
-      jfirst_N79331 = 0
+      jfirst_N79346 = 0
       l_index = ji(l_index - 1)
       if (not ((l_index >= 0) != 0)) then exit end if
       l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index)
@@ -90,10 +90,10 @@ function WorkWaypoint__m_visit_1__pO(atom this, atom p_unitLayer)
         l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0)
         if (jexc != 0) then exit end if
         if (jm_isDestroyed_0(l_rtsLayer) != 0) then
-          jv = jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+          jv = jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
           if (jexc != 0) then exit end if
         else
-          jv = jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+          jv = jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
           if (jexc != 0) then exit end if
           exit
         end if

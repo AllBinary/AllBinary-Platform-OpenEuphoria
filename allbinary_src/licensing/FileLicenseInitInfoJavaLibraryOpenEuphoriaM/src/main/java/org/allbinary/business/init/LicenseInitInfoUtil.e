@@ -67,7 +67,7 @@ function LicenseInitInfoUtil__m_setFilePath_1__pS(atom this, atom p_filePath)
   return 0
 end function
 function LicenseInitInfoUtil__m_write_1__pO(atom this, atom p_initData)
-  atom l_initData = 0, l_tsUtil = 0, l_dataOutputStream = 0, l_licenseIdCrypted = 0, l_numberOfLicenseServers = 0, l_licenseServerCrypted = 0, l_index = 0, jfirst_N71528 = 0, jt_0 = 0, l_e = 0
+  atom l_initData = 0, l_tsUtil = 0, l_dataOutputStream = 0, l_licenseIdCrypted = 0, l_numberOfLicenseServers = 0, l_licenseServerCrypted = 0, l_index = 0, jfirst_N71648 = 0, jt_0 = 0, l_e = 0
   l_initData = p_initData
   if ((LicenseInitInfoUtil__uget_filePath(this) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))) != 0) then
     jv = LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
@@ -88,12 +88,12 @@ function LicenseInitInfoUtil__m_write_1__pO(atom this, atom p_initData)
     if (jexc != 0) then exit end if
     l_licenseServerCrypted = 0
     l_index = 0
-    jfirst_N71528 = 1
+    jfirst_N71648 = 1
     while 1 do
-      if (not jfirst_N71528) then
+      if (not jfirst_N71648) then
         l_index = ji((l_index + 1))
       end if
-      jfirst_N71528 = 0
+      jfirst_N71648 = 0
       if (not ((l_index < l_numberOfLicenseServers) != 0)) then exit end if
       l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)))
       if (jexc != 0) then exit end if
@@ -127,7 +127,7 @@ function LicenseInitInfoUtil__m_read_0(atom this)
   return 0
 end function
 function LicenseInitInfoUtil__m_readAgain_1__pI(atom this, atom p_initializeCounter)
-  atom l_initializeCounter = 0, l_METHOD_NAME = 0, l_fileStreamFactory = 0, l_iFile = 0, l_iData = 0, l_initInfo = 0, l_decodedByteArray = 0, l_licenseIdDecoded = 0, l_numberOfLicenseServers = 0, l_NEXT_FILE = 0, l_licenseServerDecoded = 0, l_index = 0, jfirst_N72911 = 0, jt_0 = 0, l_e = 0, jt_1 = 0
+  atom l_initializeCounter = 0, l_METHOD_NAME = 0, l_fileStreamFactory = 0, l_iFile = 0, l_iData = 0, l_initInfo = 0, l_decodedByteArray = 0, l_licenseIdDecoded = 0, l_numberOfLicenseServers = 0, l_NEXT_FILE = 0, l_licenseServerDecoded = 0, l_index = 0, jfirst_N73031 = 0, jt_0 = 0, l_e = 0, jt_1 = 0
   atom l_e2 = 0
   l_initializeCounter = p_initializeCounter
   l_METHOD_NAME = jr_str(jls_133fd712f4ec75a6)
@@ -159,12 +159,12 @@ function LicenseInitInfoUtil__m_readAgain_1__pI(atom this, atom p_initializeCoun
       if (jexc != 0) then exit end if
       l_licenseServerDecoded = 0
       l_index = 0
-      jfirst_N72911 = 1
+      jfirst_N73031 = 1
       while 1 do
-        if (not jfirst_N72911) then
+        if (not jfirst_N73031) then
           l_index = ji((l_index + 1))
         end if
-        jfirst_N72911 = 0
+        jfirst_N73031 = 0
         if (not ((l_index < l_numberOfLicenseServers) != 0)) then exit end if
         l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))
         if (jexc != 0) then exit end if

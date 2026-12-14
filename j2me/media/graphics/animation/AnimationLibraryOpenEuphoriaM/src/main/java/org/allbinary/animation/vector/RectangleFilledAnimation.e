@@ -23,7 +23,7 @@ function RectangleFilledAnimation__init_3(atom this, atom p_width, atom p_height
   jv = RectangleFilledAnimation__initFields(this)
   jv = RectangleFilledAnimation__uset_widthP(this, l_width)
   jv = RectangleFilledAnimation__uset_heightP(this, l_height)
-  jv = jm_setBasicColorP_1__hO(this, l_basicColor)
+  jv = jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -75,7 +75,7 @@ end function
 function RectangleFilledAnimation__m_setBasicColorP_1__pO(atom this, atom p_basicColor)
   atom l_basicColor = 0
   l_basicColor = p_basicColor
-  jv = Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+  jv = Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

@@ -54,9 +54,9 @@ function UpgradeDowngradeTouchButtonsBuilder__m_getList_0(atom this)
       if (jexc != 0) then exit end if
       l_DOWN = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_ONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDowngradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
       if (jexc != 0) then exit end if
-      jv = jm_add_1__hO(l_list, l_UP)
+      jv = jm_add_1__hO__xTouchButton(l_list, l_UP)
       if (jexc != 0) then exit end if
-      jv = jm_add_1__hO(l_list, l_DOWN)
+      jv = jm_add_1__hO__xTouchButton(l_list, l_DOWN)
       if (jexc != 0) then exit end if
     end if
     return l_list

@@ -76,7 +76,7 @@ function CollidableBaseBehavior__m_isCollision_2__pOO(atom this, atom p_ownerLay
   atom l_ownerLayer = 0, l_collisionLayer = 0
   l_ownerLayer = p_ownerLayer
   l_collisionLayer = p_collisionLayer
-  return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
+  return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
   return 0
   return 0
 end function
@@ -84,7 +84,7 @@ function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(atom this, atom p
   atom l_ownerLayer = 0, l_collidableInterfaceCompositeInterface = 0
   l_ownerLayer = p_ownerLayer
   l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-  return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+  return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
   return 0
   return 0
 end function

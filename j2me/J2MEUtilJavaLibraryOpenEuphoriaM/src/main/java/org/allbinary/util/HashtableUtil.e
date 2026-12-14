@@ -57,14 +57,14 @@ function HashtableUtil__m_putAll_2__pOO(atom this, atom p_fromHashtable, atom p_
   if (jexc != 0) then return 0 end if
   l_keyCanBeNull = 0
   l_valueCanBeNull = 0
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
-    l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
+    l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
     if (jexc != 0) then exit end if
-    l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull)
+    l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull)
     if (jexc != 0) then exit end if
     if ((l_valueCanBeNull = 0) != 0) then
     else
-      jv = jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+      jv = jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
       if (jexc != 0) then exit end if
     end if
   end while
@@ -80,11 +80,11 @@ function HashtableUtil__m_getKeysAsArray_1__pO(atom this, atom p_hashtable)
   l_index = 0
   l_enumeration = jm_keys_0(l_hashtable)
   if (jexc != 0) then return 0 end if
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
     jt_1 = l_objectArray
     jt_0 = l_index
     l_index = ji(l_index + 1)
-    jv = jr_aset(jt_1, jt_0, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    jv = jr_aset(jt_1, jt_0, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -99,8 +99,8 @@ function HashtableUtil__m_getKeysAsList_1__pO(atom this, atom p_hashtable)
   if (jexc != 0) then return 0 end if
   l_enumeration = jm_keys_0(l_hashtable)
   if (jexc != 0) then return 0 end if
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
-    jv = jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
+    jv = jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if

@@ -32,7 +32,7 @@ function FrictionProperties__m_friction_2__pOI(atom this, atom p_velocityPropert
   atom l_velocityProperties = 0, l_nominator = 0
   l_velocityProperties = p_velocityProperties
   l_nominator = p_nominator
-  jv = jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+  jv = jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
   if (jexc != 0) then return 0 end if
   return 0
   return 0

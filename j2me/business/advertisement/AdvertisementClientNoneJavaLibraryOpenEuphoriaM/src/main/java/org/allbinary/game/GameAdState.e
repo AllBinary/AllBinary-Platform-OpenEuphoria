@@ -41,7 +41,7 @@ end function
 function GameAdState__m_onEvent_1__pO(atom this, atom p_eventObject)
   atom l_eventObject = 0
   l_eventObject = p_eventObject
-  jv = GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+  jv = GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

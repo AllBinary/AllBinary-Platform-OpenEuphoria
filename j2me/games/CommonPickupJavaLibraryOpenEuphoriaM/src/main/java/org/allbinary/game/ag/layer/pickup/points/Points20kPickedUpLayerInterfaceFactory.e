@@ -65,7 +65,7 @@ end function
 function Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(atom this, atom p_sourceLayerInterface)
   atom l_sourceLayerInterface = 0
   l_sourceLayerInterface = p_sourceLayerInterface
-  jv = jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+  jv = jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

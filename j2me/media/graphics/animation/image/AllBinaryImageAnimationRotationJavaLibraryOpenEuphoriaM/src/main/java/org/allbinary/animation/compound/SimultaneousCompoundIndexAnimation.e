@@ -116,7 +116,7 @@ function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(atom this, atom p
     jfirst_N68965 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+    jv = jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -135,7 +135,7 @@ function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(atom this
     jfirst_N69204 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+    jv = jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
@@ -151,7 +151,7 @@ function SimultaneousCompoundIndexAnimation__m_set_1__pO(atom this, atom p_gl)
     jfirst_N69471 = 0
     l_index = ji(l_index - 1)
     if (not ((l_index >= 0) != 0)) then exit end if
-    jv = jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+    jv = jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
     if (jexc != 0) then exit end if
   end while
   if (jexc != 0) then return 0 end if
