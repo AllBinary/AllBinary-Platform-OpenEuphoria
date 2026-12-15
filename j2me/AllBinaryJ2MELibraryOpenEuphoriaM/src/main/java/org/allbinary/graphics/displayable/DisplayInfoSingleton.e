@@ -97,18 +97,18 @@ function DisplayInfoSingleton__s_getInstance_0()
   return 0
 end function
 function DisplayInfoSingleton__init_0(atom this)
-  atom l_size = 0, l_index = 0, jfirst_N78942 = 0
+  atom l_size = 0, l_index = 0, jfirst_N69628 = 0
   jv = Object__init_0(this)
   if (jexc != 0) then return 0 end if
   jv = DisplayInfoSingleton__initFields(this)
   l_size = jr_alen(DisplayInfoSingleton__uget_last(this))
   l_index = 0
-  jfirst_N78942 = 1
+  jfirst_N69628 = 1
   while 1 do
-    if (not jfirst_N78942) then
+    if (not jfirst_N69628) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N78942 = 0
+    jfirst_N69628 = 0
     if (not ((l_index < l_size) != 0)) then exit end if
     jv = jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)
     if (jexc != 0) then exit end if
@@ -354,7 +354,7 @@ function DisplayInfoSingleton__m_processForced_0(atom this)
   return 0
   return 0
 end function
-function DisplayInfoSingleton__m_update_2__pOS(atom this, atom p_displayable, atom p_reason)
+function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(atom this, atom p_displayable, atom p_reason)
   atom l_displayable = 0, l_reason = 0, l_aLastWidth = 0, l_aLastHeight = 0, l_aFullWidth = 0, l_aFullHeight = 0, l_stringMaker = 0, l_features = 0, l_openGLFeatureFactory = 0, jt_0 = 0, jt_1 = 0, l_operatingSystemInterface = 0
   l_displayable = p_displayable
   l_reason = p_reason
@@ -470,7 +470,7 @@ function DisplayInfoSingleton__m_toString_0(atom this)
   return 0
   return 0
 end function
-function DisplayInfoSingleton__m_toStringAppend_1__pO(atom this, atom p_stringBuffer)
+function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(atom this, atom p_stringBuffer)
   atom l_stringBuffer = 0, jt_0 = 0, jt_1 = 0
   l_stringBuffer = p_stringBuffer
   jv = jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
@@ -529,7 +529,7 @@ function DisplayInfoSingleton__m_toStringAppend_1__pO(atom this, atom p_stringBu
   else
     jt_0 = DisplayInfoSingleton__uget_LANDSCAPE(this)
   end if
-  jv = jm_append_1(jt_1, jr_strOf(jt_0))
+  jv = jm_append_1__hO(jt_1, jt_0)
   if (jexc != 0) then return 0 end if
   return jm_toString_0(l_stringBuffer)
   return 0
@@ -600,7 +600,7 @@ function DisplayInfoSingleton__m_setCustom_2__pII(atom this, atom p_width, atom 
   return 0
   return 0
 end function
-function DisplayInfoSingleton__m_setScalableListener_1__pO(atom this, atom p_scalableListener)
+function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(atom this, atom p_scalableListener)
   atom l_scalableListener = 0
   l_scalableListener = p_scalableListener
   jv = DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)

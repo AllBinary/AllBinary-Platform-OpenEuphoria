@@ -50,7 +50,7 @@ function Globals__new_0()
   return this
   return 0
 end function
-function Globals__m_init_2__pOS(atom this, atom p_classLoader, atom p_pathString)
+function Globals__m_init_2__pOS__xClassLoader_String(atom this, atom p_classLoader, atom p_pathString)
   atom l_classLoader = 0, l_pathString = 0, l_commonStrings = 0, l_appUrlGlobals = 0, l_stringBuffer = 0, l_stringValidationUtil = 0
   l_classLoader = p_classLoader
   l_pathString = p_pathString
@@ -72,7 +72,7 @@ function Globals__m_init_2__pOS(atom this, atom p_classLoader, atom p_pathString
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_3dccf1cbca914250))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+  jv = jm_append_1__hS(l_stringBuffer, Class__m_getName_0(jr_classOfObject(l_classLoader)))
   if (jexc != 0) then return 0 end if
   jv = jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
   if (jexc != 0) then return 0 end if

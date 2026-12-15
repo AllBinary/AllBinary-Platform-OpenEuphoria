@@ -41,8 +41,8 @@ function ArcedMultiBeamWeaponPart__new_7(atom p_animationInterface, atom p_sourc
   return this
   return 0
 end function
-function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(atom this, atom p_allbinaryLayerManager, atom p_angle, atom p_otherAngle, atom p_weaponProperties, atom p_scoreableInterface)
-  atom l_allbinaryLayerManager = 0, l_angle = 0, l_otherAngle = 0, l_weaponProperties = 0, l_scoreableInterface = 0, l_increment = 0, l_minAngle = 0, l_next = 0, l_weaponLayer = 0, l_index = 0, jfirst_N73862 = 0
+function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(atom this, atom p_allbinaryLayerManager, atom p_angle, atom p_otherAngle, atom p_weaponProperties, atom p_scoreableInterface)
+  atom l_allbinaryLayerManager = 0, l_angle = 0, l_otherAngle = 0, l_weaponProperties = 0, l_scoreableInterface = 0, l_increment = 0, l_minAngle = 0, l_next = 0, l_weaponLayer = 0, l_index = 0, jfirst_N68501 = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_angle = p_angle
   l_otherAngle = p_otherAngle
@@ -53,16 +53,16 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(atom this, atom p_al
   l_next = 0
   l_weaponLayer = 0
   l_index = 0
-  jfirst_N73862 = 1
+  jfirst_N68501 = 1
   while 1 do
-    if (not jfirst_N73862) then
+    if (not jfirst_N68501) then
       l_index = ji((l_index + 1))
     end if
-    jfirst_N73862 = 0
+    jfirst_N68501 = 0
     if (not ((l_index < ArcedMultiBeamWeaponPart__uget_total(this)) != 0)) then exit end if
     l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, ji((l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface)
     if (jexc != 0) then exit end if
-    jv = jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+    jv = jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
     if (jexc != 0) then exit end if
     l_next = ji((l_next + l_increment))
   end while

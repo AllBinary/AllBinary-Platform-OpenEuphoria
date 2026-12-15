@@ -34,13 +34,13 @@ function GenericOperatingSystem__init_0(atom this)
     jv = GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties))
     if (jexc != 0) then return 0 end if
   end if
-  if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0) then
+  if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0) then
     jv = GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING)
   else
     jv = GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties))
     if (jexc != 0) then return 0 end if
   end if
-  if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0) then
+  if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0) then
     jv = GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING)
   else
     jv = GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties))
@@ -115,11 +115,11 @@ function GenericOperatingSystem__m_toString_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_osBuffer, l_NEW_LINE)
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)))
+  jv = jm_append_1__hO(l_osBuffer, jm_getArch_0(this))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_osBuffer, l_NEW_LINE)
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)))
+  jv = jm_append_1__hO(l_osBuffer, jm_getVersion_0(this))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_osBuffer, l_NEW_LINE)
   if (jexc != 0) then return 0 end if

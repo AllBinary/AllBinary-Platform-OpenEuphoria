@@ -51,7 +51,7 @@ function ImageCreationUtil__m_createImageWH_2__pII(atom this, atom p_width, atom
   atom l_width = 0, l_height = 0, l_image = 0
   l_width = p_width
   l_height = p_height
-  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height)
+  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(jr_classOfObject(this)), l_width, l_height)
   if (jexc != 0) then return 0 end if
   return l_image
   return 0
@@ -63,7 +63,7 @@ function ImageCreationUtil__m_createImage_4__pIIDD(atom this, atom p_width, atom
   l_height = p_height
   l_maxScaleX = p_maxScaleX
   l_maxScaleY = p_maxScaleY
-  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji((jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1)), ji((jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1)))
+  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(jr_classOfObject(this)), ji((jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1)), ji((jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1)))
   if (jexc != 0) then return 0 end if
   return l_image
   return 0

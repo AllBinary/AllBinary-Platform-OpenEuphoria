@@ -25,7 +25,7 @@ end function
 function NullUtil__initFields(atom this)
   jv = NullUtil__uset_NULL_OBJECT(this, Object__new_0())
   if (jexc != 0) then return 0 end if
-  jv = NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)))
+  jv = NullUtil__uset_NULL_CLASS(this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this)))
   if (jexc != 0) then return 0 end if
   jv = NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArray(0))
   if (jexc != 0) then return 0 end if

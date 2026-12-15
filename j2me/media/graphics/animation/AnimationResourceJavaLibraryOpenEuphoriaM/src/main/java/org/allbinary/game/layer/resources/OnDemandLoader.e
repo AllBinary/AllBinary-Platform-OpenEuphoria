@@ -36,7 +36,7 @@ function OnDemandLoader__new_3(atom p_onDemandResourcesFactory, atom p_gameLayer
   return this
   return 0
 end function
-function OnDemandLoader__m_init_3__pOIS(atom this, atom p_imageCache, atom p_level, atom p_loadingString)
+function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(atom this, atom p_imageCache, atom p_level, atom p_loadingString)
   atom l_imageCache = 0, l_level = 0, l_loadingString = 0, l_resourceLoadingLevelFactory = 0, l_layerPlacementInterfaceBasicArrayListFactoryInterface = 0
   l_imageCache = p_imageCache
   l_level = p_level
@@ -58,20 +58,20 @@ function OnDemandLoader__m_init_3__pOIS(atom this, atom p_imageCache, atom p_lev
   return 0
   return 0
 end function
-function OnDemandLoader__m_initAll_2__pOS(atom this, atom p_imageCache, atom p_loadingString)
-  atom l_imageCache = 0, l_loadingString = 0, l_index = 0, l_portion = 0, l_onDemandResources = 0, l_onDemandIndex = 0, jfirst_N70819 = 0
+function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(atom this, atom p_imageCache, atom p_loadingString)
+  atom l_imageCache = 0, l_loadingString = 0, l_index = 0, l_portion = 0, l_onDemandResources = 0, l_onDemandIndex = 0, jfirst_N67639 = 0
   l_imageCache = p_imageCache
   l_loadingString = p_loadingString
   l_index = 0
   l_portion = 120
   l_onDemandResources = 0
   l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-  jfirst_N70819 = 1
+  jfirst_N67639 = 1
   while 1 do
-    jfirst_N70819 = 0
+    jfirst_N67639 = 0
     l_onDemandIndex = ji(l_onDemandIndex - 1)
     if (not ((l_onDemandIndex >= 0) != 0)) then exit end if
-    l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+    l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
     if (jexc != 0) then exit end if
     if ((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()) != 0) then
       l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
@@ -82,8 +82,8 @@ function OnDemandLoader__m_initAll_2__pOS(atom this, atom p_imageCache, atom p_l
   return 0
   return 0
 end function
-function OnDemandLoader__m_initLevel_4__pOOIS(atom this, atom p_layerPlacementInterfaceBasicArrayListFactoryInterface, atom p_imageCache, atom p_level, atom p_loadingString)
-  atom l_layerPlacementInterfaceBasicArrayListFactoryInterface = 0, l_imageCache = 0, l_level = 0, l_loadingString = 0, l_commonStrings = 0, l_portion = 0, l_index = 0, l_onDemandArray = 0, l_onDemandResources = 0, l_onDemandIndex = 0, jfirst_N71443 = 0
+function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(atom this, atom p_layerPlacementInterfaceBasicArrayListFactoryInterface, atom p_imageCache, atom p_level, atom p_loadingString)
+  atom l_layerPlacementInterfaceBasicArrayListFactoryInterface = 0, l_imageCache = 0, l_level = 0, l_loadingString = 0, l_commonStrings = 0, l_portion = 0, l_index = 0, l_onDemandArray = 0, l_onDemandResources = 0, l_onDemandIndex = 0, jfirst_N68263 = 0
   l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
   l_imageCache = p_imageCache
   l_level = p_level
@@ -98,12 +98,12 @@ function OnDemandLoader__m_initLevel_4__pOOIS(atom this, atom p_layerPlacementIn
   if (jexc != 0) then return 0 end if
   l_onDemandResources = 0
   l_onDemandIndex = jr_alen(l_onDemandArray)
-  jfirst_N71443 = 1
+  jfirst_N68263 = 1
   while 1 do
-    jfirst_N71443 = 0
+    jfirst_N68263 = 0
     l_onDemandIndex = ji(l_onDemandIndex - 1)
     if (not ((l_onDemandIndex >= 0) != 0)) then exit end if
-    l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+    l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
     if (jexc != 0) then exit end if
     if ((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()) != 0) then
       l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)

@@ -45,7 +45,7 @@ function CollidableBaseBehavior__m_update_0(atom this)
   return 0
 end function
 function CollidableBaseBehavior__m_getName_0(atom this)
-  return jr_classNameOf(this)
+  return Class__m_getName_0(jr_classOfObject(this))
   return 0
   return 0
 end function
@@ -56,23 +56,23 @@ function CollidableBaseBehavior__m_setCollidable_1__pZ(atom this, atom p_collida
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_isCollidable_1__pO(atom this, atom p_ownerLayer)
+function CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(atom this, atom p_ownerLayer)
   atom l_ownerLayer = 0
   l_ownerLayer = p_ownerLayer
   return CollidableBaseBehavior__uget_collidable(this)
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_collide_2__pOO(atom this, atom p_ownerLayer, atom p_allbinaryCollidableLayer)
+function CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(atom this, atom p_ownerLayer, atom p_allbinaryCollidableLayer)
   atom l_ownerLayer = 0, l_allbinaryCollidableLayer = 0
   l_ownerLayer = p_ownerLayer
   l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-  jv = jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))))
+  jv = jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), Class__m_getName_0(jr_classOfObject(this))))))
   if (jexc != 0) then return 0 end if
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_isCollision_2__pOO(atom this, atom p_ownerLayer, atom p_collisionLayer)
+function CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(atom this, atom p_ownerLayer, atom p_collisionLayer)
   atom l_ownerLayer = 0, l_collisionLayer = 0
   l_ownerLayer = p_ownerLayer
   l_collisionLayer = p_collisionLayer
@@ -80,7 +80,7 @@ function CollidableBaseBehavior__m_isCollision_2__pOO(atom this, atom p_ownerLay
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(atom this, atom p_ownerLayer, atom p_collidableInterfaceCompositeInterface)
+function CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(atom this, atom p_ownerLayer, atom p_collidableInterfaceCompositeInterface)
   atom l_ownerLayer = 0, l_collidableInterfaceCompositeInterface = 0
   l_ownerLayer = p_ownerLayer
   l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -88,7 +88,7 @@ function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(atom this, atom p
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_collideInterface_2__pOO(atom this, atom p_ownerLayer, atom p_collidableInterfaceCompositeInterface)
+function CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(atom this, atom p_ownerLayer, atom p_collidableInterfaceCompositeInterface)
   atom l_ownerLayer = 0, l_collidableInterfaceCompositeInterface = 0
   l_ownerLayer = p_ownerLayer
   l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -97,14 +97,14 @@ function CollidableBaseBehavior__m_collideInterface_2__pOO(atom this, atom p_own
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_paint_2__pOO(atom this, atom p_ownerLayer, atom p_graphics)
+function CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(atom this, atom p_ownerLayer, atom p_graphics)
   atom l_ownerLayer = 0, l_graphics = 0
   l_ownerLayer = p_ownerLayer
   l_graphics = p_graphics
   return 0
   return 0
 end function
-function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(atom this, atom p_layerInterface)
+function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(atom this, atom p_layerInterface)
   atom l_layerInterface = 0
   l_layerInterface = p_layerInterface
   return jgetf_NONE(CollisionTypeFactory__s_getInstance_0())

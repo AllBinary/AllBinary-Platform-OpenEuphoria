@@ -46,7 +46,7 @@ function BasicProjectileWeaponPart__new_6(atom p_animationInterface, atom p_sour
   return this
   return 0
 end function
-function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(atom this, atom p_allbinaryLayerManager, atom p_angle, atom p_otherAngle, atom p_weaponProperties, atom p_scoreableInterface)
+function BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(atom this, atom p_allbinaryLayerManager, atom p_angle, atom p_otherAngle, atom p_weaponProperties, atom p_scoreableInterface)
   atom l_allbinaryLayerManager = 0, l_angle = 0, l_otherAngle = 0, l_weaponProperties = 0, l_scoreableInterface = 0, l_weaponLayer = 0
   l_allbinaryLayerManager = p_allbinaryLayerManager
   l_angle = p_angle
@@ -55,7 +55,7 @@ function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(atom this, atom p_a
   l_scoreableInterface = p_scoreableInterface
   l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+  jv = jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
   if (jexc != 0) then return 0 end if
   return 0
   return 0

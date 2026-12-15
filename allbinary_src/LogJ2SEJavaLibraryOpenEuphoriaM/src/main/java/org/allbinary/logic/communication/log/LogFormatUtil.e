@@ -74,7 +74,7 @@ function LogFormatUtil__new_0()
   return this
   return 0
 end function
-function LogFormatUtil__m_get_4__pSSSO(atom this, atom p_className, atom p_functionName, atom p_specialMessage, atom p_exception)
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(atom this, atom p_className, atom p_functionName, atom p_specialMessage, atom p_exception)
   atom l_className = 0, l_functionName = 0, l_specialMessage = 0, l_exception = 0, l_stringBuffer = 0
   l_className = p_className
   l_functionName = p_functionName
@@ -82,7 +82,7 @@ function LogFormatUtil__m_get_4__pSSSO(atom this, atom p_className, atom p_funct
   l_exception = p_exception
   l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName)
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+  jv = jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
   if (jexc != 0) then return 0 end if
@@ -133,7 +133,7 @@ function LogFormatUtil__m_getF_2__pSS(atom this, atom p_className, atom p_functi
   return 0
   return 0
 end function
-function LogFormatUtil__m_getO_1__pO(atom this, atom p_exception)
+function LogFormatUtil__m_getO_1__pO__xAny(atom this, atom p_exception)
   atom l_exception = 0, l_stringBuffer = 0, l_exceptionAsString = 0
   l_exception = p_exception
   if ((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))) != 0) then
@@ -148,7 +148,7 @@ function LogFormatUtil__m_getO_1__pO(atom this, atom p_exception)
     jv = jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this))
     if (jexc != 0) then return 0 end if
     if ((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))) != 0) then
-      jv = jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+      jv = jm_append_1__hU(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
       if (jexc != 0) then return 0 end if
     else
       jv = jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)))

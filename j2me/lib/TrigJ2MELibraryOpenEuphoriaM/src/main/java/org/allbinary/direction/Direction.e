@@ -91,7 +91,7 @@ function Direction__m_toString_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_ab59a34895edb2ee))
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)))
+  jv = jm_append_1__hO(l_stringBuffer, jm_getOtherName_0(this))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, jr_str(jls_fd76f8f0567c8829))
   if (jexc != 0) then return 0 end if

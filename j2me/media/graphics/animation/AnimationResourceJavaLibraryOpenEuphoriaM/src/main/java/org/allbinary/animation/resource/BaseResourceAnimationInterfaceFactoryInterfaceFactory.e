@@ -59,14 +59,14 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(ato
   return 0
   return 0
 end function
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(atom this, atom p_imageCache, atom p_level)
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(atom this, atom p_imageCache, atom p_level)
   atom l_imageCache = 0, l_level = 0
   l_imageCache = p_imageCache
   l_level = p_level
   return 0
   return 0
 end function
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(atom this, atom p_resource, atom p_animationInterfaceFactoryInterface)
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(atom this, atom p_resource, atom p_animationInterfaceFactoryInterface)
   atom l_resource = 0, l_animationInterfaceFactoryInterface = 0
   l_resource = p_resource
   l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface
@@ -99,7 +99,7 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1
   return 0
   return 0
 end function
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(atom this, atom p_resource, atom p_rectangle)
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(atom this, atom p_resource, atom p_rectangle)
   atom l_resource = 0, l_rectangle = 0
   l_resource = p_resource
   l_rectangle = p_rectangle
@@ -122,11 +122,11 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleAr
   return 0
   return 0
 end function
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(atom this, atom p_resource, atom p_rectangleArrayOfArrays)
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(atom this, atom p_resource, atom p_rectangleArrayOfArrays)
   atom l_resource = 0, l_rectangleArrayOfArrays = 0
   l_resource = p_resource
   l_rectangleArrayOfArrays = p_rectangleArrayOfArrays
-  jv = jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+  jv = jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
   if (jexc != 0) then return 0 end if
   return 0
   return 0
@@ -150,7 +150,7 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel
   return 0
 end function
 function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(atom this)
-  return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
+  return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), Class__m_getName_0(jr_classOfObject(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
   return 0
   return 0
 end function

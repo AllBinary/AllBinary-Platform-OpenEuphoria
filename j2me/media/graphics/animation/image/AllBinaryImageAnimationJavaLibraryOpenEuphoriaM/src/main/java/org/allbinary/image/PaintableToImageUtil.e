@@ -46,7 +46,7 @@ function PaintableToImageUtil__s_getImage_3__pOII(atom p_paintableInterface, ato
   l_paintableInterface = p_paintableInterface
   l_width = p_width
   l_height = p_height
-  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height)
+  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(jr_classOfObject(PaintableToImageUtil__sget_instance())), l_width, l_height)
   if (jexc != 0) then return 0 end if
   l_graphics = jm_getGraphics_0(l_image)
   if (jexc != 0) then return 0 end if

@@ -52,7 +52,7 @@ function LogUtil__new_0()
   return this
   return 0
 end function
-function LogUtil__m_putL_1__pO(atom this, atom p_log)
+function LogUtil__m_putL_1__pO__xLog(atom this, atom p_log)
   atom l_log = 0, l_specialMessage = 0, l_anyType = 0, l_functionName = 0, l_exception = 0
   l_log = p_log
   l_specialMessage = jm_getSpecialMessage_0(l_log)
@@ -68,15 +68,15 @@ function LogUtil__m_putL_1__pO(atom this, atom p_log)
   return 0
   return 0
 end function
-function LogUtil__m_putF_3__pSOS(atom this, atom p_specialMessage, atom p_anyType, atom p_functionName)
+function LogUtil__m_putF_3__pSOS__xString_Any_String(atom this, atom p_specialMessage, atom p_anyType, atom p_functionName)
   atom l_specialMessage = 0, l_anyType = 0, l_functionName = 0, l_className = 0, l_message = 0
   l_specialMessage = p_specialMessage
   l_anyType = p_anyType
   l_functionName = p_functionName
   l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
   if (jexc != 0) then return 0 end if
-  if ((jr_classNameOf(l_anyType) != 0) != 0) then
-    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+  if ((Class__m_getName_0(jr_classOfObject(l_anyType)) != 0) != 0) then
+    l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), Class__m_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
     if (jexc != 0) then return 0 end if
   end if
   l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
@@ -102,7 +102,7 @@ function LogUtil__m_putFS_3__pSSS(atom this, atom p_specialMessage, atom p_class
   return 0
   return 0
 end function
-function LogUtil__m_put_4__pSOSO(atom this, atom p_specialMessage, atom p_anyType, atom p_functionName, atom p_exception)
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(atom this, atom p_specialMessage, atom p_anyType, atom p_functionName, atom p_exception)
   atom l_specialMessage = 0, l_anyType = 0, l_functionName = 0, l_exception = 0, l_className = 0, l_hashCodeValue = 0, l_hexString = 0, l_message = 0
   l_specialMessage = p_specialMessage
   l_anyType = p_anyType
@@ -110,12 +110,12 @@ function LogUtil__m_put_4__pSOSO(atom this, atom p_specialMessage, atom p_anyTyp
   l_exception = p_exception
   l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
   if (jexc != 0) then return 0 end if
-  if ((jr_classNameOf(l_anyType) != 0) != 0) then
+  if ((Class__m_getName_0(jr_classOfObject(l_anyType)) != 0) != 0) then
     l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
     if (jexc != 0) then return 0 end if
     l_hexString = Integer__s_toHexString_1__hI(l_hashCodeValue)
     if (jexc != 0) then return 0 end if
-    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), Class__m_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
     if (jexc != 0) then return 0 end if
   end if
   l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)

@@ -46,12 +46,12 @@ function AnimationFrameToImageUtil__s_getInstance_0()
   return 0
   return 0
 end function
-function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(atom this, atom p_width, atom p_height, atom p_animationInterface)
+function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(atom this, atom p_width, atom p_height, atom p_animationInterface)
   atom l_width = 0, l_height = 0, l_animationInterface = 0, l_image = 0, l_graphics = 0, l_tranlateX = 0, l_tranlateY = 0
   l_width = p_width
   l_height = p_height
   l_animationInterface = p_animationInterface
-  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), jishr(ji((l_width * 3)), 1), jishr(ji((l_height * 3)), 1))
+  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), jishr(ji((l_width * 3)), 1), jishr(ji((l_height * 3)), 1))
   if (jexc != 0) then return 0 end if
   l_graphics = jm_getGraphics_0(l_image)
   if (jexc != 0) then return 0 end if
@@ -67,12 +67,12 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(atom this, at
   return 0
   return 0
 end function
-function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(atom this, atom p_width, atom p_height, atom p_animationInterface)
+function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(atom this, atom p_width, atom p_height, atom p_animationInterface)
   atom l_width = 0, l_height = 0, l_animationInterface = 0, l_image = 0, l_graphics = 0
   l_width = p_width
   l_height = p_height
   l_animationInterface = p_animationInterface
-  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height)
+  l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), l_width, l_height)
   if (jexc != 0) then return 0 end if
   l_graphics = jm_getGraphics_0(l_image)
   if (jexc != 0) then return 0 end if

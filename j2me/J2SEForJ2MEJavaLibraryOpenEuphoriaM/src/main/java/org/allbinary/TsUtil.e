@@ -60,14 +60,14 @@ function TsUtil__m_intBitsToFloat_1__pI(atom this, atom p_bits)
   return 0
   return 0
 end function
-function TsUtil__m_hashCode_1__pO(atom this, atom p_anyType)
+function TsUtil__m_hashCode_1__pO__xAny(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
   return jm_hashCode_0(l_anyType)
   return 0
   return 0
 end function
-function TsUtil__m_waitFor_2__pOL(atom this, atom p_any, atom p_timeoutMillis)
+function TsUtil__m_waitFor_2__pOL__xAny_long(atom this, atom p_any, atom p_timeoutMillis)
   atom l_any = 0, l_timeoutMillis = 0, l_anyType = 0
   l_any = p_any
   l_timeoutMillis = p_timeoutMillis
@@ -77,7 +77,7 @@ function TsUtil__m_waitFor_2__pOL(atom this, atom p_any, atom p_timeoutMillis)
   return 0
   return 0
 end function
-function TsUtil__m_getRecord_2__pOI(atom this, atom p_anyType, atom p_recordId)
+function TsUtil__m_getRecord_2__pOI__xAny_int(atom this, atom p_anyType, atom p_recordId)
   atom l_anyType = 0, l_recordId = 0, l_recordStore = 0, l_data = 0, jt_0 = 0
   l_anyType = p_anyType
   l_recordId = p_recordId
@@ -85,7 +85,7 @@ function TsUtil__m_getRecord_2__pOI(atom this, atom p_anyType, atom p_recordId)
   l_data = 0
   l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId))
   if (jexc != 0) then return 0 end if
-  jv = jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+  jv = jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
   if (jexc != 0) then return 0 end if
   if ((jr_alen(l_data) < 1) != 0) then
     jt_0 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
@@ -112,7 +112,7 @@ function TsUtil__m_equalIgnoreCase_2__pSS(atom this, atom p_a, atom p_b)
   return 0
   return 0
 end function
-function TsUtil__m_equalsNotstring_2__pOO(atom this, atom p_anyType, atom p_object2)
+function TsUtil__m_equalsNotstring_2__pOO__xAny_Any(atom this, atom p_anyType, atom p_object2)
   atom l_anyType = 0, l_object2 = 0
   l_anyType = p_anyType
   l_object2 = p_object2
@@ -120,10 +120,10 @@ function TsUtil__m_equalsNotstring_2__pOO(atom this, atom p_anyType, atom p_obje
   return 0
   return 0
 end function
-function TsUtil__m_getClassClassLoader_1__pO(atom this, atom p_anyType)
+function TsUtil__m_getClassClassLoader_1__pO__xAny(atom this, atom p_anyType)
   atom l_anyType = 0
   l_anyType = p_anyType
-  return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+  return jm_getClassLoader_0(jr_classOfObject(l_anyType))
   return 0
   return 0
 end function
@@ -148,7 +148,7 @@ function TsUtil__m_getByteArray_1__pS(atom this, atom p_string)
   return 0
   return 0
 end function
-function TsUtil__m_isItemListener_1__pO(atom this, atom p_owner)
+function TsUtil__m_isItemListener_1__pO__xDisplayable(atom this, atom p_owner)
   atom l_owner = 0
   l_owner = p_owner
   if (jisa(jclass(l_owner), jcid_Form) != 0) then

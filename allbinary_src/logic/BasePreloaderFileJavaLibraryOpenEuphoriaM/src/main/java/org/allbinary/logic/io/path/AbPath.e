@@ -45,12 +45,14 @@ function AbPath__initFields(atom this)
   return 0
 end function
 function AbPath__s_createAbPath_0()
-  atom l_EMPTY_STRING = 0, jt_0 = 0, l_ex = 0
+  atom l_EMPTY_STRING = 0, jreturn_N66096 = 0, jt_0 = 0, l_ex = 0
   jv = AbPath__clinit()
   while 1 do
     l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     if (jexc != 0) then exit end if
-    return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+    jreturn_N66096 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+    if (jexc != 0) then exit end if
+    return jreturn_N66096
     exit
   end while
   jt_0 = (jexc != 0)
@@ -103,7 +105,7 @@ function AbPath__new_2(atom p_aPath, atom p_name)
 end function
 function AbPath__m_init_0(atom this)
   jv = AbPath__uset_schema(this, AbPath__uget_EMPTY_STRING(this))
-  jv = jm_setPath_1__hS(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this)))
+  jv = jm_setPath_1__hU(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this)))
   if (jexc != 0) then return 0 end if
   jv = AbPath__uset_nameP(this, AbPath__uget_EMPTY_STRING(this))
   return 0
@@ -112,7 +114,7 @@ end function
 function AbPath__m_getSchema_1__pS(atom this, atom p_aPath)
   atom l_aPath = 0, l_beginIndex = 0
   l_aPath = p_aPath
-  l_beginIndex = jm_indexOf_1__hS(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
+  l_beginIndex = jm_indexOf_1__hU(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
   if (jexc != 0) then return 0 end if
   if ((l_beginIndex >= 0) != 0) then
     jv = AbPath__uset_hasSchemaP(this, 1)
@@ -138,7 +140,7 @@ function AbPath__m_getPathFromPath_1__pS(atom this, atom p_aPath)
     l_tempPath = jm_adjustStart_1__hS(AbPath__uget_abPathUtil(this), l_tempPath)
     if (jexc != 0) then return 0 end if
   else
-    l_beginIndex = jm_indexOf_1__hS(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
+    l_beginIndex = jm_indexOf_1__hU(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)))
     if (jexc != 0) then return 0 end if
     if ((l_beginIndex >= 0) != 0) then
       l_beginIndex = ji((l_beginIndex + 1))
@@ -186,7 +188,7 @@ function AbPath__m_toString_0(atom this)
     jv = jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP())
     if (jexc != 0) then return 0 end if
   end if
-  jv = jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)))
+  jv = jm_append_1__hO(l_stringBuffer, jm_getPath_0(this))
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this))
   if (jexc != 0) then return 0 end if
@@ -203,9 +205,9 @@ function AbPath__m_toFileSystemString_0(atom this)
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, AbPath__uget_schema(this))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)))
+    jv = jm_append_1__hU(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)))
     if (jexc != 0) then return 0 end if
-    jv = jm_append_1__hS(l_stringBuffer, jgetf_PATH_START(l_filePathData))
+    jv = jm_append_1__hU(l_stringBuffer, jgetf_PATH_START(l_filePathData))
     if (jexc != 0) then return 0 end if
     jv = jm_append_1__hS(l_stringBuffer, FilePathUtil__s_adjust_1__hO(jm_getPath_0(this)))
     if (jexc != 0) then return 0 end if

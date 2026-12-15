@@ -66,7 +66,7 @@ function SoftwareInformation__m_toString_0(atom this)
   if (jexc != 0) then return 0 end if
   jv = jm_append_1__hS(l_stringBuffer, l_VERSION)
   if (jexc != 0) then return 0 end if
-  jv = jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)))
+  jv = jm_append_1__hO(l_stringBuffer, jm_getVersion_0(this))
   if (jexc != 0) then return 0 end if
   return jm_toString_0(l_stringBuffer)
   return 0

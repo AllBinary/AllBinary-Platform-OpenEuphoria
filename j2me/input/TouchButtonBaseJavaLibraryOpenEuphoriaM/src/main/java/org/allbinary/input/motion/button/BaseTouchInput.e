@@ -39,7 +39,7 @@ function BaseTouchInput__m_getList_0(atom this)
   return 0
 end function
 function BaseTouchInput__m_toString_0(atom this)
-  return jr_classNameOf(this)
+  return Class__m_getName_0(jr_classOfObject(this))
   return 0
   return 0
 end function

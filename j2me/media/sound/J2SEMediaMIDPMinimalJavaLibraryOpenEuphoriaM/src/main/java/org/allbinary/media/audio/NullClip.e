@@ -40,7 +40,7 @@ function NullClip__new_0()
   return this
   return 0
 end function
-function NullClip__m_open_4__pOAII(atom this, atom p_format, atom p_data, atom p_offset, atom p_bufferSize)
+function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(atom this, atom p_format, atom p_data, atom p_offset, atom p_bufferSize)
   atom l_format = 0, l_data = 0, l_offset = 0, l_bufferSize = 0
   l_format = p_format
   l_data = p_data
@@ -49,7 +49,7 @@ function NullClip__m_open_4__pOAII(atom this, atom p_format, atom p_data, atom p
   return 0
   return 0
 end function
-function NullClip__m_open_1__pO(atom this, atom p_stream)
+function NullClip__m_open_1__pO__xAudioInputStream(atom this, atom p_stream)
   atom l_stream = 0
   l_stream = p_stream
   return 0
@@ -152,7 +152,7 @@ function NullClip__m_getLevel_0(atom this)
   return 0
 end function
 function NullClip__m_getLineInfo_0(atom this)
-  return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+  return Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
   return 0
   return 0
 end function
@@ -174,27 +174,27 @@ function NullClip__m_getControls_0(atom this)
   return 0
   return 0
 end function
-function NullClip__m_isControlSupported_1__pO(atom this, atom p_control)
+function NullClip__m_isControlSupported_1__pO__xType(atom this, atom p_control)
   atom l_control = 0
   l_control = p_control
   return 0
   return 0
   return 0
 end function
-function NullClip__m_getControl_1__pO(atom this, atom p_control)
+function NullClip__m_getControl_1__pO__xType(atom this, atom p_control)
   atom l_control = 0
   l_control = p_control
   return NullClip__sget_NULL_CONTROL()
   return 0
   return 0
 end function
-function NullClip__m_addLineListener_1__pO(atom this, atom p_listener)
+function NullClip__m_addLineListener_1__pO__xLineListener(atom this, atom p_listener)
   atom l_listener = 0
   l_listener = p_listener
   return 0
   return 0
 end function
-function NullClip__m_removeLineListener_1__pO(atom this, atom p_listener)
+function NullClip__m_removeLineListener_1__pO__xLineListener(atom this, atom p_listener)
   atom l_listener = 0
   l_listener = p_listener
   return 0
