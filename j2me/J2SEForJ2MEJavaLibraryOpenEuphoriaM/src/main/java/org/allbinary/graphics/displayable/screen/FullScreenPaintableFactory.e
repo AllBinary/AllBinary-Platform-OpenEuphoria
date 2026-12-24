@@ -23,7 +23,7 @@ function FullScreenPaintableFactory__clinit()
   return 0
 end function
 function FullScreenPaintableFactory__initFields(atom this)
-  jv = FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0())
+  jv = FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0())
   if (jexc != 0) then return 0 end if
   return 0
   return 0

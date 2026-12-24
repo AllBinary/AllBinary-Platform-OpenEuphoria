@@ -68,7 +68,7 @@ function AllBinaryMidlet__new_0()
   return this
   return 0
 end function
-function AllBinaryMidlet__m_setDisplay_1__pO(atom this, atom p_newDisplay)
+function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(atom this, atom p_newDisplay)
   atom l_newDisplay = 0, l_title = 0, l_display = 0
   l_newDisplay = p_newDisplay
   l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
@@ -76,6 +76,10 @@ function AllBinaryMidlet__m_setDisplay_1__pO(atom this, atom p_newDisplay)
   if ((l_newDisplay != NullCanvas__sget_NULL_CANVAS()) != 0) then
     l_title = jm_getTitle_0(l_newDisplay)
     if (jexc != 0) then return 0 end if
+    if ((l_title = 0) != 0) then
+      l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+      if (jexc != 0) then return 0 end if
+    end if
     jv = jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
     if (jexc != 0) then return 0 end if
   end if
@@ -154,7 +158,7 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(atom this, atom p_unconditional)
   return 0
   return 0
 end function
-function AllBinaryMidlet__m_setStartStateHashtable_1__pO(atom this, atom p_hashtable)
+function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(atom this, atom p_hashtable)
   atom l_hashtable = 0
   l_hashtable = p_hashtable
   jv = jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jls_9b021bdb92734e2e))
@@ -177,7 +181,7 @@ function AllBinaryMidlet__m_getCurrentStateHashtable_0(atom this)
   return 0
   return 0
 end function
-function AllBinaryMidlet__m_commandAction_2__pOO(atom this, atom p_command, atom p_displayable)
+function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(atom this, atom p_command, atom p_displayable)
   atom l_command = 0, l_displayable = 0
   l_command = p_command
   l_displayable = p_displayable

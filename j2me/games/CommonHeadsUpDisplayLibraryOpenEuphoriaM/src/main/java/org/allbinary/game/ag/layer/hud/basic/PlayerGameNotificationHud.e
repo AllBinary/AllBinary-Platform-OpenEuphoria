@@ -68,7 +68,7 @@ function PlayerGameNotificationHud__new_4(atom p_location, atom p_direction, ato
   return this
   return 0
 end function
-function PlayerGameNotificationHud__m_updateMeasurement_1__pO(atom this, atom p_graphics)
+function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(atom this, atom p_graphics)
   atom l_graphics = 0, l_font = 0, jt_0 = 0, l_e = 0, l_logUtil = 0, l_commonStrings = 0
   l_graphics = p_graphics
   while 1 do
@@ -116,7 +116,7 @@ function PlayerGameNotificationHud__m_getPoint_2__pII(atom this, atom p_x, atom 
   return 0
   return 0
 end function
-function PlayerGameNotificationHud__m_add_4__pSOOO(atom this, atom p_string, atom p_seconds, atom p_basicColor, atom p_permanent)
+function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(atom this, atom p_string, atom p_seconds, atom p_basicColor, atom p_permanent)
   atom l_string = 0, l_seconds = 0, l_basicColor = 0, l_permanent = 0
   l_string = p_string
   l_seconds = p_seconds
@@ -168,6 +168,7 @@ function PlayerGameNotificationHud__m_setAndRemove_0(atom this)
   jv = PlayerGameNotificationHud__uset_string(this, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
   if (jexc != 0) then return 0 end if
   jv = PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this))
+  jv = PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
   return 0
   return 0
 end function
@@ -199,6 +200,7 @@ function PlayerGameNotificationHud__m_setNextUnremoveable_0(atom this)
   jv = PlayerGameNotificationHud__uset_string(this, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
   if (jexc != 0) then return 0 end if
   jv = PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this))
+  jv = PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
   return 0
   return 0
 end function
@@ -231,7 +233,7 @@ function PlayerGameNotificationHud__m_clear_0(atom this)
   return 0
   return 0
 end function
-function PlayerGameNotificationHud__m_paint_1__pO(atom this, atom p_graphics)
+function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(atom this, atom p_graphics)
   atom l_graphics = 0
   l_graphics = p_graphics
   jv = jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
